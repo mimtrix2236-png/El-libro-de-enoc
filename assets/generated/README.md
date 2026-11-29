@@ -68,7 +68,7 @@ For each future generated image, record the chapter, asset path, generation date
 ## Chapter 105 — Wisdom transmitted to the children of the earth (29 November 2026)
 - Files: `assets/illustrations/chapter_105.svg` and `app/src/main/assets/illustrations/chapter_105.svg`; the earlier vector concept remains preserved as `assets/illustrations/chapter_105_vector_concept.svg`.
 - Source: original AI-generated illustration created for this project on 29 November 2026; no external image or stock artwork used.
-- Reader version: 128×192 JPEG preview embedded in both active SVG files for offline display. It is a small reader preview, not print-resolution artwork.
+- Reader version: 128×192 JPEG preview (5,322 bytes; SHA-256 `36fa7cfeb1c745b6f6cfcff207829322786ba085aa4697e8d7a29f1658c68f46`) embedded in both active SVG files for offline display. It is a small reader preview, not print-resolution artwork.
 - Master: 1024×1536 PNG generated in the working session; not yet archived in the repository. Archive the full-resolution master before print production and calculate its checksum.
 - Subject: an elderly teacher hands a scroll to three young listeners in an ancient courtyard with a tree, spring and distant buildings. The image interprets the chapter's transmission of wisdom without assigning a literal identity to the ambiguous phrase “my Son”.
 - Status: preview integrated; master archival and visual QA for print remain pending.
