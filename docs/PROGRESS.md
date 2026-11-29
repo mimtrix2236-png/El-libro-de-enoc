@@ -548,3 +548,9 @@ El ambiente celestial ya está implementado en Kotlin; no es solo una especifica
 - [x] Se intentó generar arte raster para 103, pero las salidas obtenidas fueron genéricas (ángeles/escena marítima) y no representaban el contenido del capítulo; se descartaron y no se integraron.
 - [ ] Pendiente: archivar masters de alta resolución; QA visual de las 43 ilustraciones; continuar con los 30 capítulos cuyo recurso principal sigue siendo vectorial; revisión crítica completa de fuentes y variantes; front matter, notas, glosario y apéndices; PDF imprimible definitivo; pruebas en dispositivo real; APK release firmado.
 - **Siguiente prioridad visual:** capítulo 103, con una escena fiel al contraste entre la memoria celestial de los justos muertos, la prosperidad aparente de los pecadores y el lamento de los justos vivos. No reutilizar imágenes genéricas de ángeles o barcos.
+
+## Addendum técnico — PDF de prueba, 29 de noviembre de 2026
+
+- [x] Corregido `scripts/build_book_pdf.py`: la nota final ya no afirma erróneamente que los apéndices no están incorporados. Ahora aclara que los dos apéndices preliminares sí se incluyen como borradores separados, mientras el aparato crítico completo, la colación directa y las ilustraciones individuales de capítulo siguen pendientes de integrar en el PDF.
+- [x] La nueva prueba PDF pasó en [CI run 46267046959](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46267046959), commit `3501dfbf80c70d187a6dd6924859d384689819b0`. El script verificó 108 capítulos y 231 páginas; artifact ZIP de 362.397 bytes, ID `15311723834`. Sigue siendo prueba editorial, no libro imprimible definitivo.
+- [ ] Pendiente integrar las láminas individuales en el PDF y revisar el resultado página por página; el diseño actual aplica cubierta de cuero y tono pergamino, pero no contiene todavía las ilustraciones de cada capítulo.
