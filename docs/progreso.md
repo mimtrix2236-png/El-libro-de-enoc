@@ -186,3 +186,12 @@
 - Se generó arte específico de capítulo 99: Enoc con el rollo de testimonio, balanza falsa, ídolo, familia vulnerable y casa construida mediante trabajo ajeno. La integración SVG y el archivo raster de preview están en proceso; el concepto vectorial previo se conserva. El master de impresión no está archivado en GitHub y el preview no debe usarse como lámina final.
 - La nueva prueba del catálogo quedó añadida; la compilación de CI posterior a estos cambios aún debe verificarse. No se ha probado el render en un dispositivo físico.
 - Próximo capítulo en la secuencia: 100. Siguen pendientes QA de las ilustraciones, cotejo crítico 1–108, front matter y apéndices, PDF imprimible y APK release firmado.
+
+## 29 de noviembre de 2026 — ilustración 105 y pruebas editoriales
+
+- Se generó una lámina original específica para 1 Enoc 105: un maestro anciano entrega un rollo a tres jóvenes oyentes en un patio antiguo. La preview JPEG 128×192 está embebida en los SVG editorial y Android; el concepto vectorial anterior se conserva. El master 1024×1536 no está archivado en GitHub y no debe usarse como arte final de imprenta sin preparación y QA.
+- La auditoría 66–108 registra ahora 13 previews raster generadas integradas y 30 capítulos cuyo recurso principal continúa siendo vectorial. Los 43 borradores 66–108 siguen presentes, pero son paráfrasis provisionales; no equivalen a traducción crítica ni cotejo directo del Ge'ez.
+- CI Android: run 46267046998, commit `3501dfbf80c70d187a6dd6924859d384689819b0`, tests del catálogo, `assembleDebug` y upload-artifact exitosos. APK debug de 9.317.040 bytes, artifact `15312687074`. No es release firmado ni prueba física.
+- PDF de prueba: run 46267046959, 231 páginas y 108 capítulos; artifact `15311723834` (362.397 bytes). Se corrigió el texto de estado del PDF: los dos apéndices preliminares sí están incluidos como borradores separados; el aparato crítico completo y la colación directa siguen pendientes. La maquetación todavía no integra las ilustraciones individuales de los capítulos.
+- Intentos de generación raster para el capítulo 103 produjeron escenas genéricas ajenas al contenido y fueron descartados; el SVG capítulo-específico existente se mantiene sin reemplazo.
+- Próximas tareas: archivar masters de alta resolución; revisar visualmente los 43 SVG; generar/revisar ilustraciones raster específicas donde aporten valor; integrar las láminas en el PDF; completar notas y glosario; cotejar los 108 capítulos con ediciones y testigos; prueba en dispositivo y APK release firmado.
