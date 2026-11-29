@@ -27,6 +27,7 @@ Se detectaron doce capítulos con imagen raster generada incorporada al recurso 
 | 100 | JPEG embebido en `chapter_100.svg` |
 | 102 | JPEG embebido en `chapter_102.svg` |
 | 104 | JPEG embebido en `chapter_104.svg` |
+| 105 | JPEG embebido en `chapter_105.svg` |
 | 106 | `chapter_106_generated.svg`, seleccionado por el lector |
 | 107 | `chapter_107_generated.svg`, seleccionado por el lector |
 | 108 | JPEG embebido en `chapter_108.svg` |
@@ -36,7 +37,7 @@ El capítulo 76 tiene además `assets/generated/chapter_76_winds_gates_preview.j
 ## Capítulos cuyo recurso principal sigue siendo vectorial
 
 No se encontró raster embebido ni archivo alternativo `*_generated.svg` activo para:  
-**66–88, 90–91, 93, 96, 98, 101, 103 y 105** (31 capítulos).
+**66–88, 90–91, 93, 96, 98, 101 y 103** (30 capítulos).
 
 Estos SVG son composiciones vectoriales específicas de capítulo; no se los clasifica como ilustraciones generadas ni como masters de imprenta. Deben pasar revisión visual y, donde el concepto no sea suficientemente específico, rediseño antes de aprobarse.
 
@@ -50,6 +51,14 @@ Estos SVG son composiciones vectoriales específicas de capítulo; no se los cla
 
 ## Próxima prioridad visual
 
-- Revisar los 31 capítulos con SVG vectorial solamente, empezando por los capítulos finales 105, 103, 101 y 98.
+- Revisar los 30 capítulos con SVG vectorial solamente, empezando por los capítulos 103, 101, 98, 96 y 93.
 - Mantener los conceptos anteriores cuando se genere una lámina nueva, con nombres `*_vector_concept.svg`.
 - Archivar masters de alta resolución y registrar tamaño, SHA-256, licencia/procedencia y estado de aprobación antes de preparar el PDF.
+
+
+## Addendum — 29 de noviembre de 2026
+
+- Se generó una ilustración original específica para el capítulo 105 y se integró como preview JPEG 128×192 embebida en los SVG editorial y Android. El concepto vectorial anterior se conserva como `chapter_105_vector_concept.svg`.
+- La escena representa la transmisión de sabiduría a los hijos de la tierra: un maestro entrega un rollo a tres jóvenes oyentes en un patio antiguo. No fija una identidad doctrinal para «mi Hijo».
+- Recuento actualizado: 13 capítulos con preview raster generada integrada; 30 capítulos mantienen SVG vectorial como recurso principal. La auditoría es de presencia e identidad de archivos, no una aprobación estética o crítica.
+- El master 1024×1536 sigue fuera del repositorio; la preview no es apta para imprenta.
