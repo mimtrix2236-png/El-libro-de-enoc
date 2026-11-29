@@ -285,9 +285,11 @@ def build(output: Path):
         "Este PDF es una prueba de composición generada a partir de los archivos Markdown actuales. "
         "No es una edición crítica ni una traducción definitiva. Los capítulos 66–108 se presentan "
         "como paráfrasis originales provisionales basadas en la numeración de Charles 1917. "
-        "Las notas de variantes, reconstrucciones y testigos deben revisarse capítulo por capítulo. "
-        "Los apéndices de manuscritos y fragmentos, textos relacionados y aparato crítico completo "
-        "todavía no están incorporados a esta prueba.", styles["body"]))
+        "Los apéndices preliminares de testigos y fragmentos y de textos enoquicos relacionados se incluyen "
+        "en secciones separadas, pero siguen siendo borradores y requieren revisión documental. "
+        "El aparato crítico completo y la colación directa de manuscritos no están incorporados. "
+        "Las ilustraciones individuales de los capítulos aún no se integran en la maquetación PDF; "
+        "por ahora se conserva la cubierta de cuero y el tono de pergamino en las páginas interiores.", styles["body"]))
     doc.build(story)
 
     reader = PdfReader(str(output))
