@@ -29,7 +29,7 @@ La base es R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulo CV, transc
 - **Archivo:** `assets/illustrations/chapter_105.svg`; copia offline: `app/src/main/assets/illustrations/chapter_105.svg`.
 - **Concepto:** un maestro muestra un rollo a un grupo de oyentes jóvenes; un sendero asciende hacia un pórtico con dos figuras simbólicas, mientras un olivo y una fuente evocan paz. La escena interpreta la transmisión de sabiduría a los «hijos de la tierra» y la promesa de comunión, sin identificar literalmente a las figuras.
 - **Técnica:** SVG vectorial original de tinta sepia y tonos tierra sobre pergamino. Se conserva el concepto anterior como `chapter_105_vector_concept.svg`.
-- **Generación raster:** se probaron varias imágenes, pero las salidas repetían familias, ángeles y escenas de juicio que no corresponden específicamente a este breve pasaje. Se descartaron y no se integraron como si fueran ilustraciones del capítulo.
+- **Generación raster:** se creó una lámina original el 29-11-2026 y se integró como preview JPEG de 128×192 embebida en los dos SVG activos (editorial y Android), para lectura offline. Representa a un maestro anciano que entrega un rollo a tres jóvenes oyentes en un patio antiguo junto a un árbol y una fuente; la escena interpreta la transmisión de sabiduría sin identificar visualmente de forma dogmática la expresión «mi Hijo». El master generado mide 1024×1536 y permanece en el entorno de trabajo, aún no archivado en GitHub. La preview es para pantalla y no para impresión. Se descartaron las salidas previas genéricas.
 
 ## Fuentes consultadas
 
