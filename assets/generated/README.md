@@ -72,3 +72,12 @@ For each future generated image, record the chapter, asset path, generation date
 - Master: 1024×1536 PNG generated in the working session; not yet archived in the repository. Archive the full-resolution master before print production and calculate its checksum.
 - Subject: an elderly teacher hands a scroll to three young listeners in an ancient courtyard with a tree, spring and distant buildings. The image interprets the chapter's transmission of wisdom without assigning a literal identity to the ambiguous phrase “my Son”.
 - Status: preview integrated; master archival and visual QA for print remain pending.
+
+
+## Chapter 103 — Lamento de los justos y prosperidad aparente de los injustos (1 de diciembre de 2026)
+- Files: `assets/illustrations/chapter_103.svg` and `app/src/main/assets/illustrations/chapter_103.svg`; previous vector concept preserved as `assets/illustrations/chapter_103_vector_concept.svg`.
+- Source: original AI-generated artwork created for this project on 1 Dec 2026; no external image or stock artwork used.
+- Reader preview: 96×144 JPEG embedded in both SVG wrappers for offline display. SHA-256 of preview bytes: `92696b7b4d3eeb6c92c9899ddef789995a928508c233a76f5eb00fd969ff49a8`.
+- Master: 1024×1536 JPEG created in the working session; SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`. It is not yet archived in the repository and requires print QA.
+- Subject: oppressed workers carrying a yoke and presenting a petition to a rejecting authority; an affluent banquet in the background and memorial stones with lamps represent the apparent prosperity of sinners and the remembered righteous dead. This is a symbolic interpretation of 103:3–15, not a historical reconstruction.
+- Status: generated preview integrated in editorial and Android assets; master archival and print-size review remain pending.
