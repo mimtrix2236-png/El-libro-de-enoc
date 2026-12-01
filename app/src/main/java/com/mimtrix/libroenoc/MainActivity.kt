@@ -38,7 +38,7 @@ class MainActivity : ComponentActivity() {
     private val celestialPlayer = CelestialAudioPlayer()
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { EnocReader(celestialPlayer) }
+        setContent { BookExperience(celestialPlayer) }
     }
     override fun onStart() { super.onStart(); celestialPlayer.resume() }
     override fun onStop() { celestialPlayer.pause(); super.onStop() }
