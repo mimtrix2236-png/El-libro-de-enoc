@@ -554,3 +554,12 @@ El ambiente celestial ya está implementado en Kotlin; no es solo una especifica
 - [x] Corregido `scripts/build_book_pdf.py`: la nota final ya no afirma erróneamente que los apéndices no están incorporados. Ahora aclara que los dos apéndices preliminares sí se incluyen como borradores separados, mientras el aparato crítico completo, la colación directa y las ilustraciones individuales de capítulo siguen pendientes de integrar en el PDF.
 - [x] La nueva prueba PDF pasó en [CI run 46267046959](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46267046959), commit `3501dfbf80c70d187a6dd6924859d384689819b0`. El script verificó 108 capítulos y 231 páginas; artifact ZIP de 362.397 bytes, ID `15311723834`. Sigue siendo prueba editorial, no libro imprimible definitivo.
 - [ ] Pendiente integrar las láminas individuales en el PDF y revisar el resultado página por página; el diseño actual aplica cubierta de cuero y tono pergamino, pero no contiene todavía las ilustraciones de cada capítulo.
+
+
+## Actualización — 1 de diciembre de 2026: lámina específica del capítulo 103
+
+- [x] Generada una ilustración original capítulo-específica para 1 Enoc 103: trabajadores oprimidos bajo un yugo presentan una petición ante una autoridad que los rechaza; al fondo aparece un banquete acomodado y un nicho memorial con lámparas. La composición relaciona la prosperidad aparente de los injustos con la memoria de los justos muertos y el lamento de los justos vivos.
+- [x] Integrada una preview JPEG de 96×144 dentro de `assets/illustrations/chapter_103.svg` y su copia idéntica en `app/src/main/assets/illustrations/chapter_103.svg`. El concepto vectorial previo permanece preservado.
+- [x] Actualizados el borrador 103, el inventario de arte y la auditoría documental 101–105. La imagen se describe como interpretación simbólica, no reconstrucción histórica.
+- [ ] El master JPEG de 1024×1536 se generó localmente (SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`), pero aún no está archivado en GitHub. La preview no es calidad de impresión.
+- [ ] Pendientes: CI de esta integración, comprobación de render en dispositivo, QA a tamaño de página, integrar láminas en el PDF y continuar el cotejo crítico de los 108 capítulos. Los borradores siguen siendo paráfrasis provisionales.
