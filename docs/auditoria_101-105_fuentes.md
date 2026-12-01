@@ -81,3 +81,9 @@ Se revisaron los borradores 101–105, Charles 1917, los metadatos del papyrus g
 
 ## Cambios incorporados
 Se agregaron notas a las paráfrasis 101–105, diferenciando los testigos griegos parciales y el fragmento arameo 4Q204. No se reconstruyeron lagunas ni se presentó la paráfrasis como traducción crítica.
+
+
+## Actualización visual — capítulo 103 (1 de diciembre de 2026)
+- Se generó una lámina específica que representa el yugo de los justos vivos, su petición rechazada por una autoridad, la prosperidad aparente de una casa acomodada y un nicho memorial con lámparas para la memoria de los justos muertos.
+- La preview 96×144 JPEG se embebió en el SVG editorial y en su copia Android offline. El concepto vectorial previo se conserva. El master 1024×1536 se generó, pero aún no se archivó en GitHub.
+- La imagen es una interpretación simbólica de 103:3–8 y 103:9–15; no es reconstrucción histórica ni resuelve el pasaje corrupto de 103:12. QA de impresión pendiente.
