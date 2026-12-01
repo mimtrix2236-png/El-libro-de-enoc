@@ -195,3 +195,11 @@
 - PDF de prueba: run 46267046959, 231 páginas y 108 capítulos; artifact `15311723834` (362.397 bytes). Se corrigió el texto de estado del PDF: los dos apéndices preliminares sí están incluidos como borradores separados; el aparato crítico completo y la colación directa siguen pendientes. La maquetación todavía no integra las ilustraciones individuales de los capítulos.
 - Intentos de generación raster para el capítulo 103 produjeron escenas genéricas ajenas al contenido y fueron descartados; el SVG capítulo-específico existente se mantiene sin reemplazo.
 - Próximas tareas: archivar masters de alta resolución; revisar visualmente los 43 SVG; generar/revisar ilustraciones raster específicas donde aporten valor; integrar las láminas en el PDF; completar notas y glosario; cotejar los 108 capítulos con ediciones y testigos; prueba en dispositivo y APK release firmado.
+
+
+## 1 de diciembre de 2026 — ilustración generada del capítulo 103
+- Se generó una lámina original específica: trabajadores bajo yugo presentan una petición rechazada; al fondo, un banquete de una casa acomodada y un nicho con piedras memoriales y lámparas. El contenido visual corresponde al contraste de 103:3–8 y al lamento de 103:9–15.
+- Preview JPEG 96×144 embebida en los SVG editorial y Android; el concepto vectorial previo se conserva. SHA-256 de preview: `92696b7b4d3eeb6c92c9899ddef789995a928508c233a76f5eb00fd969ff49a8`.
+- Master JPEG 1024×1536 generado localmente, SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`; todavía no archivado en GitHub. No usar la preview como arte final de imprenta.
+- Actualizados el borrador 103, la auditoría 101–105 y el inventario de imágenes. No se modificó el contenido textual ni se afirma nueva verificación filológica.
+- Pendientes: CI, render en dispositivo, QA de impresión, integrar láminas en el PDF y cotejo crítico de los 108 capítulos.
