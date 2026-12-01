@@ -53,9 +53,11 @@ La base de lectura es R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulo
 
 ## Ilustración
 
-**Archivo:** `assets/illustrations/chapter_103.svg` (copia offline en `app/src/main/assets/illustrations/chapter_103.svg`).  
-**Escena:** una composición simbólica en dos destinos: a un lado, un libro/tabla abierto bajo una luz clara y las figuras de los justos recordados; al otro, una entrada oscura con cadenas y una llama que alude al descenso a Sheol. En primer plano, trabajadores sometidos llevan un yugo y presentan una petición ante una puerta de autoridad cerrada. La imagen representa los temas propios de 103: el registro celestial, el contraste de destinos y el lamento de los oprimidos.  
-**Técnica:** ilustración vectorial original, dibujada para este capítulo en tinta sepia y tonos tierra sobre pergamino. Se conservará el concepto anterior en `chapter_103_vector_concept.svg`. Los intentos de imagen generada disponibles para este capítulo produjeron escenas religiosas genéricas y no se adoptaron como lámina específica. Esta versión vectorial es provisional y requiere QA visual antes de impresión.
+**Archivos activos:** `assets/illustrations/chapter_103.svg` y copia offline idéntica en `app/src/main/assets/illustrations/chapter_103.svg`.  
+**Concepto vectorial anterior:** preservado en `assets/illustrations/chapter_103_vector_concept.svg`.  
+**Lámina generada:** original creada el 1-12-2026, embebida como JPEG de preview de 96×144 px dentro del SVG para lectura offline. La composición muestra a los justos vivos cargando un yugo y presentando una petición ante una autoridad que los rechaza; al fondo, una casa acomodada celebra un banquete y un nicho con piedras memoriales y lámparas evoca la memoria de los justos muertos. Estos elementos corresponden al contraste de 103:3–8 y al lamento de 103:9–15, sin representar literalmente el Sheol ni resolver detalles textuales dudosos.  
+**Master:** JPEG de 1024×1536 generado en esta sesión; SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`. Aún no está archivado en GitHub; la preview embebida es solo para el lector y no sustituye un master de impresión.  
+**Estado:** integrada en ambos árboles SVG; pendiente QA de color, detalle y reproducción a tamaño de página antes de aprobarla para imprenta.
 
 ## Fuentes consultadas y bibliografía de trabajo
 
