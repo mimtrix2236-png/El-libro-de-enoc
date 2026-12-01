@@ -563,3 +563,10 @@ El ambiente celestial ya está implementado en Kotlin; no es solo una especifica
 - [x] Actualizados el borrador 103, el inventario de arte y la auditoría documental 101–105. La imagen se describe como interpretación simbólica, no reconstrucción histórica.
 - [ ] El master JPEG de 1024×1536 se generó localmente (SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`), pero aún no está archivado en GitHub. La preview no es calidad de impresión.
 - [ ] Pendientes: CI de esta integración, comprobación de render en dispositivo, QA a tamaño de página, integrar láminas en el PDF y continuar el cotejo crítico de los 108 capítulos. Los borradores siguen siendo paráfrasis provisionales.
+
+
+## Verificación CI — 1 de diciembre de 2026
+
+- [x] Android: run [46656733931](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656733931), commit `133ef3dc3f5c811d58c1a3479dafc3610cb9947c`. Pasaron `:app:testDebugUnitTest` y `:app:assembleDebug`; ambos reportaron `BUILD SUCCESSFUL`. Artifact APK debug ID `15492705948`, 9.320.151 bytes; digest del ZIP `sha256:eb0ca89f38156ff44fe31760a46d2d67b21a6f3ed9f63adf0985eb2b1bcf5e36`. No es release firmado ni prueba en teléfono físico.
+- [x] PDF de prueba: run [46656696087](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656696087), commit `b626c88948edced8ae1e6a972b74058fa12f5f9a`. El script verificó 108 capítulos y 231 páginas; artifact ID `15492765721`, 362.567 bytes. Es una prueba editorial; no incluye todavía las láminas individuales de capítulo y no es el PDF imprimible final.
+- [ ] Pendientes sin cambio: archivar el master de 103 en GitHub, QA de impresión, integrar ilustraciones individuales en PDF, revisar visualmente el resto de las láminas, cotejo crítico completo, prueba física y APK release firmado.

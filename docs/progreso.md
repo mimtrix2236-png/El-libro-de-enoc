@@ -203,3 +203,10 @@
 - Master JPEG 1024×1536 generado localmente, SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`; todavía no archivado en GitHub. No usar la preview como arte final de imprenta.
 - Actualizados el borrador 103, la auditoría 101–105 y el inventario de imágenes. No se modificó el contenido textual ni se afirma nueva verificación filológica.
 - Pendientes: CI, render en dispositivo, QA de impresión, integrar láminas en el PDF y cotejo crítico de los 108 capítulos.
+
+
+## Verificación CI — 1 de diciembre de 2026
+
+- [x] Android: run [46656733931](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656733931), commit `133ef3dc3f5c811d58c1a3479dafc3610cb9947c`. Pasaron `:app:testDebugUnitTest` y `:app:assembleDebug`; ambos reportaron `BUILD SUCCESSFUL`. Artifact APK debug ID `15492705948`, 9.320.151 bytes; digest del ZIP `sha256:eb0ca89f38156ff44fe31760a46d2d67b21a6f3ed9f63adf0985eb2b1bcf5e36`. No es release firmado ni prueba en teléfono físico.
+- [x] PDF de prueba: run [46656696087](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656696087), commit `b626c88948edced8ae1e6a972b74058fa12f5f9a`. El script verificó 108 capítulos y 231 páginas; artifact ID `15492765721`, 362.567 bytes. Es una prueba editorial; no incluye todavía las láminas individuales de capítulo y no es el PDF imprimible final.
+- [ ] Pendientes sin cambio: archivar el master de 103 en GitHub, QA de impresión, integrar ilustraciones individuales en PDF, revisar visualmente el resto de las láminas, cotejo crítico completo, prueba física y APK release firmado.
