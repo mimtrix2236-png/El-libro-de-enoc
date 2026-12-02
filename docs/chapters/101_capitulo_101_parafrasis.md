@@ -42,9 +42,11 @@
 
 ## Ilustración del capítulo
 
-Archivo principal: `assets/illustrations/chapter_101.svg`; copia offline: `app/src/main/assets/illustrations/chapter_101.svg`. Se conserva el concepto vectorial anterior en `assets/illustrations/chapter_101_vector_concept.svg`.
+Archivo principal: `assets/illustrations/chapter_101.svg`; copia offline: `app/src/main/assets/illustrations/chapter_101.svg`. El concepto vectorial anterior se conserva en `assets/illustrations/chapter_101_vector_concept.svg`.
 
-Escena: Enoc observa desde un promontorio rocoso un barco antiguo zarandeado por olas y viento. La costa de arena delimita las aguas; nubes densas y lluvia contenida evocan la imagen de las ventanas del cielo. Peces y una zona de mar que retrocede aluden a 101:6–7. La escena es una interpretación simbólica del capítulo, no una reconstrucción histórica.
+**Lámina generada para esta edición (2 de diciembre de 2026):** Enoc aparece en un promontorio rocoso frente a un barco antiguo zarandeado por el mar y el viento. Las nubes densas y la luz que se abre sobre el horizonte evocan el discurso sobre el poder del Creador y la vulnerabilidad de los navegantes. Es una interpretación simbólica del capítulo, no una reconstrucción histórica ni una escena literal de un único versículo.
+
+La copia offline contiene una vista previa JPEG de 128×192 px embebida en el SVG (7.130 bytes; SHA-256 `afc771d14f2ff04453a65375ac83bf40cebb5c7d4542589670a21fed79f86898`). El master generado de 1024×1536 px se convirtió a JPEG de calidad 92 y permanece en el entorno de trabajo como `/mnt/data/chapter_101_master.jpg` (1.322.934 bytes; SHA-256 `c97c00fc8a1a2de224fbb8dc1d9f566ef26e529da3e43c751b1d371109b27c9c`); **todavía no está archivado en el repositorio y no debe tratarse como master de impresión publicado**.
 
 ## Fuentes de trabajo
 
