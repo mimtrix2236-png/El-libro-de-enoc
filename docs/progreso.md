@@ -262,3 +262,9 @@
 - Los antiguos conceptos vectoriales se conservaron cuando existían. La preview generada de 106 queda como antecedente no fiable; el PDF debe usar el nuevo `chapter_106.svg` si falla la preview.
 - Se actualizó la documentación individual de los cuatro capítulos para describir el recurso activo y dejar constancia de que las previews raster anteriores no se consideran masters de imprenta archivados.
 - El generador PDF ahora puede recurrir a un concepto vectorial específico o al SVG principal del mismo capítulo. **Pendiente:** ejecutar nuevamente el PDF y Android CI; inspeccionar todas las páginas ilustradas; archivar masters raster de alta resolución; completar cotejo crítico y edición imprimible. No se declara terminado el libro.
+
+
+## 2 de diciembre de 2026 — cobertura de CI para cambios de ilustraciones
+
+- Se amplió el filtro de rutas de `Book PDF editorial proof` para incluir `assets/illustrations/**`. Así, las próximas sustituciones o correcciones de láminas dispararán la generación y validación del PDF aunque no cambie el texto de un capítulo.
+- El commit de las nuevas láminas 95, 99, 103 y 106 ya está en la rama del PR; queda pendiente observar la nueva ejecución Android/PDF y corregir cualquier SVG adicional que no renderice.
