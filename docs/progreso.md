@@ -289,3 +289,12 @@
 
 - Se retiró del front matter el encabezado `Dedicatoria` con el texto provisional “Espacio reservado para la dedicatoria del autor”. Al no existir una dedicatoria aprobada, se evita publicar un placeholder; la página podrá incorporarse cuando el autor aporte un texto definitivo.
 - El prólogo y la introducción continúan identificados honestamente como borradores editoriales. No se presentan como aparato académico concluido.
+
+
+## 2 de diciembre de 2026 — verificación de artefactos Android y PDF
+
+- En el commit `5fdaf942aeb0c9485b7e1a8293c773abcb29a49d`, el workflow Android [46910860569](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46910860569) terminó correctamente: comprobación de portada y 43 ilustraciones offline, pruebas del catálogo, ensamblado del APK debug y subida del artefacto. El ZIP del APK tiene digest `sha256:8eee84ecab95f3cbf73165ae6e1883517e0bcc5b9c9bfc8efa5035f506225f68`.
+- La prueba PDF [46910837971](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46910837971) terminó correctamente sin advertencias de renderizado: 261 páginas, 108 capítulos y 43 ilustraciones integradas. SHA-256 del PDF generado: `53f33ece34d6ebce58feb46cc076b62eee53b6ebd6e34630534a07272fbe2baa`.
+- Se descargaron y verificaron los dos artefactos. El PDF incluye portada, prólogo, introducción, índice, apéndices I y II, referencias a 4Q212/4Q203 y textos relacionados; ya no contiene el placeholder de dedicatoria. El APK incluye la portada SVG, 43 ilustraciones de capítulo y los recursos adaptive launcher; no contiene las rutas retiradas `chapter_106_generated.svg` ni `chapter_107_generated.svg`.
+- **Límite de QA:** el APK es debug y se compiló correctamente, pero aún no se instaló ni probó en un teléfono físico. El PDF sigue siendo prueba editorial, no una edición crítica final ni un PDF de imprenta aprobado.
+- **Siguiente tramo:** integrar/crear ilustraciones para capítulos 1–65; continuar la auditoría textual de 1–108 con ediciones y estudios fiables, manteniendo visibles las lagunas y variantes; archivar masters de ilustración de alta resolución; completar pruebas reales de lectura y preparar build release firmado.
