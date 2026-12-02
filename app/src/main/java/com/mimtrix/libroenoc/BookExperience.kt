@@ -59,16 +59,36 @@ private val frontMatterPages = listOf(
         titlePage = true
     ),
     FrontMatterPage(
+        "Dedicatoria",
+        "Espacio reservado para la dedicatoria del autor."
+    ),
+    FrontMatterPage(
+        "Nota editorial",
+        "Esta edición digital se propone presentar 1 Enoc con una lectura ordenada, referencias de contexto y un diseño inspirado en manuscritos y libros antiguos. La colección conocida como 1 Enoc no es una obra escrita de una sola vez: reúne composiciones de distintos períodos y tradiciones. La edición completa de 108 capítulos se conserva en Ge'ez (etíope clásico); fragmentos arameos y testimonios griegos permiten estudiar su transmisión. Por eso, el texto principal, las variantes, los fragmentos y las explicaciones se identificarán por separado.\n\nNo se incorporarán reconstrucciones como si fueran pasajes conservados. Antes de publicar una traducción, se comprobarán su fuente, su estado de derechos y las diferencias textuales relevantes."
+    ),
+    FrontMatterPage(
         "Prólogo",
         "El Libro de Enoc ocupa un lugar singular en la literatura antigua. Sus visiones, relatos sobre seres celestiales, viajes por regiones del cosmos, enseñanzas sobre justicia y reflexiones acerca del destino de la humanidad han sido leídos y estudiados durante siglos. Bajo el nombre de Enoc se transmitieron escritos que reflejan diversas épocas y preocupaciones religiosas.\n\nEsta edición busca acompañar al lector sin confundir historia, texto y tradición interpretativa. Se ofrecerá una guía de lectura, un índice de secciones, notas breves y un apéndice documental. Cuando los manuscritos no permitan recuperar una lectura completa, se indicará la condición fragmentaria y no se rellenará el vacío con texto inventado."
     ),
     FrontMatterPage(
-        "Introducción histórica",
-        "Los estudios académicos describen 1 Enoc como una colección de escritos en torno a Enoc, compuesta en etapas y en su mayor parte originalmente en arameo. La colección se divide habitualmente en cinco grandes unidades: Libro de los Vigilantes (1–36), Parábolas (37–71), Libro Astronómico (72–82), Visiones de los Sueños (83–90) y Epístola de Enoc (91–108). La tradición etíope conserva la obra completa, mientras que los fragmentos de Qumrán y los testimonios griegos son importantes para estudiar su historia textual.\n\nLos fragmentos arameos de Qumrán no conservan todas las secciones: la ausencia de una sección en los restos hallados no demuestra por sí sola que nunca haya circulado en ese entorno. Las diferencias entre testimonios se estudiarán con prudencia y se anotarán cuando sean relevantes."
+        "Prólogo (continuación)",
+        "El objetivo es que el libro pueda leerse en la aplicación como una obra continua y, posteriormente, prepararse con cuidado para una edición imprimible. Los borradores de los capítulos 66–108 se identifican como paráfrasis provisionales basadas en la numeración de Charles 1917; no deben confundirse con traducciones literales ni con una edición crítica. La revisión final deberá distinguir el texto transmitido, los suplementos del traductor, las reconstrucciones, las variantes de testigos y las hipótesis histórico-literarias."
     ),
     FrontMatterPage(
-        "Criterio editorial",
-        "Esta edición digital presenta 1 Enoc con referencias de contexto y un diseño inspirado en manuscritos y libros antiguos. El texto principal, las variantes, los fragmentos y las explicaciones se identifican por separado.\n\nLos capítulos 66–108 se ofrecen como paráfrasis provisionales basadas en ediciones y transcripciones de trabajo, principalmente la numeración de R. H. Charles (1917). No son traducciones literales ni una edición crítica. Los suplementos, lagunas, reconstrucciones y diferencias entre testigos deben permanecer señalados."
+        "Introducción histórica",
+        "Los estudios académicos describen 1 Enoc como una colección de escritos en torno a Enoc, compuesta en etapas y en su mayor parte originalmente en arameo. La colección se divide habitualmente en cinco grandes unidades: Libro de los Vigilantes (1–36), Parábolas (37–71), Libro Astronómico (72–82), Visiones de los Sueños (83–90) y Epístola de Enoc (91–108). La tradición etíope conserva la obra completa, mientras que los fragmentos de Qumrán y los testimonios griegos permiten reconstruir su historia textual."
+    ),
+    FrontMatterPage(
+        "Introducción histórica (continuación)",
+        "Los fragmentos arameos de Qumrán no conservan todas las secciones: la ausencia de una sección en los restos hallados no demuestra por sí sola que nunca haya circulado en ese entorno. Las diferencias entre testimonios se estudiarán con prudencia y se anotarán cuando sean relevantes."
+    ),
+    FrontMatterPage(
+        "Referencias de consulta inicial",
+        "James C. VanderKam, “The Book of Enoch and the Qumran Scrolls”, The Oxford Handbook of the Dead Sea Scrolls, Oxford Academic, DOI: 10.1093/oxfordhb/9780199207237.003.0011.\n\nOnline Critical Pseudepigrapha, entrada y aparato introductorio de 1 Enoch: https://pseudepigrapha.org/reader.html?doc=1En.xml\n\nLoren T. Stuckenbruck, estudios sobre las tradiciones enóquicas tempranas y los manuscritos del Mar Muerto.\n\nEstas son referencias de consulta inicial; no implican que todos los pasajes de esta edición hayan sido cotejados con ellas."
+    ),
+    FrontMatterPage(
+        "Organización de los apéndices",
+        "Los materiales documentales se mantendrán separados del cuerpo de 1 Enoc. El primer apéndice resume los testigos y fragmentos conocidos, con rangos de correspondencia y límites de evidencia. El segundo distingue obras y tradiciones relacionadas —Libro de los Gigantes, 2 Enoc, 3 Enoc y materiales noáquicos— para evitar que se confundan con capítulos adicionales de la colección de 108 capítulos. Ambos apéndices son borradores documentales y deberán revisarse antes de la edición imprimible definitiva."
     )
 )
 
