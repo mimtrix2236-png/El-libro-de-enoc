@@ -1,10 +1,10 @@
 # Arte por capítulo
 
-Ilustraciones SVG vectoriales originales de primera pasada, tinta sepia y tonos tierra sobre pergamino. Son escenas específicas, no decoraciones genéricas. Aún falta revisión artística, integración en el lector Android y, si se decide, crear versiones de mayor detalle con generación de imagen.
+Los recursos activos son SVG específicos por capítulo, con tinta sepia y tonos tierra sobre pergamino envejecido. Algunos conservan ilustraciones vectoriales y otros incluyen una preview raster generada incrustada para lectura Android sin conexión. Las previews de pantalla no son masters de imprenta y todas requieren revisión visual antes de aprobarse.
 
 | Capítulo | Archivo | Escena |
 |---|---|---|
-| 66 | chapter_66.svg | Ángel que contiene las aguas subterráneas |
+| 66 | chapter_66.svg | Ángel alado que mantiene cerrada la compuerta de las aguas subterráneas; preview generada integrada |
 | 67 | chapter_67.svg | Noé, estructura del arca y valle de aguas/fuego |
 | 68 | chapter_68.svg | Miguel y Rafael ante la revelación y el rollo |
 | 69 | chapter_69.svg | Registro angelical, juramento y orden cósmico |
@@ -95,3 +95,12 @@ Ilustraciones SVG vectoriales originales de primera pasada, tinta sepia y tonos 
 - `chapter_108.svg`: SVG vectorial específico de la admonición final: nube profunda, llama, montañas luminosas, libros celestes, justos en luz y pecadores en oscuridad.
 - El concepto vectorial previo se conserva como `chapter_108_vector_concept.svg` en assets editoriales y Android.
 - Los intentos de generación raster se descartaron porque devolvieron escenas genéricas de familia y ángeles, no la visión descrita en el capítulo. El vector actual es una lámina editorial provisional, pendiente de QA de imprenta.
+
+
+## Preview generada integrada — capítulo 66 (2 de diciembre de 2026)
+
+- `assets/illustrations/chapter_66.svg` y `app/src/main/assets/illustrations/chapter_66.svg` contienen la misma preview JPEG de 128×192 px, embebida en SVG para uso offline.
+- La escena muestra un ángel que contiene una compuerta monumental de piedra y bronce mientras las aguas subterráneas se agitan detrás; la luz superior representa el mandato de mantenerlas bajo control.
+- El vector anterior se preservó como `chapter_66_vector_concept.svg` en ambos árboles.
+- Preview JPEG SHA-256: `b4b417ad0b60e9e85b00bcbfc05cbe65e55d0c18543987cf55c8bf394a3df8a8`. Master PNG 1024×1536 SHA-256: `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`.
+- El master de alta resolución aún no está archivado en GitHub; la preview sirve para pantalla y no es apta como lámina final de impresión.

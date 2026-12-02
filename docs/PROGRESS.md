@@ -1,3 +1,15 @@
+## Estado consolidado — 2 de diciembre de 2026
+
+- Los **108 archivos canónicos** de capítulo están presentes. Los capítulos 66–108 cuentan con 43 borradores individuales; siguen siendo paráfrasis provisionales y requieren auditoría de uniformidad y cotejo crítico.
+- Hay **43 ilustraciones SVG específicas** para 66–108 y copias offline en Android. A esta fecha, **16 de 43** incorporan una preview raster generada en el recurso activo: 66, 89, 92, 94, 95, 97, 99, 100, 101, 102, 103, 104, 105, 106, 107 y 108. Los otros **27** conservan por ahora el vector conceptual como recurso principal. La preview de capítulo 76 sigue separada y no integrada.
+- El capítulo 66 se amplió a tres unidades (66:1–3) y se cambió la etiqueta del catálogo Android de «traducción de trabajo» a «paráfrasis original provisional». Se registran el suplemento de Charles en 66:1 y la ambigüedad narrativa de 66:3 sin reconstrucciones.
+- La ilustración generada de 66 se integra como preview JPEG 128×192 dentro del SVG editorial y Android; el vector anterior se conserva como `chapter_66_vector_concept.svg`. El master 1024×1536 aún no está archivado en GitHub.
+- **Pendiente editorial:** cotejo directo Ge'ez/griego/arameo/latín donde exista testimonio, revisión de variantes, QA visual de las 43 láminas, masters de imprenta, notas/glosario/apéndices y PDF final.
+- **Pendiente Android:** QA visual/funcional en teléfono real, revisión del lector en tamaños pequeños, APK release firmado y verificado. Las verificaciones previas de CI corresponden a commits anteriores; el commit de esta actualización debe pasar CI por separado.
+- No se afirma colación directa de manuscritos ni aprobación final de arte. No existe todavía PDF imprimible final ni APK release verificado.
+
+---
+
 # Seguimiento de producción — Libro de Enoc
 
 ## Estado consolidado — 28 de noviembre de 2026

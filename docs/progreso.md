@@ -233,3 +233,14 @@
 - Android: GitHub Actions `Android build`, ejecución [#46898989303](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46898989303), commit `720f45a09163c93ef669c038451d33df327642b8`: **correcto**. Pasaron `testDebugUnitTest` y `assembleDebug`; se subió el artefacto `el-libro-de-enoc-debug-apk` (9.395.184 bytes; SHA-256 `a3d9159890db59f192fac0be92b51731428b95511e3c4748c85eec16266d9949`; vence el 1 de enero de 2027). Es un APK de depuración, no un APK release firmado ni una prueba en teléfono físico.
 - PDF: GitHub Actions `Book PDF editorial proof`, ejecución [#46898702522](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46898702522), commit `ef2ebe861c4cf64b71fc64186093ce1d7156e7ca`: **correcto**. El verificador informó 108 capítulos y 232 páginas; se subió `el-libro-de-enoc-pdf-prueba-editorial` (363.533 bytes; SHA-256 `8e8605be3d88b470461f82940464365502d5aa9a44eefda8997aa874f74e358b`; vence el 1 de enero de 2027). Es una prueba editorial automatizada, todavía no la edición imprimible final: falta revisión visual, aparato completo, ilustraciones finales y comprobación tipográfica.
 - La rama sigue en el PR #1, en borrador y sin fusionar. El éxito de CI valida compilación y empaquetado debug en GitHub Actions; no sustituye pruebas de uso en un dispositivo.
+
+
+## 2 de diciembre de 2026 — capítulo 66: paráfrasis versicular e ilustración generada
+
+- Reemplacé el resumen de tres puntos por una paráfrasis original separada en 66:1–3; quedó explícito que no es traducción literal ni edición crítica.
+- Registré el suplemento editorial `[abide and]` de Charles en 66:1 y la frase abrupta de 66:3. La lectura de la voz como Noé se presenta como interpretación contextual de Heiser, no como variante ni certeza textual.
+- Fuentes de trabajo: Charles 1917, cap. LXVI (Wikisource y ROJC), y el comentario secundario de Michael S. Heiser, vol. II, comentario a 66:1–3. No se cotejó directamente Ge'ez, fotografías de manuscritos ni aparato crítico completo.
+- Generé una lámina específica: ángel alado conteniendo una compuerta de las aguas subterráneas. La preview JPEG 128×192 quedó embebida en los SVG editorial y Android; el concepto vectorial anterior se conserva como `chapter_66_vector_concept.svg`.
+- Master PNG 1024×1536 SHA-256 `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`; no está archivado en GitHub. Preview SHA-256 `b4b417ad0b60e9e85b00bcbfc05cbe65e55d0c18543987cf55c8bf394a3df8a8`.
+- Actualicé el catálogo Android para identificar el capítulo como paráfrasis provisional y mostrar las tres unidades 66:1–3.
+- **Pendiente:** CI tras este commit, QA visual en dispositivo, cotejo filológico y archivo del master de impresión. Siguiente capítulo en secuencia: 67.
