@@ -28,7 +28,7 @@ El capítulo presenta las aguas subterráneas como una fuerza de juicio que perm
 - **Archivo activo:** `assets/illustrations/chapter_66.svg`; copia offline idéntica: `app/src/main/assets/illustrations/chapter_66.svg`.
 - **Concepto vectorial anterior preservado:** `assets/illustrations/chapter_66_vector_concept.svg` y su copia Android.
 - **Lámina generada para esta edición (2-12-2026):** un ángel alado contiene una compuerta monumental de piedra y bronce mientras las aguas subterráneas se agitan detrás. La luz que desciende desde la bóveda representa el mandato superior que mantiene las aguas bajo control. Es una interpretación visual del capítulo, no una reconstrucción histórica.
-- **Preview offline:** JPEG de 128×192 px embebido en el SVG; SHA-256 `b4b417ad0b60e9e85b00bcbfc05cbe65e55d0c18543987cf55c8bf394a3df8a8`.
+- **Preview offline:** JPEG de 96×144 px embebido en el SVG; SHA-256 `1bb55e9bb67bda799420cbc02f6abdb6e1dde374dc75648ba2e3bf248e4cea1a`.
 - **Master generado:** PNG de 1024×1536 px, SHA-256 `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`. El master permanece en el entorno de trabajo y todavía no está archivado en GitHub; la preview móvil no debe usarse como master de imprenta.
 
 ## Fuentes consultadas

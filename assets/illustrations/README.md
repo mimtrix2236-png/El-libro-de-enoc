@@ -99,8 +99,8 @@ Los recursos activos son SVG específicos por capítulo, con tinta sepia y tonos
 
 ## Preview generada integrada — capítulo 66 (2 de diciembre de 2026)
 
-- `assets/illustrations/chapter_66.svg` y `app/src/main/assets/illustrations/chapter_66.svg` contienen la misma preview JPEG de 128×192 px, embebida en SVG para uso offline.
+- `assets/illustrations/chapter_66.svg` y `app/src/main/assets/illustrations/chapter_66.svg` contienen la misma preview JPEG de 96×144 px, embebida en SVG para uso offline.
 - La escena muestra un ángel que contiene una compuerta monumental de piedra y bronce mientras las aguas subterráneas se agitan detrás; la luz superior representa el mandato de mantenerlas bajo control.
 - El vector anterior se preservó como `chapter_66_vector_concept.svg` en ambos árboles.
-- Preview JPEG SHA-256: `b4b417ad0b60e9e85b00bcbfc05cbe65e55d0c18543987cf55c8bf394a3df8a8`. Master PNG 1024×1536 SHA-256: `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`.
+- Preview JPEG SHA-256: `1bb55e9bb67bda799420cbc02f6abdb6e1dde374dc75648ba2e3bf248e4cea1a`. Master PNG 1024×1536 SHA-256: `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`.
 - El master de alta resolución aún no está archivado en GitHub; la preview sirve para pantalla y no es apta como lámina final de impresión.

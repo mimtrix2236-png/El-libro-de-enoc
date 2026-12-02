@@ -66,8 +66,8 @@ Estos SVG son composiciones vectoriales específicas de capítulo; no se los cla
 
 ## Addendum — 2 de diciembre de 2026
 
-- Se generó una lámina específica para el capítulo 66: ángel alado que contiene una compuerta de piedra y bronce frente a las aguas subterráneas. La preview JPEG de 128×192 px está embebida en `assets/illustrations/chapter_66.svg` y en la copia Android; el vector conceptual previo se preservó como `chapter_66_vector_concept.svg` en ambos árboles.
+- Se generó una lámina específica para el capítulo 66: ángel alado que contiene una compuerta de piedra y bronce frente a las aguas subterráneas. La preview JPEG de 96×144 px está embebida en `assets/illustrations/chapter_66.svg` y en la copia Android; el vector conceptual previo se preservó como `chapter_66_vector_concept.svg` en ambos árboles.
 - El inventario actualizado cuenta **16/43** capítulos con preview raster generada integrada: 66, 89, 92, 94, 95, 97, 99, 100, 101, 102, 103, 104, 105, 106, 107 y 108. Permanecen **27/43** con SVG vectorial como recurso principal: 67–88, 90, 91, 93, 96 y 98.
 - La preview de 76 continúa como archivo separado no integrado. Las previews son recursos de pantalla, no masters de imprenta.
-- Master de capítulo 66: PNG 1024×1536, SHA-256 `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`; no archivado en GitHub. Preview embebida: SHA-256 `b4b417ad0b60e9e85b00bcbfc05cbe65e55d0c18543987cf55c8bf394a3df8a8`.
+- Master de capítulo 66: PNG 1024×1536, SHA-256 `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`; no archivado en GitHub. Preview embebida: SHA-256 `1bb55e9bb67bda799420cbc02f6abdb6e1dde374dc75648ba2e3bf248e4cea1a`.
 - Esta auditoría comprueba presencia, ruta y hash de preview, no aprobación artística, fidelidad textual ni calidad de impresión. El QA de pantalla física y la revisión de las 43 escenas siguen pendientes.
