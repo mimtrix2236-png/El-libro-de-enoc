@@ -274,3 +274,12 @@
 
 - Se retiró `assets/illustrations/chapter_106_generated.svg`: su PNG incrustado fallaba al ser leído por libpng durante la composición. La ilustración vectorial específica `chapter_106.svg` queda como recurso activo editorial y Android, y el PDF ya puede usarla directamente sin advertencia.
 - Se corrigió el índice de capítulos para no enlazar el archivo retirado. La generación PDF se dispara también ante cambios en `assets/illustrations/**`.
+
+
+## 2 de diciembre de 2026 — QA de PDF y corrección de navegación/activos Android
+
+- En el commit `f794ed374ead45fe565e2a80fd1a08df35a8408d`, GitHub Actions completó **Android build** y **Book PDF editorial proof** correctamente. La prueba editorial produjo 261 páginas, contiene los 108 capítulos e integró 43 ilustraciones; no registró advertencias de renderizado. El PDF sigue siendo una prueba editorial provisional, no una edición crítica final.
+- Se descargó e inspeccionó el PDF: portada de cuero, páginas de pergamino, prólogo/introducción, índice y láminas de los capítulos 66, 95, 99, 103, 106 y 108 aparecen en la composición. El APK debug empaqueta la portada y 43 SVG offline.
+- La inspección del código detectó un error de ruta que el compilador no podía descubrir: el lector pedía `chapter_106_generated.svg`, una preview retirada por estar dañada. Se corrigió el selector para usar `chapter_106.svg`; también se retiraron referencias antiguas a `chapter_107_generated.svg`, que no existe. Se elimina la copia Android de la preview 106.
+- Se corrigió el eje de giro: al avanzar, la hoja pivota por el borde derecho; al retroceder, por el izquierdo, como en un libro físico.
+- Se añadió una comprobación automática al workflow Android para verificar la portada y las 43 ilustraciones offline antes de compilar. **Pendiente:** ejecutar CI sobre este ajuste, instalar/probar en un dispositivo real y continuar el cotejo textual y la preparación editorial final.

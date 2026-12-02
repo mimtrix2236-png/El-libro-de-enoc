@@ -504,7 +504,7 @@ private fun ReadingScreen(
                     Box(
                         Modifier.fillMaxSize().graphicsLayer {
                             rotationY = rotation.value
-                            transformOrigin = if (direction > 0) TransformOrigin(0f, .5f) else TransformOrigin(1f, .5f)
+                            transformOrigin = if (direction > 0) TransformOrigin(1f, .5f) else TransformOrigin(0f, .5f)
                             cameraDistance = 28f * density
                             shadowElevation = 18f * density
                             clip = true
@@ -640,7 +640,7 @@ private fun ChapterIllustration(fileName: String) {
 }
 
 private fun chapterArtPath(number: Int): String = when (number) {
-    92, 97, 106 -> "chapter_" + number + "_generated.svg"
+    92, 97 -> "chapter_" + number + "_generated.svg"
     else -> "chapter_" + number + ".svg"
 }
 

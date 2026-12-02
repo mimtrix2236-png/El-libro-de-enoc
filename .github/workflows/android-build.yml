@@ -21,6 +21,24 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Verify offline chapter illustrations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          root = Path("app/src/main/assets")
+          missing = []
+          if not (root / "book_cover.svg").is_file():
+              missing.append("book_cover.svg")
+          art = root / "illustrations"
+          for number in range(66, 109):
+              name = f"chapter_{number}_generated.svg" if number in (92, 97) else f"chapter_{number}.svg"
+              if not (art / name).is_file():
+                  missing.append(f"illustrations/{name}")
+          if missing:
+              raise SystemExit("Faltan recursos offline: " + ", ".join(missing))
+          print("Portada y 43 ilustraciones offline verificadas.")
+          PY
       - name: Run catalog unit tests
         run: gradle :app:testDebugUnitTest
       - name: Assemble debug APK
