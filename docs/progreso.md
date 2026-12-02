@@ -283,3 +283,9 @@
 - La inspección del código detectó un error de ruta que el compilador no podía descubrir: el lector pedía `chapter_106_generated.svg`, una preview retirada por estar dañada. Se corrigió el selector para usar `chapter_106.svg`; también se retiraron referencias antiguas a `chapter_107_generated.svg`, que no existe. Se elimina la copia Android de la preview 106.
 - Se corrigió el eje de giro: al avanzar, la hoja pivota por el borde derecho; al retroceder, por el izquierdo, como en un libro físico.
 - Se añadió una comprobación automática al workflow Android para verificar la portada y las 43 ilustraciones offline antes de compilar. **Pendiente:** ejecutar CI sobre este ajuste, instalar/probar en un dispositivo real y continuar el cotejo textual y la preparación editorial final.
+
+
+## 2 de diciembre de 2026 — limpieza del material de apertura
+
+- Se retiró del front matter el encabezado `Dedicatoria` con el texto provisional “Espacio reservado para la dedicatoria del autor”. Al no existir una dedicatoria aprobada, se evita publicar un placeholder; la página podrá incorporarse cuando el autor aporte un texto definitivo.
+- El prólogo y la introducción continúan identificados honestamente como borradores editoriales. No se presentan como aparato académico concluido.
