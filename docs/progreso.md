@@ -268,3 +268,9 @@
 
 - Se amplió el filtro de rutas de `Book PDF editorial proof` para incluir `assets/illustrations/**`. Así, las próximas sustituciones o correcciones de láminas dispararán la generación y validación del PDF aunque no cambie el texto de un capítulo.
 - El commit de las nuevas láminas 95, 99, 103 y 106 ya está en la rama del PR; queda pendiente observar la nueva ejecución Android/PDF y corregir cualquier SVG adicional que no renderice.
+
+
+## 2 de diciembre de 2026 — retiro de la preview dañada del capítulo 106
+
+- Se retiró `assets/illustrations/chapter_106_generated.svg`: su PNG incrustado fallaba al ser leído por libpng durante la composición. La ilustración vectorial específica `chapter_106.svg` queda como recurso activo editorial y Android, y el PDF ya puede usarla directamente sin advertencia.
+- Se corrigió el índice de capítulos para no enlazar el archivo retirado. La generación PDF se dispara también ante cambios en `assets/illustrations/**`.
