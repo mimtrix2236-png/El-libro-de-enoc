@@ -218,3 +218,12 @@
 - Se agregó un icono vectorial de libro abierto con fondo cuero y páginas pergamino, y se declaró en el Manifest como icono launcher y round icon. El nombre visible de la app queda como “Libro de Enoc”.
 - Cambios realizados en rama `feature/immersive-book-reader`; requieren revisión de CI. No se afirma aún que compile, que la animación física de doblado esté terminada (el gesto cambia página, la simulación de curvatura aún es básica), ni que el icono se haya comprobado en un dispositivo. Tampoco se ha probado el lector en pantalla pequeña.
 - Próximo: compilar y corregir errores, mejorar la transición para que el pliegue sea visible y ocupe toda la carilla, completar portada/prólogo real y QA en Android; después integrar en main si pasa las pruebas.
+
+
+## 2 de diciembre de 2026 — revisión estructural, lámina 101 y lector
+- Se revalidó la secuencia editorial: los 43 borradores de los capítulos 66–108 existen en archivos numerados consecutivos; los 43 contienen marcas de provisionalidad, fuentes y una referencia de ilustración. Se verificaron además 43 SVG editoriales y 43 copias offline Android. Es una comprobación de integridad estructural, no una colación crítica ni una certificación de calidad de todas las láminas.
+- Se generó una ilustración específica para 1 Enoc 101 y se integró un preview JPEG 128×192 en los SVG editorial y Android. El concepto vectorial anterior quedó preservado. El master 1024×1536 está en el entorno de trabajo, pero todavía no está archivado en GitHub.
+- Se amplió `BookExperience.kt`: portada SVG de cuero marrón, prólogo e introducción de la front matter, índice con búsqueda y filtro de marcadores, guardado de capítulo/página, marcadores persistentes, tamaño de letra, modo nocturno, control del ambiente sonoro y transición animada de vuelta de página. La implementación es nueva y **aún no se considera verificada por CI ni por prueba física**.
+- Se corrigió el recurso de fondo de los iconos adaptativos mediante un recurso de color Android válido y se refinó el vector del libro para el launcher.
+- La rama `feature/immersive-book-reader` y el PR #1 siguen pendientes de CI y QA. No se declara compilación ni integración en `main`.
+- Próximos pasos: revisar el resultado de CI y corregir errores; probar el pliegue, el índice y el desbordamiento en pantallas pequeñas; archivar los masters de ilustración; completar las láminas que aún solo tienen conceptos; integrar las ilustraciones en el PDF imprimible y ejecutar QA editorial y de impresión.
