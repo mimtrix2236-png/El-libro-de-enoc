@@ -253,3 +253,12 @@
 - El generador PDF ahora intenta recurrir al archivo `chapter_NN_vector_concept.svg` si un SVG principal no puede rasterizarse; deja una advertencia visible y falla si tampoco puede renderizar la alternativa. Esto no sustituye la corrección del recurso activo ni convierte un concepto en master de imprenta.
 - Se corrigió en el índice de capítulos la referencia con mayúsculas incorrectas a `docs/PROGRESS.md` y se retiró el enlace a un archivo `chapter_107_generated.svg` que no existe en el repositorio.
 - **Verificación pendiente:** esperar la nueva ejecución PDF sobre este commit y comprobar si aparecen otras láminas con datos raster dañados. No se declara PDF final, masters archivados, ni edición imprimible terminada.
+
+
+## 2 de diciembre de 2026 — reemplazo de previews dañadas en cuatro capítulos
+
+- La ejecución PDF [46908234101](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46908234101) confirmó que, tras reparar el capítulo 66, las imágenes de 95, 99 y 103 no se podían decodificar y que la preview PNG del 106 fallaba en libpng. El generador pudo recurrir a los SVG de concepto para 95, 99 y 103, pero no existía un concepto separado para 106.
+- Se sustituyeron los recursos activos de 95, 99, 103 y 106 por nuevas láminas vectoriales originales y específicas: Enoc y la balanza injusta (95); idolatría, medidas falsas y opresión (99); memoria celestial, banquete de los injustos y lamento de los oprimidos (103); nacimiento de Noé, reacción de Lamec y consulta a Enoc (106). Se actualizaron tanto los SVG editoriales como las copias offline Android.
+- Los antiguos conceptos vectoriales se conservaron cuando existían. La preview generada de 106 queda como antecedente no fiable; el PDF debe usar el nuevo `chapter_106.svg` si falla la preview.
+- Se actualizó la documentación individual de los cuatro capítulos para describir el recurso activo y dejar constancia de que las previews raster anteriores no se consideran masters de imprenta archivados.
+- El generador PDF ahora puede recurrir a un concepto vectorial específico o al SVG principal del mismo capítulo. **Pendiente:** ejecutar nuevamente el PDF y Android CI; inspeccionar todas las páginas ilustradas; archivar masters raster de alta resolución; completar cotejo crítico y edición imprimible. No se declara terminado el libro.

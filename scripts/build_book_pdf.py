@@ -226,12 +226,20 @@ def chapter_illustration_flowables(number: int) -> list:
         try:
             rendered = cairosvg.svg2png(url=str(path), output_width=420)
         except Exception as exc:
-            fallback = ROOT / "assets" / "illustrations" / f"chapter_{number}_vector_concept.svg"
-            if not fallback.exists() or fallback.resolve() == path.resolve():
+            fallback_candidates = [
+                ROOT / "assets" / "illustrations" / f"chapter_{number}_vector_concept.svg",
+                ROOT / "assets" / "illustrations" / f"chapter_{number}.svg",
+            ]
+            fallback = next(
+                (candidate for candidate in fallback_candidates
+                 if candidate.exists() and candidate.resolve() != path.resolve()),
+                None,
+            )
+            if fallback is None:
                 raise SystemExit(f"No se pudo renderizar la ilustración del capítulo {number}: {exc}") from exc
             print(
                 f"Advertencia: la lámina principal del capítulo {number} no se pudo renderizar "
-                f"({exc}); se usa el concepto vectorial específico {fallback.name}."
+                f"({exc}); se usa la alternativa vectorial {fallback.name}."
             )
             try:
                 rendered = cairosvg.svg2png(url=str(fallback), output_width=420)
