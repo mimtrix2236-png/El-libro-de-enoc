@@ -226,7 +226,20 @@ def chapter_illustration_flowables(number: int) -> list:
         try:
             rendered = cairosvg.svg2png(url=str(path), output_width=420)
         except Exception as exc:
-            raise SystemExit(f"No se pudo renderizar la ilustración del capítulo {number}: {exc}")
+            fallback = ROOT / "assets" / "illustrations" / f"chapter_{number}_vector_concept.svg"
+            if not fallback.exists() or fallback.resolve() == path.resolve():
+                raise SystemExit(f"No se pudo renderizar la ilustración del capítulo {number}: {exc}") from exc
+            print(
+                f"Advertencia: la lámina principal del capítulo {number} no se pudo renderizar "
+                f"({exc}); se usa el concepto vectorial específico {fallback.name}."
+            )
+            try:
+                rendered = cairosvg.svg2png(url=str(fallback), output_width=420)
+            except Exception as fallback_exc:
+                raise SystemExit(
+                    f"No se pudo renderizar la lámina principal ni el concepto vectorial "
+                    f"del capítulo {number}: {fallback_exc}"
+                ) from fallback_exc
         image = RLImage(io.BytesIO(rendered), width=78*mm, height=100*mm, kind="proportional")
     image.hAlign = "CENTER"
     return [Spacer(1, 3*mm), image, Spacer(1, 4*mm)]

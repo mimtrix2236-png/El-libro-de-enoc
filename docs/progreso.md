@@ -244,3 +244,12 @@
 - Master PNG 1024×1536 SHA-256 `ddc24efe54bedd53b370fae729f583ec0606e41c9580217a7414645f63bfeec0`; no está archivado en GitHub. Preview SHA-256 `1bb55e9bb67bda799420cbc02f6abdb6e1dde374dc75648ba2e3bf248e4cea1a`.
 - Actualicé el catálogo Android para identificar el capítulo como paráfrasis provisional y mostrar las tres unidades 66:1–3.
 - **Pendiente:** CI tras este commit, QA visual en dispositivo, cotejo filológico y archivo del master de impresión. Siguiente capítulo en secuencia: 67.
+
+
+## 2 de diciembre de 2026 — reparación de la lámina 66 y del flujo PDF
+
+- Se revisó el resultado real de GitHub Actions para el commit `e66ceddf31ce783a45908e4f82b94661ef0201bd`: Android build correcto (ejecución [46903182979](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46903182979)); la prueba PDF falló en el capítulo 66 porque la JPEG incrustada en `chapter_66.svg` tenía un flujo de imagen dañado (ejecución [46903166344](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46903166344)).
+- Se reemplazó el recurso activo del capítulo 66, tanto en `assets/illustrations/` como en la copia Android, por la lámina SVG vectorial específica ya conservada como `chapter_66_vector_concept.svg`. La escena sigue representando el ángel, la compuerta y las aguas subterráneas; no se usa la preview JPEG defectuosa.
+- El generador PDF ahora intenta recurrir al archivo `chapter_NN_vector_concept.svg` si un SVG principal no puede rasterizarse; deja una advertencia visible y falla si tampoco puede renderizar la alternativa. Esto no sustituye la corrección del recurso activo ni convierte un concepto en master de imprenta.
+- Se corrigió en el índice de capítulos la referencia con mayúsculas incorrectas a `docs/PROGRESS.md` y se retiró el enlace a un archivo `chapter_107_generated.svg` que no existe en el repositorio.
+- **Verificación pendiente:** esperar la nueva ejecución PDF sobre este commit y comprobar si aparecen otras láminas con datos raster dañados. No se declara PDF final, masters archivados, ni edición imprimible terminada.

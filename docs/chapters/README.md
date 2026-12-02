@@ -4,7 +4,7 @@ Los archivos con sufijo `parafrasis` son paráfrasis de trabajo: no deben presen
 
 ## Archivos disponibles
 
-- Capítulos 1–65: archivos existentes en este directorio, de distinto estado editorial; ver `docs/PROGRESS.md` para el desglose y advertencias.
+- Capítulos 1–65: archivos existentes en este directorio, de distinto estado editorial; ver el [registro de progreso](../progreso.md) para el desglose y las advertencias.
 - Capítulo 66: [paráfrasis provisional](66_capitulo_66_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_66.svg)
 - Capítulo 67: [paráfrasis provisional](67_capitulo_67_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_67.svg)
 - Capítulo 68: [paráfrasis provisional](68_capitulo_68_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_68.svg)
@@ -46,7 +46,7 @@ Los archivos con sufijo `parafrasis` son paráfrasis de trabajo: no deben presen
 - Capítulo 104: [paráfrasis provisional](104_capitulo_104_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_104.svg)
 - Capítulo 105: [paráfrasis provisional](105_capitulo_105_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_105.svg)
 - Capítulo 106: [paráfrasis provisional](106_capitulo_106_parafrasis.md) · [concepto SVG](../../assets/illustrations/chapter_106.svg) · [preview generado](../../assets/illustrations/chapter_106_generated.svg)
-- Capítulo 107: [paráfrasis provisional revisada](107_capitulo_107_parafrasis.md) · [concepto vectorial](../../assets/illustrations/chapter_107.svg) · [preview generado](../../assets/illustrations/chapter_107_generated.svg)
+- Capítulo 107: [paráfrasis provisional revisada](107_capitulo_107_parafrasis.md) · [ilustración vectorial específica](../../assets/illustrations/chapter_107.svg). No hay un archivo `chapter_107_generated.svg` independiente archivado.
 - Capítulo 108: [paráfrasis provisional](108_capitulo_108_parafrasis.md) · [ilustración](../../assets/illustrations/chapter_108.svg)
 
 ## Pendiente
