@@ -640,7 +640,7 @@ private fun ChapterIllustration(fileName: String) {
 }
 
 private fun chapterArtPath(number: Int): String = when (number) {
-    92, 97, 106, 107 -> "chapter_" + number + "_generated.svg"
+    92, 97, 106 -> "chapter_" + number + "_generated.svg"
     else -> "chapter_" + number + ".svg"
 }
 
