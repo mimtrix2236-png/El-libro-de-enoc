@@ -337,8 +337,9 @@ def build(output: Path):
         "Los apéndices preliminares de testigos y fragmentos y de textos enoquicos relacionados se incluyen "
         "en secciones separadas, pero siguen siendo borradores y requieren revisión documental. "
         "El aparato crítico completo y la colación directa de manuscritos no están incorporados. "
-        "Las ilustraciones individuales de los capítulos aún no se integran en la maquetación PDF; "
-        "por ahora se conserva la cubierta de cuero y el tono de pergamino en las páginas interiores.", styles["body"]))
+        "Las ilustraciones disponibles de los capítulos 66–108 se integran en esta prueba; algunas son "
+        "conceptos vectoriales o previews de baja resolución y no masters de impresión. Los capítulos "
+        "1–65 todavía requieren completar y revisar sus recursos de ilustración.", styles["body"]))
     doc.build(story)
 
     reader = PdfReader(str(output))
