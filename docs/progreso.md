@@ -298,3 +298,12 @@
 - Se descargaron y verificaron los dos artefactos. El PDF incluye portada, prólogo, introducción, índice, apéndices I y II, referencias a 4Q212/4Q203 y textos relacionados; ya no contiene el placeholder de dedicatoria. El APK incluye la portada SVG, 43 ilustraciones de capítulo y los recursos adaptive launcher; no contiene las rutas retiradas `chapter_106_generated.svg` ni `chapter_107_generated.svg`.
 - **Límite de QA:** el APK es debug y se compiló correctamente, pero aún no se instaló ni probó en un teléfono físico. El PDF sigue siendo prueba editorial, no una edición crítica final ni un PDF de imprenta aprobado.
 - **Siguiente tramo:** integrar/crear ilustraciones para capítulos 1–65; continuar la auditoría textual de 1–108 con ediciones y estudios fiables, manteniendo visibles las lagunas y variantes; archivar masters de ilustración de alta resolución; completar pruebas reales de lectura y preparar build release firmado.
+
+
+## 3 de diciembre de 2026 — auditoría de cobertura 66–108
+
+- Se inventariaron los 43 archivos canónicos de paráfrasis (66–108) y las 43 láminas SVG principales de esos capítulos en la rama del PR. No hay huecos en la secuencia de nombres.
+- Se documentó la existencia de un archivo adicional de traducción de trabajo para el capítulo 66, que no debe confundirse con la paráfrasis ni presentarse como traducción validada.
+- Se registraron como controles abiertos el salto 82:13→82:15 en Charles 1917, la cuestión textual de 66:1/66:3, la transmisión diferenciada del capítulo 108 y la falta de verificación general de masters de imprenta.
+- El informe `docs/audits/auditoria_cobertura_66_108_2026-12-03.md` describe el alcance exacto: inventario de rutas, no colación filológica ni control visual de imprenta.
+- **Próximo tramo:** revisión de contenido y fuentes capítulo por capítulo; luego masters/QA de las láminas 66–108 y producción de ilustraciones específicas para 1–65. No se declara completada la edición.
