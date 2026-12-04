@@ -307,3 +307,11 @@
 - Se registraron como controles abiertos el salto 82:13→82:15 en Charles 1917, la cuestión textual de 66:1/66:3, la transmisión diferenciada del capítulo 108 y la falta de verificación general de masters de imprenta.
 - El informe `docs/audits/auditoria_cobertura_66_108_2026-12-03.md` describe el alcance exacto: inventario de rutas, no colación filológica ni control visual de imprenta.
 - **Próximo tramo:** revisión de contenido y fuentes capítulo por capítulo; luego masters/QA de las láminas 66–108 y producción de ilustraciones específicas para 1–65. No se declara completada la edición.
+
+
+## 4 de diciembre de 2026 — auditoría documental provisional de capítulos 66–75
+- Revisé los borradores 66–75 y creé `docs/audits/auditoria_66-75_2026-12-04.md` con cobertura, decisiones editoriales, distinción entre variantes de traducción y variantes manuscritas, y pendientes por capítulo.
+- Quedaron destacados como puntos sensibles: el suplemento de Charles en 66:1; la abrupta voz de 66:3; los corchetes y nombres de 69; la ambigüedad de 70:1–2; la laguna/emendación de 71:13–16; y los límites de la correspondencia entre los capítulos astronómicos 72–75 y 4Q208–4Q211.
+- Esta revisión se basa en los borradores y las fuentes que estos registran; no se inspeccionaron manuscritos, fotografías ni aparatos críticos completos. No se declara verificación filológica final.
+- Los capítulos 66–75 declaran un concepto y un SVG específico cada uno, pero eso no certifica masters de imprenta ni QA visual individual.
+- Siguiente tarea: completar la auditoría integrada 66–108 y continuar con la revisión documental 1–65; después, auditar ilustraciones y masters, derechos, integración Android y arte final del libro.
