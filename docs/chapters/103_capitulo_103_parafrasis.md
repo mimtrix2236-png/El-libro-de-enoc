@@ -51,13 +51,13 @@ La base de lectura es R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulo
 - No se identifica en el mapa de trabajo un fragmento arameo de Qumrán asignado directamente a 103. Esto no demuestra la inexistencia absoluta de otros testimonios.
 - No se inspeccionaron fotografías de manuscritos ni se hizo colación diplomática. La presente redacción es una paráfrasis de lectura y no una traducción crítica.
 
-## Ilustración
+## Ilustración específica
 
-**Archivos activos:** `assets/illustrations/chapter_103.svg` y copia offline idéntica en `app/src/main/assets/illustrations/chapter_103.svg`.  
-**Concepto vectorial anterior:** preservado en `assets/illustrations/chapter_103_vector_concept.svg`.  
-**Lámina generada:** original creada el 1-12-2026, embebida como JPEG de preview de 96×144 px dentro del SVG para lectura offline. La composición muestra a los justos vivos cargando un yugo y presentando una petición ante una autoridad que los rechaza; al fondo, una casa acomodada celebra un banquete y un nicho con piedras memoriales y lámparas evoca la memoria de los justos muertos. Estos elementos corresponden al contraste de 103:3–8 y al lamento de 103:9–15, sin representar literalmente el Sheol ni resolver detalles textuales dudosos.  
-**Master:** JPEG de 1024×1536 generado en esta sesión; SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`. Aún no está archivado en GitHub; la preview embebida es solo para el lector y no sustituye un master de impresión.  
-**Estado:** integrada en ambos árboles SVG; pendiente QA de color, detalle y reproducción a tamaño de página antes de aprobarla para imprenta.
+- **Recurso activo editorial y Android:** `assets/illustrations/chapter_103.svg` y `app/src/main/assets/illustrations/chapter_103.svg`.
+- **Escena:** La composición contrapone las tablas celestiales y la memoria luminosa de los justos muertos con un banquete de ricos injustos; en primer plano, trabajadores sometidos presentan una petición ante un gobernante que aparta la mirada.
+- **Tratamiento:** lámina vectorial original en pergamino y tinta sepia, con composición propia del capítulo, líneas de grabado y sin imágenes raster incrustadas ni recursos externos.
+- **Corrección de integridad (2-12-2026):** la preview raster anterior no se pudo decodificar de forma fiable durante la generación automatizada del PDF y dejó de ser el recurso activo. El concepto vectorial previo se conserva en `assets/illustrations/chapter_103_vector_concept.svg` cuando existe; la nueva lámina activa reemplaza la preview dañada. Los masters raster mencionados en registros anteriores no se consideran archivados ni se usan como originales de imprenta.
+
 
 ## Fuentes consultadas y bibliografía de trabajo
 

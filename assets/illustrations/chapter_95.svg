@@ -1,5 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 768" role="img" aria-label="Enoc lamenta la injusticia mientras la lluvia cae; ilustración original de 1 Enoc 95 en estilo grabado sepia sobre pergamino">
-  <rect width="512" height="768" fill="#e7d2ad"/>
-  <image x="0" y="0" width="512" height="768" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 768" role="img" aria-label="1 Enoc 95: Enoc lamenta la injusticia bajo la lluvia y denuncia el falso testimonio">
+<title>1 Enoc 95 — El llanto de Enoc y los nuevos ayes</title>
+<desc>Enoc sostiene un rollo bajo nubes de tormenta; dos testigos se acercan a una balanza falseada y una figura justa recibe luz en medio de la ciudad.</desc>
+<defs>
+ <radialGradient id="paper95" cx="38%" cy="24%" r="86%"><stop stop-color="#f5e9cf"/><stop offset=".72" stop-color="#d9c19a"/><stop offset="1" stop-color="#b18a5b"/></radialGradient>
+ <linearGradient id="storm95" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#65503b"/><stop offset="1" stop-color="#b18b5d"/></linearGradient>
+ <linearGradient id="light95" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0bd" stop-opacity=".9"/><stop offset="1" stop-color="#e0bd7d" stop-opacity="0"/></linearGradient>
+ <pattern id="hatch95" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#4e3522" stroke-width="1" opacity=".28"/></pattern>
+ <pattern id="paperline95" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 15L17 12" stroke="#80603d" stroke-width=".6" opacity=".14"/></pattern>
+</defs>
+<rect width="512" height="768" fill="url(#paper95)"/><rect width="512" height="768" fill="url(#paperline95)"/>
+<rect x="17" y="17" width="478" height="734" rx="5" fill="none" stroke="#52351f" stroke-width="6"/><rect x="29" y="29" width="454" height="710" fill="none" stroke="#9c7448" stroke-width="2"/>
+<g fill="none" stroke="#624328" stroke-width="3"><path d="M43 66Q67 39 91 66Q67 93 43 66ZM421 66Q445 39 469 66Q445 93 421 66ZM43 702Q67 675 91 702Q67 729 43 702ZM421 702Q445 675 469 702Q445 729 421 702Z"/></g>
+<!-- distant city beneath the storm -->
+<path d="M34 334L34 270L72 270L72 244L104 244L104 286L138 286L138 252L171 252L171 318L205 318L205 270L241 270L241 337L280 337L280 284L316 284L316 250L348 250L348 301L383 301L383 260L416 260L416 287L478 287L478 410L34 410Z" fill="#98744d" stroke="#54371f" stroke-width="4"/>
+<path d="M34 334L34 270L72 270L72 244L104 244L104 286L138 286L138 252L171 252L171 318L205 318L205 270L241 270L241 337L280 337L280 284L316 284L316 250L348 250L348 301L383 301L383 260L416 260L416 287L478 287L478 410L34 410Z" fill="url(#hatch95)"/>
+<g stroke="#573a23" stroke-width="3" fill="#d5bd91"><path d="M80 244L89 222L98 244M148 252L155 230L163 252M322 250L332 224L342 250M389 260L399 237L409 260"/></g>
+<!-- heavy cloud and rain -->
+<path d="M31 198Q55 146 104 166Q129 113 184 142Q224 101 266 145Q318 103 359 150Q413 126 455 182L482 247L30 247Z" fill="url(#storm95)" stroke="#49321f" stroke-width="5"/>
+<path d="M31 198Q55 146 104 166Q129 113 184 142Q224 101 266 145Q318 103 359 150Q413 126 455 182L482 247L30 247Z" fill="url(#hatch95)"/>
+<g stroke="#60432b" stroke-width="3" opacity=".7" fill="none"><path d="M55 191Q90 160 122 190M145 157Q178 129 212 160M253 160Q286 132 322 164M355 175Q393 145 428 179"/></g>
+<path d="M86 246L116 365M130 248L152 362M178 248L193 365M226 247L240 358M276 248L286 360M326 248L338 363M377 248L392 364M423 247L445 363" stroke="#6d5438" stroke-width="3" opacity=".5"/>
+<path d="M208 240L265 240L330 426L161 426Z" fill="url(#light95)" opacity=".72"/>
+<!-- rocky ground -->
+<path d="M31 585Q100 548 160 573Q235 548 296 575Q376 544 481 579L481 738L31 738Z" fill="#98744b" stroke="#52351f" stroke-width="4"/>
+<path d="M31 585Q100 548 160 573Q235 548 296 575Q376 544 481 579L481 738L31 738Z" fill="url(#hatch95)"/>
+<!-- Enoc seated, grieving with a scroll -->
+<g transform="translate(170 456)" stroke="#4d3320" stroke-width="6" stroke-linejoin="round">
+ <path d="M-61 71Q-86 20 -62 -28Q-35 -74 9 -53Q49 -38 58 17L42 95L-67 102Z" fill="#a27c4e"/>
+ <path d="M-62 -28Q-35 -74 9 -53Q49 -38 58 17Q16 -9 -10 14Q-38 35 -62 71Z" fill="#5b4028"/>
+ <circle cx="-7" cy="-83" r="34" fill="#ddc69e"/>
+ <path d="M-39 -94Q-26 -135 11 -121Q39 -115 32 -81Q12 -100 -9 -90Q-24 -79 -39 -94Z" fill="#6b4a2c"/>
+ <path d="M-24 -59Q-7 -38 13 -58L24 -25L8 2L-21 -8Z" fill="#9b7448"/>
+ <path d="M-4 -45L-13 -23L-4 -15" fill="none"/>
+ <path d="M-21 -75L-9 -70M4 -70L15 -75" fill="none" stroke-width="3"/>
+ <path d="M-7 -66Q-3 -58 1 -66" fill="none" stroke-width="3"/>
+ <path d="M-43 -17Q-78 28 -67 100L-26 109L-3 46L22 105L66 94Q52 27 26 -12Z" fill="#c7ab7c"/>
+ <path d="M-43 12L-77 56L-60 73L-19 42M28 10L63 49L49 67L12 42" fill="#d5bd91"/>
+ <path d="M-8 26Q15 10 41 27L54 72L-2 81Z" fill="#e6d4ad" stroke-width="4"/>
+ <path d="M-5 38L43 31L48 70L-1 78Z" fill="#f0dfbd" stroke-width="3"/>
+ <path d="M3 49Q21 42 38 47M2 60Q20 54 39 58" fill="none" stroke="#8a6841" stroke-width="2"/>
+ <path d="M-65 96L-91 139L-20 144L-7 112M45 97L57 137L112 135L68 99" fill="#624329"/>
+ <path d="M-12 -55Q-7 -40 1 -33" fill="none" stroke="#8c5d3a" stroke-width="3"/>
+</g>
+<!-- false witnesses and bent balance -->
+<g transform="translate(364 430)" stroke="#52351f" stroke-width="5" stroke-linejoin="round">
+ <path d="M-48 44Q-61 -2 -39 -38L-10 -55L12 -26L20 51L-39 66Z" fill="#b38b59"/>
+ <circle cx="-20" cy="-70" r="22" fill="#dec69a"/>
+ <path d="M-40 -76Q-36 -105 -8 -95L3 -72L-21 -58Z" fill="#62442a"/>
+ <path d="M-37 -19L-76 10M3 -12L45 -35" fill="none" stroke-width="8"/>
+ <path d="M-51 56L-69 120L-26 124L-12 65M4 54L18 118L59 113L25 50" fill="#65462a"/>
+ <path d="M-95 -12L-95 -82L-89 -82L-89 -12M-104 -82L-80 -82" fill="none" stroke-width="5"/>
+ <path d="M-90 -12L-125 16M-90 -12L-55 20" fill="none" stroke-width="4"/>
+ <path d="M-131 20Q-108 48 -83 20M-61 24Q-35 54 -10 26" fill="#c5a173"/>
+ <path d="M-131 20L-131 30M-10 26L-10 36" fill="none"/>
+ <path d="M-100 -93L-78 -110L-53 -92" fill="none" stroke-width="3"/>
+</g>
+<!-- a solitary just person beneath a shaft of light -->
+<g transform="translate(73 470)" stroke="#54371f" stroke-width="4" stroke-linejoin="round">
+ <circle cx="0" cy="-27" r="17" fill="#e0c99e"/>
+ <path d="M-16 -12Q-35 21 -22 66L-35 104L-2 106L8 65L29 105L58 99L25 45L15 -12Z" fill="#d9c39b"/>
+ <path d="M-17 8L-48 44L-35 56L-6 34M13 6L42 38L29 50L2 31" fill="#9a7549"/>
+ <path d="M-30 102L-48 130L-9 135L1 109M28 101L19 131L56 130L48 105" fill="#5c4027"/>
+</g>
+<g stroke="#5b3c22" stroke-width="2" opacity=".6" fill="none"><path d="M35 620Q92 602 132 623T220 623M268 646Q330 620 380 642T476 637M54 681L109 671M293 704L352 692"/></g>
 </svg>

@@ -60,11 +60,13 @@ La base es R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulo CVI, trans
 - **Paralelos noánicos:** el *Genesis Apocryphon* (1Q20) y los textos 4Q534–536 pertenecen a tradiciones relacionadas sobre Noé, pero no son copias de 1 Enoc 106. Se mantienen separados en la futura sección de textos paralelos.
 - **Límite metodológico:** no se armonizan Ge'ez, griego, arameo y latín ni se reconstruyen lagunas. La paráfrasis sigue siendo provisional.
 
-## Ilustración del capítulo
+## Ilustración específica
 
-- **Concepto vectorial:** `assets/illustrations/chapter_106.svg`.
-- **Preview generada integrada:** `assets/illustrations/chapter_106_generated.svg`; copia offline en `app/src/main/assets/illustrations/chapter_106_generated.svg`.
-- La imagen generada muestra el nacimiento extraordinario y la luz que emana del niño, con figuras familiares y un ambiente de antigüedad. El preview integrado es de 160 × 240 px; no es master de impresión ni sustituye la revisión iconográfica final.
+- **Recurso activo editorial y Android:** `assets/illustrations/chapter_106.svg` y `app/src/main/assets/illustrations/chapter_106.svg`.
+- **Escena:** El recién nacido Noé, envuelto en paños y con resplandor sereno, es sostenido por la partera; Lamec retrocede asombrado, Matusalén escucha y Enoc muestra las tablas celestiales, mientras una visión lejana anticipa el arca y el diluvio.
+- **Tratamiento:** lámina vectorial original en pergamino y tinta sepia, con composición propia del capítulo, líneas de grabado y sin imágenes raster incrustadas ni recursos externos.
+- **Corrección de integridad (2-12-2026):** la preview raster anterior no se pudo decodificar de forma fiable durante la generación automatizada del PDF y dejó de ser el recurso activo. El concepto vectorial previo se conserva en `assets/illustrations/chapter_106_vector_concept.svg` cuando existe; la nueva lámina activa reemplaza la preview dañada. Los masters raster mencionados en registros anteriores no se consideran archivados ni se usan como originales de imprenta.
+
 
 ## Fuentes consultadas
 

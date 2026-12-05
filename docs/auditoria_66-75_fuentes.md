@@ -99,3 +99,11 @@ La transcripción comparativa de Richard Laurence (1883) registra la sección de
 - Charles marca 75:5 con corchetes; se deja como cláusula editorial no segura. El texto afirma que los cuatro días no se cuentan en el conteo ordinario del año, pero la relación con el año de 364 días y la práctica calendárica no se resuelve aquí.
 - No se identificó en las fuentes consultadas un fragmento arameo que reproduzca directamente 75:1–9. 4Q208–4Q209 y otros fragmentos del Libro Astronómico son contexto, no testimonio directo del capítulo.
 - Fuentes: Charles 1917/Open Scroll; Duke & Goff 2014 para contexto de manuscritos/calendario. No se inspeccionaron Ge'ez, manuscritos ni aparato crítico directamente.
+
+
+## Actualización — capítulo 66 (2 de diciembre de 2026)
+
+- Se reorganizó el borrador como paráfrasis original provisional de 66:1–3, siguiendo Charles 1917. Se evitó presentarlo como traducción literal.
+- Charles imprime `[abide and]` como suplemento editorial en 66:1; se mantiene identificado como tal. En 66:3, la frase «me aparté de la presencia de Enoc» se conserva sin reconstrucción. Heiser lee la voz como Noé dentro del marco noánico; se registra como interpretación contextual, no como variante.
+- Se consultaron las transcripciones de Charles 1917 en Wikisource y ROJC y el comentario de Heiser, vol. II. No se inspeccionaron fotografías ni aparatos críticos y no se cotejó directamente el Ge'ez.
+- Se generó una lámina específica del ángel que contiene las aguas subterráneas; preview de 96×144 integrada en los SVG editorial y Android. El concepto vectorial anterior se preservó por separado. El master 1024×1536 no está archivado en GitHub.

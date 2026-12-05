@@ -8,8 +8,6 @@ Fecha de inicio de edición: 18 de noviembre de 2026
 
 **Diseño aprobado de cubierta e interior:** cuero marrón rústico con filetes y ornamentos en dorado envejecido; páginas de pergamino semi envejecido, ilustraciones en grabado y tinta sepia/ocre. El recurso vectorial de cubierta está en `assets/book_cover.svg` y se integra offline en Android como `app/src/main/assets/book_cover.svg`.
 
-## Dedicatoria
-*Espacio reservado para la dedicatoria del autor.*
 
 ## Nota editorial
 Esta edición digital se propone presentar 1 Enoc con una lectura ordenada, referencias de contexto y un diseño inspirado en manuscritos y libros antiguos. La colección conocida como 1 Enoc no es una obra escrita de una sola vez: reúne composiciones de distintos períodos y tradiciones. La edición completa de 108 capítulos se conserva en Ge'ez (etíope clásico); fragmentos arameos y testimonios griegos permiten estudiar su transmisión. Por eso, el texto principal, las variantes, los fragmentos y las explicaciones se identificarán por separado.
