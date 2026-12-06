@@ -315,3 +315,10 @@
 - Esta revisión se basa en los borradores y las fuentes que estos registran; no se inspeccionaron manuscritos, fotografías ni aparatos críticos completos. No se declara verificación filológica final.
 - Los capítulos 66–75 declaran un concepto y un SVG específico cada uno, pero eso no certifica masters de imprenta ni QA visual individual.
 - Siguiente tarea: completar la auditoría integrada 66–108 y continuar con la revisión documental 1–65; después, auditar ilustraciones y masters, derechos, integración Android y arte final del libro.
+
+
+## 6 de diciembre de 2026 — reconciliación de inventario de capítulos 1–10
+- Intenté recuperar los cinco primeros archivos canónicos esperados en `docs/chapters/NN_capitulo_NN_parafrasis.md`; GitHub devolvió 404 para cada ruta consultada en la rama.
+- Esto contradice la afirmación de la auditoría estructural del 5 de diciembre de que los 65 archivos canónicos estaban presentes. Añadí `docs/audits/reconciliacion_inventario_01-10_2026-12-06.md` y dejé la discrepancia explícita, sin concluir que los borradores no existan.
+- No reescribí capítulos ni generé ilustraciones sin recuperar el texto fuente real: hacerlo podría duplicar o sobrescribir trabajo existente y producir arte no vinculado al contenido.
+- Estado: ubicación/nomenclatura de los borradores 1–65 pendiente de resolución mediante inventario verificable del árbol Git. No se realizó cotejo filológico ni build en esta ejecución.
