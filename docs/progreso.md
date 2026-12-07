@@ -322,3 +322,12 @@
 - Esto contradice la afirmación de la auditoría estructural del 5 de diciembre de que los 65 archivos canónicos estaban presentes. Añadí `docs/audits/reconciliacion_inventario_01-10_2026-12-06.md` y dejé la discrepancia explícita, sin concluir que los borradores no existan.
 - No reescribí capítulos ni generé ilustraciones sin recuperar el texto fuente real: hacerlo podría duplicar o sobrescribir trabajo existente y producir arte no vinculado al contenido.
 - Estado: ubicación/nomenclatura de los borradores 1–65 pendiente de resolución mediante inventario verificable del árbol Git. No se realizó cotejo filológico ni build en esta ejecución.
+
+
+## 7 de diciembre de 2026 — revisión focal de capítulos 69–71
+- Leí los borradores 69, 70 y 71 y revisé como texto fuente los SVG editoriales correspondientes.
+- Creé `docs/audits/revision_focal_69-71_2026-12-07.md` con controles de coherencia entre paráfrasis, cautelas textuales y concepto gráfico.
+- Se mantuvieron abiertos los corchetes editoriales y la lista de nombres de 69; la ambigüedad sintáctica de 70:1–2; y la laguna de 71:13 junto con la emendación de tercera persona de Charles en 71:14–16.
+- Los tres SVG existen y representan escenas distintas relacionadas con sus capítulos. La revisión fue del código SVG, no una inspección de renderizado ni una certificación de resolución de imprenta. No se generaron masters nuevos.
+- No se cotejaron directamente manuscritos ni el Ge'ez; los borradores continúan siendo paráfrasis provisionales. No se afirma verificación filológica.
+- Siguiente paso: continuar con 72–75 y después 76–82, priorizando correspondencias fragmentarias y evitando atribuir automáticamente a cada versículo los fragmentos astronómicos de Qumrán.
