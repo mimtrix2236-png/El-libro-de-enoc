@@ -331,3 +331,12 @@
 - Los tres SVG existen y representan escenas distintas relacionadas con sus capítulos. La revisión fue del código SVG, no una inspección de renderizado ni una certificación de resolución de imprenta. No se generaron masters nuevos.
 - No se cotejaron directamente manuscritos ni el Ge'ez; los borradores continúan siendo paráfrasis provisionales. No se afirma verificación filológica.
 - Siguiente paso: continuar con 72–75 y después 76–82, priorizando correspondencias fragmentarias y evitando atribuir automáticamente a cada versículo los fragmentos astronómicos de Qumrán.
+
+
+## 8 de diciembre de 2026 — auditoría focal 72–75
+- Revisé los borradores 72–75 y consulté extractos accesibles de Reed (2017), Ratson (2019), el perfil de 4Q210 en *A Handbook of the Aramaic Scrolls from Qumran* y la síntesis del *Oxford Handbook of Biblical Studies*.
+- Registré que 4Q208 conserva principalmente un calendario lunar sincronístico sin paralelo textual directo en 1 Enoc 72–82; 4Q210 ofrece paralelos directos en sectores de 76–78, no en 72–75. Las conexiones de 72–75 con el material arameo son indirectas y discutidas.
+- Ratson destaca continuidad y pluralidad textual entre 4Q208 y 4Q209; no debe reducirse la diferencia entre testigos a errores de copista ni armonizar el esquema arameo con la versión etiópica.
+- Creé `docs/audits/auditoria_focal_72-75_2026-12-08.md` con fuentes consultadas, límites de evidencia y tareas de cotejo.
+- No consulté fotografías de manuscritos ni el aparato crítico completo de DJD 36/Drawnel; la revisión no constituye verificación filológica definitiva. No inspeccioné visualmente los SVG ni generé masters nuevos.
+- Próximo foco: revisar 72–75 contra ediciones críticas completas y avanzar a 76–82, manteniendo separadas las versiones aramea y etiópica; luego QA visual de ilustraciones, integración Android y edición PDF.
