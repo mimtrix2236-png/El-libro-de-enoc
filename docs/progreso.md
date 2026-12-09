@@ -340,3 +340,12 @@
 - Creé `docs/audits/auditoria_focal_72-75_2026-12-08.md` con fuentes consultadas, límites de evidencia y tareas de cotejo.
 - No consulté fotografías de manuscritos ni el aparato crítico completo de DJD 36/Drawnel; la revisión no constituye verificación filológica definitiva. No inspeccioné visualmente los SVG ni generé masters nuevos.
 - Próximo foco: revisar 72–75 contra ediciones críticas completas y avanzar a 76–82, manteniendo separadas las versiones aramea y etiópica; luego QA visual de ilustraciones, integración Android y edición PDF.
+
+
+## 9 de diciembre de 2026 — precisión del mapa de testigos 83–90
+- Añadí un addendum a `docs/auditoria_83-90_fuentes.md` con las asignaciones fragmentarias específicas de 4Q204, 4Q205, 4Q206 y 4Q207 según la tabla de Drawnel (2019), contrastadas con una síntesis académica de Dawson.
+- Se precisó que 4Q207 solo se asigna a 86:1–3; 4Q206 a sectores de 88–89; y 4Q204/205 a fragmentos concretos, no a capítulos completos. La tabla consultada no asigna fragmentos a 85 ni 90; esto no prueba que nunca existieran versiones arameas de esos capítulos.
+- Se mantuvo la variante de extensión en 89:1b–9 informada por Drawnel (2023), sin afirmar inspección propia de los fragmentos.
+- No se modificaron las paráfrasis ni se generó arte nuevo: la prioridad fue corregir la precisión de las atribuciones manuscritas antes de añadir contenido potencialmente redundante.
+- No se leyeron fotografías ni ediciones críticas completas; no se declara cotejo diplomático ni validación filológica final. No se ejecutó build Android/PDF en esta actualización.
+- Próximo paso: revisión de los capítulos 91–95 y después 96–108, separando con precisión testigos directos, paralelos y ausencia de evidencia; luego QA visual de assets y verificación de app/PDF.
