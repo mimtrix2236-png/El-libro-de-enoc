@@ -46,3 +46,26 @@ Se agregaron notas de cotejo y límites de evidencia a cada paráfrasis 83–90.
 - Capítulo 89 se organizó en 13 unidades narrativas, 89:1–9 hasta 89:72–77; el primer rango mantiene la cautela por la versión aramea más corta en 4Q206.
 - Capítulo 90 se organizó en seis unidades narrativas (90:1–5, 6–12, 13–19, 20–27, 28–36, 37–42).
 - Estos rangos son síntesis para lectura; no son paráfrasis de cada versículo ni traducción. El test de catálogo verifica la secuencia de rangos.
+
+
+## Addendum de control de testigos — 9 de diciembre de 2026
+
+Se precisó la descripción general de “4Q204–207” usando la tabla de manuscritos de Henryk Drawnel, *An Introductory Bibliography for the Study of 1 Enoch*, publicada en *The Biblical Annals* 9/1 (2019), y la síntesis de Dawson, *Journal for the Graduate Research in Classical Christianity* 20. La expresión colectiva “cuatro manuscritos con partes de la Vision of the Beasts” no debe leerse como si cada uno cubriera todos los capítulos 85–90.
+
+| Manuscrito | Asignación publicada en la tabla consultada | Consecuencia editorial |
+|---|---|---|
+| 4Q204 (4QEnᶜ) | 1–6; 10; 12; 13–14; 15(?); 18; 30–32; 35–36; 89; 104–107 | Testigo fragmentario de varios sectores; la referencia a 89 no autoriza a tratar todo el capítulo como conservado. |
+| 4Q205 (4QEnᵈ) | 22–27; 89 | Paralelos en segmentos concretos; no cubre 85 ni 90. |
+| 4Q206 (4QEnᵉ) | 14; 21; 22; 28–29; 31–34; 88–89 | Contiene material de 88–89; Drawnel informa además que 4Q206 frags. 8 I y 9 conservan una forma aramea más breve de 89:1b–9. |
+| 4Q207 (4QEnᶠ) | 86:1–3 | Testimonio muy breve; no debe presentarse como copia extensa de la visión. |
+
+**Límite importante:** la lista de Drawnel es una guía de asignaciones parciales y no una concordancia versículo por versículo revisada aquí sobre fotografías. No identifica en esta tabla un testimonio de 85 ni de 90. Esto no demuestra que esos capítulos nunca circularan en arameo; solo que no están representados por los fragmentos listados en esa correspondencia. El capítulo 90 sigue dependiendo para esta edición de la tradición etiópica y de la discusión literaria moderna.
+
+**Consecuencia para los borradores:** mantener 83–84 como dependientes de la tradición etiópica/Charles; no atribuir 85 a un fragmento concreto; en 86:1–3 señalar la asignación breve de 4Q207 sin extrapolarla a 86 completo; para 88–89 describir únicamente paralelos fragmentarios. No alterar la secuencia tradicional de capítulos por la hipótesis de Dugan sobre 89:55–58 / 89:59–90:42.
+
+**Fuentes consultadas en esta actualización:**
+1. Henryk Drawnel, “An Introductory Bibliography for the Study of 1 Enoch,” *The Biblical Annals* 9/1 (2019), tabla de manuscritos arameos, pp. 102–104: https://czasopisma.kul.pl/ba/article/download/3244/3947 (tabla consultada en la versión digital).
+2. Dawson, “Journal for the Graduate Research in Classical Christianity” 20, pp. 37–73, nota 44 y discusión de fragmentos: https://www.jgrchj.net/volume20/JGRChJ20Dawson37-73.pdf (extracto consultado).
+3. Henryk Drawnel, “The Literary Structure of the Flood Account in the Animal Apocalypse” (2023), DOI https://doi.org/10.31743/biban.15612 (resumen bibliográfico consultado para la variante de extensión de 89:1b–9).
+
+No se leyeron fotografías de 4Q204–207 ni las ediciones completas de Milik/Drawnel. Este addendum mejora la precisión del mapa de testigos, pero no constituye cotejo diplomático ni validación filológica final.
