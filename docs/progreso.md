@@ -349,3 +349,12 @@
 - No se modificaron las paráfrasis ni se generó arte nuevo: la prioridad fue corregir la precisión de las atribuciones manuscritas antes de añadir contenido potencialmente redundante.
 - No se leyeron fotografías ni ediciones críticas completas; no se declara cotejo diplomático ni validación filológica final. No se ejecutó build Android/PDF en esta actualización.
 - Próximo paso: revisión de los capítulos 91–95 y después 96–108, separando con precisión testigos directos, paralelos y ausencia de evidencia; luego QA visual de assets y verificación de app/PDF.
+
+
+## 10 de diciembre de 2026 — separación editorial de las unidades del capítulo 91
+- Revisé el archivo canónico `docs/chapters/91_capitulo_91_parafrasis.md` y corregí una presentación que mezclaba la exhortación familiar con el Apocalipsis de las Semanas como si fueran un discurso continuo.
+- La paráfrasis ahora distingue 91:1–10 y 18–19 de 91:11–17, identifica esta última unidad como las semanas octava a décima y advierte que la numeración/orden etiópico está desplazado respecto de la organización crítica habitual.
+- Se mantuvo la naturaleza provisional: 4Q212 se describe como testimonio fragmentario, no como copia completa ni base para reconstruir pasajes ausentes. No se inspeccionaron fotografías ni aparato crítico completo en esta ejecución.
+- La ilustración propuesta para 91 queda documentada como composición de dos registros; no se generó ni se certificó un master nuevo.
+- Próximo paso: revisar 92–95 en sus archivos canónicos, comprobar que cada resumen distingue unidades literarias y no omite material; después continuar el control 96–108 y la auditoría integral de arte.
+- No se ejecutó build Android ni generación PDF en esta revisión.
