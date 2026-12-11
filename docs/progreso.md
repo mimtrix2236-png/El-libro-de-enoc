@@ -358,3 +358,11 @@
 - La ilustración propuesta para 91 queda documentada como composición de dos registros; no se generó ni se certificó un master nuevo.
 - Próximo paso: revisar 92–95 en sus archivos canónicos, comprobar que cada resumen distingue unidades literarias y no omite material; después continuar el control 96–108 y la auditoría integral de arte.
 - No se ejecutó build Android ni generación PDF en esta revisión.
+
+
+## 11 de diciembre de 2026 — auditoría focal de capítulos 96–100
+- Leí los cinco borradores canónicos 96–100 y añadí `docs/audits/auditoria_focal_96-100_2026-12-11.md`.
+- Se preservaron como controles abiertos el suplemento entre corchetes de 96:2; las lecturas difíciles 97:9d–e y 97:10; las variantes de destinatarios y formulación en 98:1–3; la cautela de 98:5; las diferencias «ley/alianza» y «medida/fundamento» de 99; y el alcance no necesariamente continuo del testimonio griego para 100.
+- Se verificó la coherencia de las notas y del estado de las ilustraciones a partir de los propios archivos: algunas láminas son SVG conceptuales y otras previews pequeñas; ninguna queda certificada aquí como master de imprenta.
+- No se inspeccionaron fotografías de manuscritos, manuscritos Ge'ez ni aparatos críticos completos; esta es una auditoría editorial documental, no una colación filológica.
+- Siguiente bloque: revisar 101–108 y la transición textual hacia el relato de Noé; después QA visual de las láminas 96–108 y revisión integral del libro.
