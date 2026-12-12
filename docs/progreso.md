@@ -366,3 +366,13 @@
 - Se verificó la coherencia de las notas y del estado de las ilustraciones a partir de los propios archivos: algunas láminas son SVG conceptuales y otras previews pequeñas; ninguna queda certificada aquí como master de imprenta.
 - No se inspeccionaron fotografías de manuscritos, manuscritos Ge'ez ni aparatos críticos completos; esta es una auditoría editorial documental, no una colación filológica.
 - Siguiente bloque: revisar 101–108 y la transición textual hacia el relato de Noé; después QA visual de las láminas 96–108 y revisión integral del libro.
+
+
+## 12 de diciembre de 2026 — auditoría focal de capítulos 101–108
+- Leí los ocho borradores canónicos 101–108 y añadí `docs/audits/auditoria_focal_101-108_2026-12-12.md`.
+- La revisión conserva las diferencias entre la forma etiópica y la griega en 102; la cobertura parcial del papiro Chester Beatty–Michigan XII; los suplementos/corrupciones editoriales de Charles en 102–104 y 106/108; la división alternativa del cierre 105; el orden de versículos de 106; y el estatuto separado del capítulo 108.
+- Se identificó un control de integración pendiente en 107: su borrador menciona `chapter_107_generated.svg` además del concepto anterior; debe verificarse que el selector Android y el PDF usen una ruta existente.
+- Los ocho borradores describen escenas específicas, pero esta ejecución no renderizó los SVG, no verificó hashes de copias offline ni archivó masters de alta resolución. La auditoría se limita al contenido documental y a las rutas declaradas.
+- No se inspeccionaron manuscritos ni aparatos críticos completos; las paráfrasis siguen siendo provisionales. No se afirma colación filológica ni verificación académica definitiva.
+- No se ejecutó compilación Android ni generación PDF en esta actualización.
+- Siguiente paso: reconciliar e inventariar los recursos 101–108 (incluida la ruta de 107), luego continuar con QA de ilustraciones y revisión textual integral 66–108; después resolver la ubicación canónica de 1–65, integración y edición final.
