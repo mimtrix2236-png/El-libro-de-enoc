@@ -130,3 +130,11 @@ El CI de los commits de notas falló por un paréntesis de cierre faltante en `L
 - [x] Workflow 45631047654 en commit `f5ca50a16c5efa6d63943931e6619dfa8c8d74b6`: tests de catálogo, `assembleDebug` y `upload-artifact` terminaron en **success**.
 - [x] Artifact APK debug de 9.269.933 bytes; [ver ejecución](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/45631047654). Expira el 25-12-2026 a las 14:10 UTC.
 - [ ] No es una release firmada ni una prueba en dispositivo; los commits documentales posteriores no cambian el código de aplicación de esa ejecución.
+
+
+## Revalidación estructural — 2 de diciembre de 2026
+- Se comprobaron los 43 archivos consecutivos `docs/chapters/66_capitulo_66_parafrasis.md` a `docs/chapters/108_capitulo_108_parafrasis.md`: no falta ningún número.
+- En los 43 archivos se encontró una marca de estado provisional, una sección o mención de fuentes y una referencia a un recurso de ilustración del capítulo. Esta comprobación es estructural; no equivale a cotejo de las fuentes ni a revisión crítica de cada lectura.
+- Se comprobaron 43 SVG editoriales `assets/illustrations/chapter_N.svg` y 43 copias offline correspondientes en `app/src/main/assets/illustrations/`.
+- La lámina generada del capítulo 101 reemplaza el SVG activo de lectura y el concepto vectorial anterior se conserva en `chapter_101_vector_concept.svg`. El preview está integrado; el master de alta resolución todavía no está archivado en el repositorio.
+- **Pendiente crítico:** cotejo directo del Ge'ez y de los testimonios griegos/arameos donde existan, revisión de variantes y lagunas, y auditoría visual/impresa de las 43 ilustraciones. La existencia de un archivo no certifica su exactitud textual ni su calidad final de impresión.
