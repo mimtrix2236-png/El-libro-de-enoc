@@ -197,8 +197,7 @@
 - Próximas tareas: archivar masters de alta resolución; revisar visualmente los 43 SVG; generar/revisar ilustraciones raster específicas donde aporten valor; integrar las láminas en el PDF; completar notas y glosario; cotejar los 108 capítulos con ediciones y testigos; prueba en dispositivo y APK release firmado.
 
 
-## 1 de diciembre de 2026 — ilustración generada del capítulo 103
-- Se generó una lámina original específica: trabajadores bajo yugo presentan una petición rechazada; al fondo, un banquete de una casa acomodada y un nicho con piedras memoriales y lámparas. El contenido visual corresponde al contraste de 103:3–8 y al lamento de 103:9–15.
+## 1 de diciembre de 2026 — ilustración generada del capítulo 103- Se generó una lámina original específica: trabajadores bajo yugo presentan una petición rechazada; al fondo, un banquete de una casa acomodada y un nicho con piedras memoriales y lámparas. El contenido visual corresponde al contraste de 103:3–8 y al lamento de 103:9–15.
 - Preview JPEG 96×144 embebida en los SVG editorial y Android; el concepto vectorial previo se conserva. SHA-256 de preview: `92696b7b4d3eeb6c92c9899ddef789995a928508c233a76f5eb00fd969ff49a8`.
 - Master JPEG 1024×1536 generado localmente, SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`; todavía no archivado en GitHub. No usar la preview como arte final de imprenta.
 - Actualizados el borrador 103, la auditoría 101–105 y el inventario de imágenes. No se modificó el contenido textual ni se afirma nueva verificación filológica.
@@ -376,3 +375,11 @@
 - No se inspeccionaron manuscritos ni aparatos críticos completos; las paráfrasis siguen siendo provisionales. No se afirma colación filológica ni verificación académica definitiva.
 - No se ejecutó compilación Android ni generación PDF en esta actualización.
 - Siguiente paso: reconciliar e inventariar los recursos 101–108 (incluida la ruta de 107), luego continuar con QA de ilustraciones y revisión textual integral 66–108; después resolver la ubicación canónica de 1–65, integración y edición final.
+
+## 13 de diciembre de 2026 — control editorial focal 106–108
+- Leí los borradores canónicos 106–108 y añadí `docs/audits/control_editorial_106-108_2026-12-13.md` (commit de auditoría: `542b2517a46cbedb8de9cfc25aa40e8712507c39`).
+- En 106 confirmé que la paráfrasis conserva el orden impreso por Charles, con 106:17 después de 106:14; no reconstruye las cláusulas corruptas de 106:2–3 ni incorpora como segura la interpolación entre corchetes de 106:16. Se recuerda que 1Q20 y 4Q534–536 son paralelos noánicos, no copias de 1 Enoc 106.
+- En 107 se detectó que el borrador menciona dos nombres de recurso (`chapter_107.svg` y `chapter_107_generated.svg`); esta ejecución no inspeccionó el árbol de assets ni el selector, por lo que la ruta activa sigue pendiente de comprobación real.
+- En 108 se mantiene la unidad literaria independiente y no se reconstruyen las lecturas dañadas ni la sintaxis difícil.
+- No se inspeccionaron manuscritos, fotografías ni aparatos críticos completos. Tampoco se renderizaron SVG, compararon hashes, ejecutaron Gradle/Android ni generaron PDF. No se declara verificación filológica, calidad de imprenta ni build exitoso.
+- Próxima tarea técnica: resolver con inventario real la ruta de la lámina 107 y comparar los assets 106–108 entre carpeta editorial y Android; luego ejecutar pruebas de render/CI. La revisión integral 1–108, masters de 1–65, cotejo crítico, release firmado y prueba en dispositivo siguen pendientes.
