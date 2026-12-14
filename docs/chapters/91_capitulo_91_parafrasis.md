@@ -1,20 +1,23 @@
-# Capítulo 91 — La exhortación de Enoc a sus hijos (paráfrasis provisional)
+# Capítulo 91 — Exhortación y visión de las semanas (paráfrasis provisional)
 
-> **Estado editorial:** borrador de paráfrasis; no es traducción literal ni texto versículo por versículo. Cotejo crítico pendiente.
+> **Estado editorial:** paráfrasis original de trabajo; no es traducción literal ni edición crítica. La secuencia tradicional de los capítulos 91–93 está desplazada en la transmisión etiópica; por eso se distinguen aquí las unidades sin reordenar silenciosamente el capítulo.
 
-Enoc convoca a Matusalén y a sus hermanos para transmitirles su enseñanza antes de partir. Les exhorta a amar la rectitud, caminar por ella y no sostener una doble intención. Advierte que la violencia y la injusticia aumentarán, pero serán cortadas; llama a abandonar la idolatría y a confiar en los caminos de justicia. El capítulo contiene también un esquema de las últimas semanas de la historia: una etapa de justicia contra los opresores, una revelación del juicio al mundo y un juicio final de los ángeles, seguido por un nuevo cielo y una era sin pecado.
+## A. Exhortación a los hijos (91:1–10, 18–19)
 
-**Idea central:** la exhortación moral y la esperanza de un orden nuevo se enlazan con una visión esquemática de la historia.
+Enoc reúne a sus descendientes y les transmite una última enseñanza. Los llama a practicar la justicia con integridad, evitar la violencia y no dejarse arrastrar por la corrupción de su época. La exhortación contrapone la conducta de quienes obran rectamente con la de quienes dañan a otros, y presenta la fidelidad como una elección que debe sostenerse aun en tiempos adversos.
 
-**Ilustración propia:** assets/illustrations/chapter_91.svg — Enoc rodeado por sus hijos, señalando dos senderos; al fondo se ven diez arcos que simbolizan las semanas de la historia.
+## B. Las semanas finales de la historia (91:11–17)
 
-**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1912), cap. XCI, https://rojc.uk/book-of-enoch.htm; https://scriptura.si/works/enoch-1-charles-1917/91/ (consultadas 19-11-2026). Paráfrasis original.
+En la secuencia numérica crítica, estos versículos contienen las semanas octava, novena y décima del esquema histórico. La visión anuncia una etapa de justicia y castigo de la opresión, una revelación del juicio y, finalmente, el juicio de los poderes celestiales rebeldes junto con la renovación del orden creado. Esta unidad pertenece al llamado Apocalipsis de las Semanas; no debe confundirse con la exhortación familiar de la sección A.
 
-**Nota textual:** Charles imprime 91:1–11 y 18–19 como exhortación y coloca 91:12–17, “las últimas tres semanas”, en la sección de la Apocalipsis de las Semanas (junto a 93). El orden y la división difieren entre ediciones; cotejo crítico pendiente.
+**Idea central:** el capítulo reúne exhortación ética y material apocalíptico, dos unidades relacionadas editorialmente pero distinguibles por género y función.
 
+**Ilustración propia:** `assets/illustrations/chapter_91.svg` — composición en dos registros: Enoc instruyendo a su familia en primer plano y, en un panel secundario, diez arcos sucesivos que evocan el esquema de las semanas. No representar los arcos como una cronología ya resuelta visualmente: el orden de lectura requiere nota editorial.
 
-## Nota de cotejo documental — revisión 19-11-2026
+**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1912/1917), cap. 91, transcripciones digitales citadas en la auditoría `docs/auditoria_91-95_fuentes.md`. Paráfrasis original; la transcripción digital puede contener decisiones editoriales/OCR.
 
-El capítulo contiene más de una unidad: la **Exhortación** (91:1–10, 18–19) y la **Apocalipsis de las Semanas** (91:11–17, las semanas 8–10), que la tradición etiópica ubica de manera desplazada respecto de 93:1–10. Loren T. Stuckenbruck (2010) resume que 4Q212, el testigo arameo, conserva el esquema en orden numérico y ayuda a reconstruir la secuencia; la paráfrasis no debe fundir ambos géneros como si fueran un único discurso continuo sin nota. La referencia de 4Q212 incluye fragmentos de 91:10, 18–19 y 91:11–17, pero no conserva todo.
+## Nota textual y límites
 
-**Pendiente:** preparar dos subtítulos internos y cotejar las unidades 91:1–10, 18–19 y 91:11–17 por separado con 4Q212, Charles, Knibb y Stuckenbruck. La secuencia crítica final todavía no está fijada.
+Charles imprime 91:1–10 y 18–19 como exhortación, mientras que 91:11–17 se agrupa con 93:1–10 para formar el Apocalipsis de las Semanas. La tradición etiópica transmite el material en un orden desplazado. 4Q212 (4QEnochᵍ) conserva fragmentos pertinentes y ayuda a estudiar la secuencia, pero no es un testimonio completo del capítulo. La referencia a 4Q212 no autoriza a reconstruir los pasajes no conservados.
+
+**Pendiente de cotejo:** verificar por separado 91:1–10, 18–19 y 91:11–17 en las ediciones de Charles y Knibb y en el estudio de Stuckenbruck (2010); consultar el aparato crítico y las imágenes del manuscrito antes de fijar una secuencia editorial definitiva.

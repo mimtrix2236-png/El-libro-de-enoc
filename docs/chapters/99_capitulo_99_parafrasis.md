@@ -53,13 +53,13 @@ La numeración de Charles deja ver varias unidades enlazadas: 99:1–2 concluye 
 9. **Qumrán.** En el mapeo secundario consultado no se identificó un fragmento arameo asignado directamente a 99. La ausencia de una asignación en ese catálogo no demuestra que nunca existiera una forma aramea del pasaje.
 10. **Límite metodológico.** Se consultaron transcripciones y comentario académico; no se inspeccionaron fotografías del papiro griego, manuscritos Ge'ez ni el aparato completo de Bonner. Esta revisión es bibliográfica y textual, no un cotejo diplomático.
 
-## Ilustración del capítulo
+## Ilustración específica
 
-Archivo: assets/illustrations/chapter_99.svg y copia offline app/src/main/assets/illustrations/chapter_99.svg.
+- **Recurso activo editorial y Android:** `assets/illustrations/chapter_99.svg` y `app/src/main/assets/illustrations/chapter_99.svg`.
+- **Escena:** Enoc presenta el rollo ante una ciudad de injusticia: a la izquierda se alza un ídolo de piedra en su pedestal; en el centro una balanza trucada y tablillas quebradas; a la derecha un poderoso levanta una casa con piedras mientras un trabajador oprimido carga el yugo.
+- **Tratamiento:** lámina vectorial original en pergamino y tinta sepia, con composición propia del capítulo, líneas de grabado y sin imágenes raster incrustadas ni recursos externos.
+- **Corrección de integridad (2-12-2026):** la preview raster anterior no se pudo decodificar de forma fiable durante la generación automatizada del PDF y dejó de ser el recurso activo. El concepto vectorial previo se conserva en `assets/illustrations/chapter_99_vector_concept.svg` cuando existe; la nueva lámina activa reemplaza la preview dañada. Los masters raster mencionados en registros anteriores no se consideran archivados ni se usan como originales de imprenta.
 
-Escena: Enoc sostiene el rollo de testimonio ante los ángeles; en un mismo paisaje aparecen una balanza falseada, una imagen de piedra, una familia vulnerable y una casa levantada sobre materiales simbólicos de injusticia. La escena alude a 99:3, 7, 12–13 y no pretende reconstruir un acontecimiento histórico. El concepto vectorial anterior se conserva en assets/illustrations/chapter_99_vector_concept.svg.
-
-Estado del arte: preview raster integrado de 128×192 píxeles dentro del SVG para lectura offline. No es una lámina de imprenta; el master generado de mayor resolución debe archivarse y revisarse antes de la edición física.
 
 ## Fuentes de trabajo
 

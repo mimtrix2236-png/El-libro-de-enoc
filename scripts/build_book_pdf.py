@@ -8,10 +8,13 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import html
 import json
 import re
 from pathlib import Path
+
+import cairosvg
 
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
@@ -21,7 +24,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
-    BaseDocTemplate, Frame, Flowable, HRFlowable, KeepTogether,
+    BaseDocTemplate, Frame, Flowable, HRFlowable, Image as RLImage,
     NextPageTemplate, PageBreak, PageTemplate, Paragraph, Spacer
 )
 from reportlab.pdfgen.canvas import Canvas
@@ -201,6 +204,55 @@ class CoverFlowable(Flowable):
         c.restoreState()
 
 
+def chapter_art_path(number: int) -> Path | None:
+    generated = ROOT / "assets" / "illustrations" / f"chapter_{number}_generated.svg"
+    if generated.exists():
+        return generated
+    if number == 76:
+        preview = ROOT / "assets" / "generated" / "chapter_76_winds_gates_preview.jpg"
+        if preview.exists():
+            return preview
+    regular = ROOT / "assets" / "illustrations" / f"chapter_{number}.svg"
+    return regular if regular.exists() else None
+
+
+def chapter_illustration_flowables(number: int) -> list:
+    path = chapter_art_path(number)
+    if path is None:
+        return []
+    if path.suffix.lower() in (".jpg", ".jpeg", ".png"):
+        image = RLImage(str(path), width=78*mm, height=100*mm, kind="proportional")
+    else:
+        try:
+            rendered = cairosvg.svg2png(url=str(path), output_width=420)
+        except Exception as exc:
+            fallback_candidates = [
+                ROOT / "assets" / "illustrations" / f"chapter_{number}_vector_concept.svg",
+                ROOT / "assets" / "illustrations" / f"chapter_{number}.svg",
+            ]
+            fallback = next(
+                (candidate for candidate in fallback_candidates
+                 if candidate.exists() and candidate.resolve() != path.resolve()),
+                None,
+            )
+            if fallback is None:
+                raise SystemExit(f"No se pudo renderizar la ilustración del capítulo {number}: {exc}") from exc
+            print(
+                f"Advertencia: la lámina principal del capítulo {number} no se pudo renderizar "
+                f"({exc}); se usa la alternativa vectorial {fallback.name}."
+            )
+            try:
+                rendered = cairosvg.svg2png(url=str(fallback), output_width=420)
+            except Exception as fallback_exc:
+                raise SystemExit(
+                    f"No se pudo renderizar la lámina principal ni el concepto vectorial "
+                    f"del capítulo {number}: {fallback_exc}"
+                ) from fallback_exc
+        image = RLImage(io.BytesIO(rendered), width=78*mm, height=100*mm, kind="proportional")
+    image.hAlign = "CENTER"
+    return [Spacer(1, 3*mm), image, Spacer(1, 4*mm)]
+
+
 def body_page(canvas: Canvas, doc):
     canvas.saveState()
     w, h = A5
@@ -263,9 +315,27 @@ def build(output: Path):
         story.append(Paragraph(f"{number:03d} · {inline_markup(first)}", styles["toc"]))
     story.append(PageBreak())
 
+    illustrations_integrated = 0
     for number, path in chapters:
         story.append(PageBreak())
-        story.extend(markdown_flowables(path.read_text(encoding="utf-8"), styles))
+        chapter_story = markdown_flowables(path.read_text(encoding="utf-8"), styles)
+        if chapter_story:
+            story.append(chapter_story[0])
+            art = chapter_illustration_flowables(number)
+            story.extend(art)
+            if art:
+                illustrations_integrated += 1
+            story.extend(chapter_story[1:])
+        else:
+            story.extend(chapter_illustration_flowables(number))
+            if chapter_art_path(number) is not None:
+                illustrations_integrated += 1
+
+    if illustrations_integrated < 43:
+        raise SystemExit(
+            f"Se esperaban al menos 43 ilustraciones para los capítulos 66–108; "
+            f"se integraron {illustrations_integrated}."
+        )
 
     optional = [
         ("Glosario preliminar", ROOT / "docs" / "glosario_preliminar.md"),
@@ -288,8 +358,9 @@ def build(output: Path):
         "Los apéndices preliminares de testigos y fragmentos y de textos enoquicos relacionados se incluyen "
         "en secciones separadas, pero siguen siendo borradores y requieren revisión documental. "
         "El aparato crítico completo y la colación directa de manuscritos no están incorporados. "
-        "Las ilustraciones individuales de los capítulos aún no se integran en la maquetación PDF; "
-        "por ahora se conserva la cubierta de cuero y el tono de pergamino en las páginas interiores.", styles["body"]))
+        "Las ilustraciones disponibles de los capítulos 66–108 se integran en esta prueba; algunas son "
+        "conceptos vectoriales o previews de baja resolución y no masters de impresión. Los capítulos "
+        "1–65 todavía requieren completar y revisar sus recursos de ilustración.", styles["body"]))
     doc.build(story)
 
     reader = PdfReader(str(output))
@@ -306,6 +377,7 @@ def build(output: Path):
         "bytes": output.stat().st_size,
         "pages": len(reader.pages),
         "chapters": len(chapters),
+        "illustrations_integrated": illustrations_integrated,
         "sha256": digest,
         "status": "editorial proof; not final",
     }

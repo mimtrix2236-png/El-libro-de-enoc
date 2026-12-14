@@ -21,9 +21,9 @@ class EnocContentCatalogTest {
     }
 
     @Test
-    fun chapter66TranslationIsMarkedIndirectAndLaterDraftsRemainProvisional() {
+    fun chapter66IsMarkedAsProvisionalParaphraseAndLaterDraftsRemainProvisional() {
         val chapter66 = EnocContent.chapters.first { it.number == 66 }
-        assertTrue(chapter66.status.contains("Traducción de trabajo indirecta"))
+        assertTrue(chapter66.status.contains("Paráfrasis original provisional"))
         EnocContent.chapters.filter { it.number in 67..108 }.forEach { chapter ->
             assertTrue("Chapter ${chapter.number} lost its provisional status", chapter.status.contains("Paráfrasis provisional"))
         }

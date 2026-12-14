@@ -1,2 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 720" role="img" aria-label="Ilustración original para 1 Enoc capítulo 106, grabado sepia en pergamino"><defs><radialGradient id="paper"><stop offset="0" stop-color="#f0dfbd"/><stop offset="1" stop-color="#c8a67a"/></radialGradient></defs><rect width="512" height="720" fill="url(#paper)"/><rect x="18" y="18" width="476" height="684" rx="8" fill="none" stroke="#5b3b20" stroke-width="6"/><rect x="30" y="30" width="452" height="660" fill="none" stroke="#9c7448" stroke-width="2"/><g stroke="#5b3b20" stroke-width="5" fill="none"><path d="M45 65 L75 45 95 65 75 85Z M417 65 L437 45 457 65 437 85Z M45 655 L75 635 95 655 75 675Z M417 655 L437 635 457 655 437 675Z"/></g><g><rect x="100" y="250" width="310" height="220" rx="10" fill="#d5bd91" stroke="#5b3b20" stroke-width="8"/><g fill="#c7a273" stroke="#5b3b20" stroke-width="7"><circle cx="255" cy="340" r="35"/><path d="M220 375 L290 375 330 455 180 455Z"/></g><path d="M255 280 Q210 230 255 190 Q300 230 255 280Z" fill="#ead8b6" stroke="#8b633a" stroke-width="7"/><g fill="#c7a273" stroke="#5b3b20" stroke-width="7"><circle cx="130" cy="510" r="25"/><path d="M110 535 L150 535 170 600 90 600Z"/><circle cx="380" cy="510" r="25"/><path d="M360 535 L400 535 420 600 340 600Z"/></g><path d="M70 160 Q255 100 440 160" stroke="#a16d39" stroke-width="8" fill="none"/></g><path d="M55 640 Q255 655 457 640" fill="none" stroke="#6e4a2a" stroke-width="3"/><text x="256" y="672" font-family="serif" font-size="18" text-anchor="middle" fill="#5b3b20">1 ENOC · 106</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 768" role="img" aria-label="1 Enoc 106: el nacimiento extraordinario de Noé y la consulta de Lamec a Enoc">
+<title>1 Enoc 106 — El nacimiento de Noé</title>
+<desc>La partera sostiene al recién nacido Noé; Lamec retrocede asombrado, Matusalén escucha y Enoc señala las tablas celestiales, con el arca y las aguas del diluvio en una visión distante.</desc>
+<defs>
+ <radialGradient id="paper106" cx="38%" cy="22%" r="88%"><stop stop-color="#f5e8cd"/><stop offset=".72" stop-color="#d8bf96"/><stop offset="1" stop-color="#ae8355"/></radialGradient>
+ <linearGradient id="ray106" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0bd" stop-opacity=".9"/><stop offset="1" stop-color="#e5c58b" stop-opacity="0"/></linearGradient>
+ <linearGradient id="water106" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#90724c"/><stop offset="1" stop-color="#493524"/></linearGradient>
+ <pattern id="hatch106" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#4d3420" stroke-width="1" opacity=".27"/></pattern>
+</defs>
+<rect width="512" height="768" fill="url(#paper106)"/><rect x="17" y="17" width="478" height="734" rx="5" fill="none" stroke="#52351f" stroke-width="6"/><rect x="29" y="29" width="454" height="710" fill="none" stroke="#9b7448" stroke-width="2"/>
+<g fill="none" stroke="#624328" stroke-width="3"><path d="M43 66Q67 39 91 66Q67 93 43 66ZM421 66Q445 39 469 66Q445 93 421 66ZM43 702Q67 675 91 702Q67 729 43 702ZM421 702Q445 675 469 702Q445 729 421 702Z"/></g>
+<!-- distant flood vision and ark -->
+<path d="M34 246Q67 197 111 221Q149 164 201 211Q251 166 295 208Q351 165 396 210Q446 185 478 231L478 320L34 320Z" fill="#8c6b45" stroke="#54371f" stroke-width="4"/>
+<path d="M34 246Q67 197 111 221Q149 164 201 211Q251 166 295 208Q351 165 396 210Q446 185 478 231L478 320L34 320Z" fill="url(#hatch106)"/>
+<path d="M44 294Q110 269 174 294T304 294T470 294L470 362L44 362Z" fill="url(#water106)" stroke="#4c3522" stroke-width="4"/>
+<g fill="none" stroke="#d8c092" stroke-width="3"><path d="M52 320Q95 304 138 320T224 320T310 320T396 320T468 320M62 343Q106 329 150 343T238 343T326 343T414 343"/></g>
+<g transform="translate(255 252)" stroke="#4f3420" stroke-width="4" stroke-linejoin="round">
+ <path d="M-100 13L-78 55L82 55L103 13Z" fill="#9b7042"/>
+ <path d="M-82 12L-58 -19L59 -19L83 12Z" fill="#c5a174"/>
+ <path d="M-55 -19L-39 -44L40 -44L59 -19Z" fill="#d9bf94"/>
+ <path d="M-37 -44L-24 -59L25 -59L41 -44Z" fill="#a47b4d"/>
+ <path d="M-62 0L64 0M-54 16L54 16M-44 32L44 32" fill="none" stroke="#69492b" stroke-width="3"/>
+</g>
+<!-- beams of light descending toward the newborn -->
+<path d="M190 72L322 72L394 521L120 521Z" fill="url(#ray106)" opacity=".7"/>
+<g stroke="#d0ae70" stroke-width="3" opacity=".65"><path d="M205 86L164 437M238 83L215 435M274 83L294 438M307 88L350 438"/></g>
+<!-- interior room -->
+<path d="M34 379L34 325L83 325L83 285L125 285L125 344L387 344L387 285L429 285L429 325L478 325L478 738L34 738Z" fill="#c2a176" stroke="#54371f" stroke-width="5"/>
+<path d="M34 379L34 325L83 325L83 285L125 285L125 344L387 344L387 285L429 285L429 325L478 325L478 738L34 738Z" fill="url(#hatch106)"/>
+<path d="M46 390L466 390" stroke="#69492a" stroke-width="4"/>
+<!-- midwife and cradle -->
+<g transform="translate(255 527)" stroke="#4d3320" stroke-width="6" stroke-linejoin="round">
+ <path d="M-123 73Q-90 29 -42 46Q0 59 42 45Q93 27 123 73L104 124L-104 124Z" fill="#8d6841"/>
+ <path d="M-106 72Q-69 49 -33 62Q0 73 32 61Q69 49 106 72" fill="none" stroke="#d6bd92" stroke-width="5"/>
+ <circle cx="0" cy="-75" r="30" fill="#e2cda7"/>
+ <path d="M-29 -84Q-20 -124 16 -111Q34 -102 28 -76Q7 -93 -11 -80Z" fill="#e6d8b8"/>
+ <path d="M-24 -46Q-58 -5 -44 48L-79 72L-50 93L-11 52L8 15L28 58L70 85L91 61L51 22L27 -46Z" fill="#c2a67a"/>
+ <path d="M-47 -12Q-15 8 0 -6Q15 8 46 -12L69 48Q22 75 -2 48Q-28 75 -69 48Z" fill="#f0dfbd"/>
+ <path d="M-26 -19Q0 -39 27 -19" fill="none" stroke="#9a7549" stroke-width="4"/>
+ <path d="M-13 -80L-3 -76M8 -76L18 -80" fill="none" stroke="#775333" stroke-width="3"/>
+ <path d="M-7 -68Q0 -63 7 -68" fill="none" stroke="#8c5d3a" stroke-width="3"/>
+</g>
+<!-- Lamech recoils in fear -->
+<g transform="translate(95 482)" stroke="#4d3320" stroke-width="5" stroke-linejoin="round">
+ <circle cx="0" cy="-58" r="23" fill="#ddc69d"/>
+ <path d="M-24 -65Q-18 -102 14 -89L26 -61L3 -42Z" fill="#65452a"/>
+ <path d="M-24 -34Q-55 3 -42 72L-64 107L-18 111L0 58L21 110L59 101L28 38L20 -34Z" fill="#a17a4d"/>
+ <path d="M-32 -5L-68 -45L-55 -61L-13 -23M18 -6L52 -46L68 -31L36 20" fill="none" stroke-width="9"/>
+ <path d="M-48 103L-67 137L-20 140L-8 111M29 101L17 135L65 133L54 105" fill="#604329"/>
+</g>
+<!-- Methuselah listens; Enoch explains with the tablets -->
+<g transform="translate(411 487)" stroke="#4e3420" stroke-width="5" stroke-linejoin="round">
+ <circle cx="-12" cy="-60" r="22" fill="#ddc79e"/>
+ <path d="M-34 -68Q-25 -102 4 -91L12 -66L-12 -45Z" fill="#6a4a2c"/>
+ <path d="M-32 -37Q-58 5 -46 70L-62 108L-20 113L-5 61L13 109L49 100L22 38L8 -37Z" fill="#b48e5c"/>
+ <path d="M-31 -3L-69 24L-54 41L-15 15M13 -5L41 22L28 39L-3 15" fill="#d9c39c"/>
+ <path d="M-53 104L-72 136L-23 140L-11 112M19 102L9 135L55 133L44 107" fill="#5f4228"/>
+ <rect x="23" y="-23" width="62" height="78" rx="5" fill="#ead9b7" stroke-width="4"/>
+ <path d="M34 -6L74 -6M34 7L74 7M34 20L74 20M34 33L65 33" stroke="#8a6741" stroke-width="3" fill="none"/>
+</g>
+<!-- floor and woven mat -->
+<path d="M32 671Q126 646 205 670Q294 647 384 670Q434 658 480 674L480 738L32 738Z" fill="#9a7448" stroke="#54371f" stroke-width="4"/>
+<path d="M32 671Q126 646 205 670Q294 647 384 670Q434 658 480 674L480 738L32 738Z" fill="url(#hatch106)"/>
+<g stroke="#68482a" stroke-width="3" fill="none"><path d="M72 692L440 692M72 711L440 711M96 681L96 729M144 681L144 729M192 681L192 729M240 681L240 729M288 681L288 729M336 681L336 729M384 681L384 729"/></g>
+</svg>

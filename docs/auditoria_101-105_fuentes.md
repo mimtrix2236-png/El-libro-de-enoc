@@ -20,7 +20,7 @@ Se revisaron los borradores 101–105, Charles 1917, los metadatos del papyrus g
 - El cuadro resumido de testigos no asigna fragmento arameo directo a 101. La ausencia de una asignación en esa lista no demuestra inexistencia de una forma aramea.
 - Se mantiene abierta la expresión «hijos del cielo» de 101:1, sin identificarla automáticamente con ángeles. Las ventanas del cielo, la retención de lluvia/rocío y el mar que se seca en 101:2–7 se conservan como imágenes del discurso, no como explicación meteorológica o cosmología científica.
 - No se registran variantes específicas de Ge'ez/griego porque no se consultó el aparato detallado del comentario ni se inspeccionaron manuscritos. El borrador continúa provisional.
-- Se creó una ilustración vectorial original y específica: un barco antiguo zarandeado por olas, la costa arenosa como límite del mar y Enoc observando desde un promontorio. SVG editorial y copia offline Android actualizados; el vector previo se conserva aparte.
+- Se generó una lámina original específica para el capítulo 101: Enoc observa desde un promontorio un barco antiguo zarandeado por el mar y el viento. El preview JPEG de 128×192 px está embebido en los SVG editorial y Android (SHA-256 `afc771d14f2ff04453a65375ac83bf40cebb5c7d4542589670a21fed79f86898`); el concepto vectorial previo se conserva aparte. El master 1024×1536 permanece en el entorno de trabajo y todavía no se archivó en el repositorio.
 
 ## 102
 

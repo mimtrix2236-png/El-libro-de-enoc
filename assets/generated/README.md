@@ -81,3 +81,12 @@ For each future generated image, record the chapter, asset path, generation date
 - Master: 1024×1536 JPEG created in the working session; SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`. It is not yet archived in the repository and requires print QA.
 - Subject: oppressed workers carrying a yoke and presenting a petition to a rejecting authority; an affluent banquet in the background and memorial stones with lamps represent the apparent prosperity of sinners and the remembered righteous dead. This is a symbolic interpretation of 103:3–15, not a historical reconstruction.
 - Status: generated preview integrated in editorial and Android assets; master archival and print-size review remain pending.
+
+
+## Chapter 101 — Sea and mariners (2 December 2026)
+- Files: `assets/illustrations/chapter_101.svg` and `app/src/main/assets/illustrations/chapter_101.svg`; the previous chapter-specific vector concept remains preserved as `chapter_101_vector_concept.svg`.
+- Source: original AI-generated artwork created for this project on 2 December 2026; no stock image or external reference image was used.
+- Reader version: 128×192 JPEG preview embedded in both SVG wrappers (7,130 bytes; SHA-256 `afc771d14f2ff04453a65375ac83bf40cebb5c7d4542589670a21fed79f86898`). It is a low-resolution offline reader preview, not print-resolution art.
+- Master: 1024×1536 JPEG quality 92 at `/mnt/data/chapter_101_master.jpg` in the working environment (1,322,934 bytes; SHA-256 `c97c00fc8a1a2de224fbb8dc1d9f566ef26e529da3e43c751b1d371109b27c9c`); not archived in this repository yet.
+- Subject: Enoch on a rocky shore facing an ancient ship in a storm-tossed sea beneath dense clouds and a break of light. Symbolic reading of the chapter's warning about the sea and human vulnerability, not a historical reconstruction.
+- Status: preview integrated in editorial and Android asset trees; full-resolution master archival, print review, Android CI and device rendering remain pending.

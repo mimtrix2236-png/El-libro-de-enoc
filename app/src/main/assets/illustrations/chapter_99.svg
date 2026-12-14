@@ -1,6 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 192" role="img" aria-label="1 Enoc 99: testimonio, idolatría e injusticia">
-<title>1 Enoc 99 — Testimonio, idolatría e injusticia</title>
-<desc>Grabado original en sepia sobre pergamino: Enoc con un rollo, una balanza falseada, una imagen de piedra, una familia vulnerable y una casa edificada sobre injusticia.</desc>
-<image x="0" y="0" width="128" height="192" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 768" role="img" aria-label="1 Enoc 99: idolatría, balanza falseada y opresión de los débiles">
+<title>1 Enoc 99 — Advertencias contra la idolatría y la injusticia</title>
+<desc>Enoc alza un rollo ante una ciudad con un ídolo de piedra, una balanza manipulada y un poderoso que construye su casa mientras un trabajador carga un yugo.</desc>
+<defs>
+ <radialGradient id="paper99" cx="35%" cy="24%" r="88%"><stop stop-color="#f4e7cb"/><stop offset=".74" stop-color="#d8bf97"/><stop offset="1" stop-color="#ad8254"/></radialGradient>
+ <linearGradient id="stone99" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6c29d"/><stop offset="1" stop-color="#806040"/></linearGradient>
+ <linearGradient id="gold99" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efd69a"/><stop offset=".55" stop-color="#b58a48"/><stop offset="1" stop-color="#6a4728"/></linearGradient>
+ <pattern id="hatch99" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#4c3421" stroke-width="1" opacity=".28"/></pattern>
+</defs>
+<rect width="512" height="768" fill="url(#paper99)"/><rect x="17" y="17" width="478" height="734" rx="5" fill="none" stroke="#52351f" stroke-width="6"/><rect x="29" y="29" width="454" height="710" fill="none" stroke="#9b7448" stroke-width="2"/>
+<g fill="none" stroke="#654528" stroke-width="3"><path d="M43 66Q67 39 91 66Q67 93 43 66ZM421 66Q445 39 469 66Q445 93 421 66ZM43 702Q67 675 91 702Q67 729 43 702ZM421 702Q445 675 469 702Q445 729 421 702Z"/></g>
+<!-- old city and temple -->
+<path d="M31 284L31 210L75 210L75 179L113 179L113 235L150 235L150 192L194 192L194 282L236 282L236 222L276 222L276 174L316 174L316 229L354 229L354 187L395 187L395 225L480 225L480 382L31 382Z" fill="#a9875d" stroke="#54371f" stroke-width="5"/>
+<path d="M31 284L31 210L75 210L75 179L113 179L113 235L150 235L150 192L194 192L194 282L236 282L236 222L276 222L276 174L316 174L316 229L354 229L354 187L395 187L395 225L480 225L480 382L31 382Z" fill="url(#hatch99)"/>
+<g fill="#d9c39b" stroke="#563a23" stroke-width="4"><path d="M261 175L296 121L331 175Z"/><path d="M276 176L276 228M296 176L296 228M316 176L316 228"/></g>
+<!-- broken oath tablets and idol shrine -->
+<g transform="translate(104 388)" stroke="#4f3520" stroke-width="5" stroke-linejoin="round">
+ <path d="M-46 4L-35 -53L23 -53L36 4Z" fill="#9c784e"/>
+ <path d="M-55 8L-27 -9L-12 4L4 -12L28 8L28 30L-55 30Z" fill="#d0b68a"/>
+ <path d="M-30 -103Q-16 -125 4 -103L16 -72L11 -34L-24 -34L-30 -70Z" fill="url(#stone99)"/>
+ <circle cx="-7" cy="-116" r="20" fill="#bca078"/>
+ <path d="M-23 -128L-35 -144M7 -128L20 -143M-15 -95L-35 -78M3 -95L25 -78" fill="none" stroke-width="7"/>
+ <path d="M-35 -35L-27 -8L-4 -19L16 -7L27 -34" fill="none" stroke="#6c4a2a" stroke-width="3"/>
+ <path d="M-64 30L37 30L52 51L-77 51Z" fill="#7b5a37"/>
+ <path d="M-49 52L-44 98M22 52L27 98" stroke-width="7"/>
+</g>
+<!-- Enoc with the testimony scroll -->
+<g transform="translate(256 410)" stroke="#4d3320" stroke-width="6" stroke-linejoin="round">
+ <circle cx="0" cy="-90" r="31" fill="#dec79e"/>
+ <path d="M-30 -98Q-19 -141 15 -124Q37 -111 28 -82Q10 -103 -8 -89L-30 -83Z" fill="#65452a"/>
+ <path d="M-22 -59L-7 -38L10 -58L23 -26L7 3L-24 -3Z" fill="#a17a4c"/>
+ <path d="M-32 -22Q-67 26 -54 109L-17 127L2 58L22 122L60 106Q54 24 25 -24Z" fill="#c8ad80"/>
+ <path d="M-25 4L-66 40L-52 58L-10 30M25 3L59 37L45 55L10 30" fill="#d9c39b"/>
+ <path d="M-14 34L42 26L48 75L-7 82Z" fill="#efe0bf" stroke-width="4"/>
+ <path d="M-5 45L34 39M-4 57L35 51M-2 69L37 63" stroke="#8a653d" stroke-width="2" fill="none"/>
+ <path d="M-47 111L-73 151L-18 154L-6 126M43 110L55 148L104 145L65 112" fill="#65462b"/>
+</g>
+<!-- false balance: unequal beam and hidden weight -->
+<g transform="translate(377 365)" stroke="#50351f" stroke-width="5" stroke-linejoin="round">
+ <path d="M0 -77L0 88M-54 -58L53 -76" fill="none" stroke-width="8"/>
+ <circle cx="0" cy="-78" r="12" fill="url(#gold99)"/>
+ <path d="M-54 -58L-79 -4M-54 -58L-27 -1M53 -76L27 -19M53 -76L79 -18" fill="none" stroke-width="3"/>
+ <path d="M-91 -5Q-53 35 -16 -5Z" fill="#b58a57"/>
+ <path d="M12 -20Q53 10 90 -18Z" fill="#8c6841"/>
+ <path d="M-91 -5L-91 4M90 -18L90 -9" fill="none"/>
+ <path d="M-18 88L18 88L33 108L-33 108Z" fill="#8c6841"/>
+ <path d="M-65 -85L-45 -102L-20 -86M34 -98L57 -111L78 -91" fill="none" stroke-width="3"/>
+</g>
+<!-- wealthy builder, unfinished house -->
+<g transform="translate(431 514)" stroke="#4f3420" stroke-width="5" stroke-linejoin="round">
+ <path d="M-64 -70L-24 -112L18 -70L18 63L-64 63Z" fill="#b28c5a"/>
+ <path d="M-71 -70L-24 -126L26 -70" fill="none" stroke-width="8"/>
+ <path d="M-57 -43L11 -43M-57 -17L11 -17M-57 9L11 9M-57 35L11 35" stroke="#72502d" stroke-width="4"/>
+ <rect x="-33" y="-4" width="27" height="67" fill="#68472a"/>
+ <circle cx="38" cy="-75" r="22" fill="#ddc49a"/>
+ <path d="M18 -84Q24 -111 48 -100L61 -76L39 -58Z" fill="#624329"/>
+ <path d="M18 -52Q-2 -18 8 29L38 42L58 -4L71 32L101 26L71 -22L59 -55Z" fill="#c2a579"/>
+ <path d="M7 -19L-31 0L-21 18L22 5M64 -20L94 -1" fill="none" stroke-width="8"/>
+</g>
+<!-- oppressed worker beneath the yoke -->
+<g transform="translate(92 585)" stroke="#4e3420" stroke-width="5" stroke-linejoin="round">
+ <path d="M-35 -60L48 -60" stroke-width="11"/>
+ <path d="M-18 -62L-31 -22M31 -62L43 -22" stroke-width="7"/>
+ <circle cx="4" cy="-28" r="20" fill="#d7bf96"/>
+ <path d="M-15 -12Q-39 24 -29 72L-46 107L-7 112L12 67L32 111L69 101L42 49L23 -12Z" fill="#c6aa7d"/>
+ <path d="M-23 7L-58 39L-43 56L-7 30M22 8L52 38L38 55L7 32" fill="#a17a4b"/>
+ <path d="M-43 100L-62 130L-14 135L-4 111M38 100L25 130L69 130L60 105" fill="#604329"/>
+ <path d="M-76 30L-65 16L-49 34L-59 47Z" fill="#8e6a42"/>
+</g>
+<path d="M30 657Q142 635 247 657T480 653" fill="none" stroke="#54371f" stroke-width="4"/>
+<g stroke="#5a3a21" stroke-width="2" opacity=".55"><path d="M39 681L121 667M150 705L228 690M286 688L359 673M391 715L470 698"/></g>
 </svg>

@@ -16,10 +16,11 @@
 
 ## Ilustración específica
 
-- **Archivo editorial y Android:** `assets/illustrations/chapter_95.svg` y `app/src/main/assets/illustrations/chapter_95.svg`.
-- **Escena:** Enoc aparece sentado y afligido bajo una nube de lluvia, con el rollo en sus manos; al fondo, una persona aislada recibe luz mientras un grupo de acusadores se reúne junto a una balanza. La composición resume la lamentación, el falso testimonio y la justicia; no pretende reconstruir un acontecimiento histórico.
-- **Procedencia:** imagen original generada para este proyecto el 24-11-2026, sin fotografía ni ilustración externa como referencia. La imagen se incorpora al lector como preview raster de 128×192 px embebida en SVG. El master 1024×1536 se conserva fuera del repositorio en esta sesión; debe archivarse en resolución completa antes de la edición de imprenta.
-- **Concepto vectorial previo:** preservado como `assets/illustrations/chapter_95_vector_concept.svg`.
+- **Recurso activo editorial y Android:** `assets/illustrations/chapter_95.svg` y `app/src/main/assets/illustrations/chapter_95.svg`.
+- **Escena:** Enoc, afligido bajo una nube de lluvia, sostiene un rollo; a un lado aparecen dos testigos ante una balanza falseada y, al fondo, un justo recibe un haz de luz mientras la ciudad queda bajo tormenta.
+- **Tratamiento:** lámina vectorial original en pergamino y tinta sepia, con composición propia del capítulo, líneas de grabado y sin imágenes raster incrustadas ni recursos externos.
+- **Corrección de integridad (2-12-2026):** la preview raster anterior no se pudo decodificar de forma fiable durante la generación automatizada del PDF y dejó de ser el recurso activo. El concepto vectorial previo se conserva en `assets/illustrations/chapter_95_vector_concept.svg` cuando existe; la nueva lámina activa reemplaza la preview dañada. Los masters raster mencionados en registros anteriores no se consideran archivados ni se usan como originales de imprenta.
+
 
 ## Fuentes y límites
 

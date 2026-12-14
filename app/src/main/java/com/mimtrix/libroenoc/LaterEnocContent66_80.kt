@@ -3,13 +3,13 @@ package com.mimtrix.libroenoc
 /** Borradores provisionales offline de capítulos 66–80. */
 object LaterEnocContent66_80 {
     val chapters: List<ChapterEntry> = listOf(
-        ChapterEntry(66, "Los ángeles de las aguas", "Traducción de trabajo indirecta (Charles 1917) · cotejo ge'ez pendiente",
-            "Los ángeles encargados de las aguas reciben la orden de mantenerlas contenidas; el capítulo termina con una frase narrativa inusual que se conserva sin armonizar.",
-            "Base de traducción: R. H. Charles, The Book of Enoch (1917), cap. LXVI, texto inglés reproducido en Wikisource y The Book (transcripción de Project Gutenberg 77935). Traducción española nueva e indirecta desde el inglés, no cotejada con Ge'ez ni aparato crítico. El suplemento [abide and] de 66:1 se conserva entre corchetes; la lectura de 66:3 (“me alejé de la presencia de Enoc”) se mantiene sin corregir. Ilustración: assets/illustrations/chapter_66.svg — un ángel en caverna ante una compuerta de las aguas.",
+        ChapterEntry(66, "Los ángeles de las aguas", "Paráfrasis original provisional · Charles 1917; cotejo ge'ez pendiente",
+            "La visión muestra a los ángeles encargados de las aguas subterráneas, preparados para liberarlas, pero el Señor de los Espíritus les ordena mantenerlas contenidas. El cierre narrativo abrupto se conserva sin reconstrucción.",
+            "Base de paráfrasis: R. H. Charles, The Book of Enoch (1917), cap. LXVI, transcripciones consultadas en Wikisource y ROJC. En 66:1 Charles imprime el suplemento [abide and] entre corchetes; no se trata como lectura segura. En 66:3 la voz dice que se apartó de la presencia de Enoc; Heiser interpreta el sujeto como Noé dentro del marco noánico, pero esa identificación se registra como comentario, no como variante textual. No se cotejó directamente el Ge'ez ni fotografías de manuscritos. Ilustración generada offline: assets/illustrations/chapter_66.svg; el concepto vectorial previo se conserva aparte.",
             listOf(
-                VerseEntry("66:1", "Después de esto, me mostró a los ángeles del castigo, preparados para venir y soltar todas las fuerzas de las aguas que están debajo de la tierra, a fin de traer juicio y destrucción sobre todos los que [permanecen y] habitan en la tierra."),
-                VerseEntry("66:2", "El Señor de los Espíritus ordenó a los ángeles que iban saliendo que no hicieran subir las aguas, sino que las mantuvieran contenidas; pues esos ángeles estaban a cargo de las fuerzas de las aguas."),
-                VerseEntry("66:3", "Y me alejé de la presencia de Enoc.")
+                VerseEntry("66:1", "La visión presenta a los ángeles del castigo dispuestos a abrir las reservas de agua bajo la tierra; esa fuerza se vincula con el juicio de los habitantes del mundo. El suplemento entre corchetes de Charles no se incorpora como lectura segura."),
+                VerseEntry("66:2", "El Señor de los Espíritus ordena a los ángeles que contengan las aguas y no las hagan subir. Las fuerzas de las profundidades permanecen sometidas a ese mandato."),
+                VerseEntry("66:3", "La voz narrativa dice que se apartó de la presencia de Enoc. La frase es abrupta y no se completa con una reconstrucción.")
             )),
         ChapterEntry(67, "La promesa a Noé y el valle de castigo", "Paráfrasis provisional · cotejo crítico pendiente",
             "la preservación de Noé y la continuidad de la vida se contraponen al castigo de los transgresores; aguas y fuego funcionan como imagen de advertencia.",
