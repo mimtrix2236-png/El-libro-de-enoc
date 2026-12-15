@@ -210,3 +210,12 @@
 - [x] Android: run [46656733931](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656733931), commit `133ef3dc3f5c811d58c1a3479dafc3610cb9947c`. Pasaron `:app:testDebugUnitTest` y `:app:assembleDebug`; ambos reportaron `BUILD SUCCESSFUL`. Artifact APK debug ID `15492705948`, 9.320.151 bytes; digest del ZIP `sha256:eb0ca89f38156ff44fe31760a46d2d67b21a6f3ed9f63adf0985eb2b1bcf5e36`. No es release firmado ni prueba en teléfono físico.
 - [x] PDF de prueba: run [46656696087](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656696087), commit `b626c88948edced8ae1e6a972b74058fa12f5f9a`. El script verificó 108 capítulos y 231 páginas; artifact ID `15492765721`, 362.567 bytes. Es una prueba editorial; no incluye todavía las láminas individuales de capítulo y no es el PDF imprimible final.
 - [ ] Pendientes sin cambio: archivar el master de 103 en GitHub, QA de impresión, integrar ilustraciones individuales en PDF, revisar visualmente el resto de las láminas, cotejo crítico completo, prueba física y APK release firmado.
+
+
+## 15 de diciembre de 2026 — revisión del capítulo 66
+- Amplié el borrador 66 desde un resumen general a tres paráfrasis originales alineadas con los tres versículos de Charles 1917.
+- Consulté el texto de Charles 1917 en Sacred Texts y la reproducción pública de su nota crítica: 66:1 conserva entre corchetes la adición editorial “abide and”; 66:2 presenta una lectura transmitida corrupta (“hands”) que Charles corrige a “waters”; 66:3 mantiene el cambio de marco narrativo “I went away from the presence of Enoch”.
+- No resolví la identidad del hablante ni atribuí fragmentos Qumrán a estos versículos sin evidencia directa. La hipótesis de Charles de que 65–69:25 conserva material del Libro de Noé se registra como propuesta composicional, no como prueba de autoría ni de un manuscrito independiente.
+- Fuente consultada: R. H. Charles, *The Book of Enoch* (1917), cap. LXVI, https://original.sacred-texts.com/bib/boe/boe069.htm; edición/transcripción pública. No se inspeccionaron fotografías Ge'ez ni manuscritos; no es cotejo filológico final.
+- Se conserva el concepto de ilustración capítulo-específico `assets/illustrations/chapter_66.svg`; no se generó una nueva lámina raster en esta actualización.
+- Siguiente control editorial: continuar el repaso de 67–75 y comprobar correspondencia entre borradores, assets editoriales y copias Android; la auditoría integral y el QA visual de 66–108 siguen pendientes.
