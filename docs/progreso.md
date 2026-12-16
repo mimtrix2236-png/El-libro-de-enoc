@@ -219,3 +219,11 @@
 - Fuente consultada: R. H. Charles, *The Book of Enoch* (1917), cap. LXVI, https://original.sacred-texts.com/bib/boe/boe069.htm; edición/transcripción pública. No se inspeccionaron fotografías Ge'ez ni manuscritos; no es cotejo filológico final.
 - Se conserva el concepto de ilustración capítulo-específico `assets/illustrations/chapter_66.svg`; no se generó una nueva lámina raster en esta actualización.
 - Siguiente control editorial: continuar el repaso de 67–75 y comprobar correspondencia entre borradores, assets editoriales y copias Android; la auditoría integral y el QA visual de 66–108 siguen pendientes.
+
+
+## 16 de diciembre de 2026 — control editorial y sincronización de assets 70–72
+- Añadí `docs/audits/control_editorial_70-72_2026-12-16.md` (commit `17ce48b956f4d89bf2274088760b7eec4d89270f`).
+- Revisé los borradores 70–72 sin convertirlos en traducciones: se mantienen abiertas la ambigüedad pronominal de 70:1–2, la laguna y emendación de Charles en 71:13–16, y la condición de cosmología antigua del esquema de seis puertas de 72.
+- Comparé los SVG editoriales con sus copias Android: capítulos 70, 71 y 72 tienen SHA de blob idénticos por pareja. Esto confirma igualdad de archivos en GitHub, no render visual ni prueba en dispositivo.
+- No generé arte nuevo ni inspeccioné manuscritos; tampoco ejecuté build Android ni generé PDF/APK en esta revisión.
+- Próximo bloque secuencial: capítulos 73–75; luego QA de las 43 ilustraciones 66–108, sincronización con el catálogo offline, cotejo crítico y pruebas de publicación.
