@@ -227,3 +227,12 @@
 - Comparé los SVG editoriales con sus copias Android: capítulos 70, 71 y 72 tienen SHA de blob idénticos por pareja. Esto confirma igualdad de archivos en GitHub, no render visual ni prueba en dispositivo.
 - No generé arte nuevo ni inspeccioné manuscritos; tampoco ejecuté build Android ni generé PDF/APK en esta revisión.
 - Próximo bloque secuencial: capítulos 73–75; luego QA de las 43 ilustraciones 66–108, sincronización con el catálogo offline, cotejo crítico y pruebas de publicación.
+
+
+## 17 de diciembre de 2026 — control documental de capítulos 73–75
+- Creé `docs/audits/control_editorial_73-75_2026-12-17.md` con una revisión focal de los borradores existentes y fuentes académicas consultadas.
+- Precisée la cautela textual: 4Q208 conserva material del calendario sincronístico; las relaciones con 1 Enoc 73:4–8 y 74:3–9 son descritas en la bibliografía como comparación, resumen o relación propuesta, no como identidad textual directa demostrada.
+- Añadí el estudio de Olivier Dardare (2025) sobre 1 Enoc 74 y 4Q209 7 como hipótesis académica reciente que requiere evaluación completa, no como reconstrucción adoptada.
+- Se mantienen los capítulos 73–75 como paráfrasis provisionales. No se inspeccionaron fotografías de manuscritos ni el aparato crítico completo; no se declara cotejo filológico final.
+- No se generaron ilustraciones nuevas ni se ejecutaron compilaciones Android o PDF en este cambio.
+- Próxima tarea: revisar 73–75 frente a edición crítica y Ge'ez; continuar luego con el siguiente bloque editorial incompleto y QA real de assets 66–108.
