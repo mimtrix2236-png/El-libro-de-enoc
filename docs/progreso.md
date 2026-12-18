@@ -236,3 +236,11 @@
 - Se mantienen los capítulos 73–75 como paráfrasis provisionales. No se inspeccionaron fotografías de manuscritos ni el aparato crítico completo; no se declara cotejo filológico final.
 - No se generaron ilustraciones nuevas ni se ejecutaron compilaciones Android o PDF en este cambio.
 - Próxima tarea: revisar 73–75 frente a edición crítica y Ge'ez; continuar luego con el siguiente bloque editorial incompleto y QA real de assets 66–108.
+
+
+## 18 de diciembre de 2026 — precisión léxica del capítulo 67
+- Amplié las notas del borrador 67 para separar diferencias entre traducciones inglesas y variantes de manuscrito todavía no demostradas.
+- Dejé neutrales tres zonas: el objeto de madera de 67:2 (Charles “wooden (building)” frente a la formulación de Laurence sobre árboles), la identificación de metales en 67:4–5 (Charles “soft metal/tin” frente a versiones que explicitan zinc) y el vocabulario cuerpo/espíritu de 67:8–13 (“lust/revelry” y “death/lust” según la traducción).
+- Fuentes comparadas en esta revisión: transcripción de Charles 1917 y traducción de Laurence 1883 con versificación comparada; también se consultó una reproducción con notas que registra alternativas de traducción. No se inspeccionó Ge'ez, manuscritos ni el aparato crítico de Knibb; no es cotejo filológico final.
+- No se alteró la paráfrasis narrativa ni se generó arte nuevo. El SVG capítulo-específico 67 permanece como concepto vectorial, no como master raster de imprenta.
+- Siguiente tarea: aplicar el mismo control a 68–69 y luego verificar correspondencia de contenido y recursos 66–108 en el lector Android.
