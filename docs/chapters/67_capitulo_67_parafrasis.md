@@ -25,4 +25,12 @@
 3. En 67:8 hay diferencias de formulación entre traducciones inglesas: Charles 1917 enfatiza “healing of the body” y “punishment of the spirit”, mientras Laurence 1883 formula “healing of soul and body” y “judgment of spirit”. Se registra como diferencia de traducción; no se presenta como variante de manuscrito.
 4. La transcripción web de Charles 1917 indica que se sigue su impresión y que hay artefactos de OCR. No se inspeccionó el ejemplar impreso ni los manuscritos.
 
+## Control léxico adicional (revisión 18-12-2026)
+
+5. **67:2 — objeto de madera.** La edición de Charles imprime *wooden (building)*, mientras la versión de Laurence habla de trabajar en los árboles. Una nota de traducción posterior recoge también “wooden structure” como alternativa. Por ello, “estructura de madera” se mantiene deliberadamente neutral: no se fija aquí “arca” como palabra transmitida ni se confunde la diferencia entre versiones inglesas con una variante de manuscrito ya demostrada.
+6. **67:4–5 — metales.** La lista de materiales varía en la traducción: Charles ofrece “soft metal” y “tin”; otras versiones explicitan zinc. “Estaño” y “zinc” no deben presentarse como equivalentes seguros sin revisar el término Ge'ez y el aparato.
+7. **67:8–10 y 67:13 — aguas, cuerpo y espíritu.** Las traducciones difieren en la formulación del efecto de las aguas y en el vocabulario de los deseos: Charles emplea “lust” en algunos lugares donde Laurence usa “revelry”. En 67:13 Charles traduce la consecuencia corporal como “death”, pero una nota de traducción registra “lust” como alternativa. La paráfrasis conserva el contraste entre alivio corporal y juicio, pero no debe convertir esa elección inglesa en una lectura original indiscutida.
+
+**Alcance de esta revisión:** se contrastaron transcripciones públicas de Charles y Laurence y una traducción con notas léxicas; no se consultó directamente un ejemplar crítico de Knibb, el texto Ge'ez ni fotografías de manuscritos.
+
 **Pendiente:** verificar el Ge'ez y el aparato crítico de la edición de Knibb/Nickelsburg; precisar el vocabulario de las aguas y la metalurgia; contrastar directamente las numeraciones impresas; no reconstruir pasajes ausentes.
