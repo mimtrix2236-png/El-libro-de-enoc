@@ -2,7 +2,7 @@
 
 > **Estado editorial:** paráfrasis original; no traducción literal ni edición crítica. Se sigue Charles 1917 y sus 29 versículos. Se registran los corchetes editoriales de Charles; no se cotejaron manuscritos.
 
-**69:1–3 — Los nombres y las jerarquías.** Después del juicio, se anuncia que los transgresores tiemblan porque sus secretos fueron revelados. Charles incluye entre corchetes una lista de veintiún nombres angelicales; luego menciona jefes y rangos organizados sobre centenares, cincuentenas y decenas. La lista de nombres se mantiene como dato editorial señalado por Charles, no como enumeración indiscutida.
+**69:1–3 — Los nombres y las jerarquías.** Después del juicio, se anuncia que los transgresores tiemblan porque sus secretos fueron revelados. Charles encierra entre corchetes todo el bloque 69:2–3: tanto la lista de veintiún nombres como la referencia a jefes y rangos sobre centenares, cincuentenas y decenas. Según la clave de su edición, esos corchetes señalan interpolación editorial; por ello el bloque se conserva aquí como material transmitido por la edición de Charles, no como lectura etiópica indiscutida ni como variante manuscrita ya comprobada.
 
 **69:4–12 — Enseñanzas que desviaron a la humanidad.** La narración atribuye a varios seres la inducción a la transgresión, consejos corruptos, violencia y armas, conocimientos de escritura y saberes sobre espíritus, enfermedades o prácticas dañinas. Los nombres y las funciones se transmiten con problemas y variantes; esta paráfrasis no intenta fijar su ortografía.
 
