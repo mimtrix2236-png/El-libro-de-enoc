@@ -244,3 +244,13 @@
 - Fuentes comparadas en esta revisión: transcripción de Charles 1917 y traducción de Laurence 1883 con versificación comparada; también se consultó una reproducción con notas que registra alternativas de traducción. No se inspeccionó Ge'ez, manuscritos ni el aparato crítico de Knibb; no es cotejo filológico final.
 - No se alteró la paráfrasis narrativa ni se generó arte nuevo. El SVG capítulo-específico 67 permanece como concepto vectorial, no como master raster de imprenta.
 - Siguiente tarea: aplicar el mismo control a 68–69 y luego verificar correspondencia de contenido y recursos 66–108 en el lector Android.
+
+
+## 19 de diciembre de 2026 — control de fuentes 68–69
+- Consulté las transcripciones de Charles 1917 para 1 Enoc 68 y 69 en Quodlibet Canon; la página identifica la base como Project Gutenberg eBook 77935, cotejado por su proveedor con escaneos de Internet Archive, y publica la clave de corchetes/restauraciones.
+- Ajusté `docs/chapters/69_capitulo_69_parafrasis.md`: ahora queda explícito que Charles marca entre corchetes el bloque completo 69:2–3, tanto la lista de veintiún nombres como la mención de rangos jerárquicos. No se presenta como lectura Ge'ez indiscutida.
+- Creé `docs/audits/control_editorial_68-69_2026-12-19.md` con notas por capítulo, alcance de las fuentes y límites de la comprobación.
+- Comprobé en GitHub que los SVG 68 y 69 son idénticos entre `assets/illustrations/` y `app/src/main/assets/illustrations/` (SHA de blob coincidentes en cada pareja). Esto no es QA de render ni de impresión.
+- Consulté la ficha académica de Dimant sobre la ausencia de las Parábolas en los fragmentos de Qumrán y el resumen de VanderKam; no se leyó el aparato crítico completo ni se cotejaron manuscritos Ge'ez.
+- No se generaron nuevas ilustraciones raster, PDF ni APK; no se ejecutó una build en este avance. Los capítulos 68–69 siguen siendo paráfrasis provisionales.
+- Próximo paso: avanzar secuencialmente con 73–75 y realizar después el QA visual y de integración 66–108.
