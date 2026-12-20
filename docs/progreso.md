@@ -254,3 +254,9 @@
 - Consulté la ficha académica de Dimant sobre la ausencia de las Parábolas en los fragmentos de Qumrán y el resumen de VanderKam; no se leyó el aparato crítico completo ni se cotejaron manuscritos Ge'ez.
 - No se generaron nuevas ilustraciones raster, PDF ni APK; no se ejecutó una build en este avance. Los capítulos 68–69 siguen siendo paráfrasis provisionales.
 - Próximo paso: avanzar secuencialmente con 73–75 y realizar después el QA visual y de integración 66–108.
+
+## 20 de diciembre de 2026 — nota de consistencia numérica en capítulo 72
+- Añadí a `docs/chapters/72_capitulo_72_parafrasis.md` una nota sobre la discordancia interna de Charles 1917 en 72:10: “by a ninth part” aparece junto a las cifras explícitas de diez partes para el día y ocho para la noche, cuya diferencia es de dos partes.
+- La paráfrasis conserva 10/8 y ahora deja visible la anomalía; no la corrige en silencio ni la presenta como variante manuscrita Ge'ez.
+- Cotejé la transcripción de Charles en CCEL y BibleLectio para el pasaje 72:8–14. No se consultó Ge'ez ni aparato crítico, por lo que el origen de la discordancia queda abierto.
+- No se generó ilustración ni se ejecutó build Android/PDF. Próxima tarea: continuar QA de los capítulos 73–75 y el control integral de recursos 66–108.
