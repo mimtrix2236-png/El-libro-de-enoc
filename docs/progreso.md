@@ -260,3 +260,12 @@
 - La paráfrasis conserva 10/8 y ahora deja visible la anomalía; no la corrige en silencio ni la presenta como variante manuscrita Ge'ez.
 - Cotejé la transcripción de Charles en CCEL y BibleLectio para el pasaje 72:8–14. No se consultó Ge'ez ni aparato crítico, por lo que el origen de la discordancia queda abierto.
 - No se generó ilustración ni se ejecutó build Android/PDF. Próxima tarea: continuar QA de los capítulos 73–75 y el control integral de recursos 66–108.
+
+
+## 21 de diciembre de 2026 — precisión textual y aritmética de capítulos 73–75
+- Actualicé `docs/chapters/74_capitulo_74_parafrasis.md`: se explicita la tensión entre los 30 días atribuidos al excedente solar/lunar en 74:10–11 y los 50 días de retraso en cinco años de 74:14. No se armoniza ni se atribuye automáticamente a variante Ge'ez.
+- Comprobé las sumas explícitas de 74:13–16: series solares 1.092/1.820/2.912 y lunares 1.062/1.770/2.832; la diferencia de ocho años es 80 días. Charlesworth registra variantes A/B/C (A: 30; B/C: 50 en el punto señalado), corrupción en B/C en 74:14–15 y propone que 74:10–16 podría ser una inserción fragmentaria posterior. Se conserva como juicio editorial secundario, no como certeza.
+- Fuentes consultadas: Charles 1917; notas de Charlesworth, *OTP* vol. 1; Duke y Goff 2014 para contexto de 4Q208–4Q209. No se inspeccionaron manuscritos ni aparato completo; los capítulos siguen provisionales.
+- Creé `docs/audits/control_editorial_73-75_2026-12-21.md`, que registra límites de evidencia para 73 (fracciones/relación con fragmentos), 74 (variantes y cálculo) y 75 (cuatro días/cláusula entre corchetes).
+- No se generaron ilustraciones nuevas ni se ejecutaron builds, render PDF o pruebas en dispositivo. Los conceptos SVG 73–75 aún requieren QA visual y verificación de integración.
+- Próximo paso: continuar con el bloque 76–82 y ejecutar inventario de borradores/assets editoriales y Android; cotejo crítico, PDF final y APK release siguen pendientes.
