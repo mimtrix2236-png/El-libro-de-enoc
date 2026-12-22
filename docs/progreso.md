@@ -276,3 +276,10 @@
 - Fuente: R. H. Charles, *The Book of Enoch* (1917), cap. LXXVI, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_76 (consulta 22-12-2026).
 - Commit del borrador: a5d185f1f64d4ef852034c8eaac6c1886f5a4290.
 - Próximo paso secuencial: continuar control textual de 77–82 y luego auditar los 43 recursos gráficos 66–108 en ambas ubicaciones. No se generó arte nuevo ni se ejecutaron build Android/PDF en esta actualización.
+
+## 22 de diciembre de 2026 — precisión textual del capítulo 77
+- Consulté la transcripción de Charles 1917, cap. LXXVII, §§1–8, en Wikisource. Añadí al borrador 77 una nota que identifica con precisión las marcas editoriales: †west† en 77:5, la restauración entre signos angulares “two of them to” en 77:7 y la alternativa entre corchetes “and some say: into the desert”.
+- La paráfrasis no presenta esas intervenciones como variantes manuscritas verificadas ni traduce los mares antiguos a fronteras modernas. No se inspeccionaron manuscritos ni aparato crítico completo.
+- Fuente: R. H. Charles, *The Book of Enoch* (1917), cap. LXXVII, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_77 (consulta 22-12-2026).
+- Commit del borrador: 712bda6f80c3a5f4a8f3d558332277732c073c4e.
+- Próximo paso: continuar con 78–82 y luego comprobar visualmente los assets específicos de cada capítulo y su copia Android. No se generó arte nuevo ni se ejecutaron build Android/PDF en esta actualización.
