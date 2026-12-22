@@ -269,3 +269,10 @@
 - Creé `docs/audits/control_editorial_73-75_2026-12-21.md`, que registra límites de evidencia para 73 (fracciones/relación con fragmentos), 74 (variantes y cálculo) y 75 (cuatro días/cláusula entre corchetes).
 - No se generaron ilustraciones nuevas ni se ejecutaron builds, render PDF o pruebas en dispositivo. Los conceptos SVG 73–75 aún requieren QA visual y verificación de integración.
 - Próximo paso: continuar con el bloque 76–82 y ejecutar inventario de borradores/assets editoriales y Android; cotejo crítico, PDF final y APK release siguen pendientes.
+
+## 22 de diciembre de 2026 — precisión textual del capítulo 76
+- Volví a consultar la transcripción de R. H. Charles (1917), cap. LXXVI, §§1–14, en Wikisource. Añadí al borrador 76 una nota que distingue la explicación direccional de 76:2 (este/“face”, sur/“right”, norte/“left”) de la secuencia dañada de 76:3, donde Charles imprime el signo † y una aclaración entre corchetes. También quedó explícito que “[four]” en 76:12 es inserción editorial de la traducción.
+- No se regularizó el orden de las puertas ni se presentó la anomalía como variante Ge'ez demostrada. Se consultó la transcripción pública; no se inspeccionaron manuscritos ni aparato crítico completo.
+- Fuente: R. H. Charles, *The Book of Enoch* (1917), cap. LXXVI, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_76 (consulta 22-12-2026).
+- Commit del borrador: a5d185f1f64d4ef852034c8eaac6c1886f5a4290.
+- Próximo paso secuencial: continuar control textual de 77–82 y luego auditar los 43 recursos gráficos 66–108 en ambas ubicaciones. No se generó arte nuevo ni se ejecutaron build Android/PDF en esta actualización.
