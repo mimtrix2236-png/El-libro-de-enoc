@@ -1,14 +1,5 @@
 # Registro de progreso
 
-## 23 de diciembre de 2026 — capítulo 80: control de fuentes y arte específico
-- Reabrí el borrador 80 y la auditoría 76–82 antes de continuar la secuencia. El borrador ya separaba los suplementos de Charles en 80:5 y 80:7; amplié la nota de fuente para registrar una segunda transcripción pública consultada (Open Scroll) y evitar que diferencias de segmentación digital se armonicen sin revisar una edición impresa.
-- Añadí una descripción iconográfica explícita, vinculada a 80:1–8: Uriel, luminares fuera de sus trayectorias y cosechas demoradas. La escena se define como simbólica, no como reconstrucción histórica ni predicción astronómica.
-- Se generó una ilustración original de capítulo 80 en 1024×1536 PNG y una reducción de lectura de 256×384. La generación ocurrió el 23-12-2026. **No se transfirió el binario al repositorio GitHub en esta ejecución**; por ello no se considera asset versionado ni integrado. El SVG conceptual previo sigue siendo el asset del repo. No afirmar que la ilustración raster esté instalada en Android.
-- Commit del borrador 80: `bdd0031805448a126d6fd66315172b60abb29cd1`.
-- Se consultaron Charles 1917 y la transcripción Open Scroll para 80. No se inspeccionaron manuscritos Ge'ez/arameos ni aparato crítico completo. No se afirma verificación filológica.
-- Se comprobó el estado combinado de CI del HEAD anterior `4d1e7ea4bd69bc0f3b4399273bebf9a235677fec`: no devolvió estados/checks. El nuevo commit de capítulo 80 tampoco tiene una ejecución de CI comprobada en esta sesión.
-- Próxima tarea editorial: seguir el orden pendiente tras 80 y contrastar los capítulos 81–82 contra fuentes impresas/digitales fiables, manteniendo las cautelas de variantes ya registradas. En paralelo, archivar los masters raster en GitHub, auditar los assets 66–108 y comprobar integración/compilación Android.
-
 ## 21 de noviembre de 2026 — corrección de cambio de capítulo para ilustración 107
 - En la función de actualización del WebView, el asset de 107 se cargaba como chapter_107.svg aunque al crear el WebView se usaba chapter_107_generated.svg. Corregí el selector para que los capítulos 106 y 107 usen el asset generado en ambos caminos (creación y cambio de capítulo).
 - La corrección está en MainActivity.kt; verificación de CI pendiente. No se ha probado en un teléfono.
@@ -28,13 +19,15 @@
 - No se cotejaron fotografías ni aparatos críticos completos. No se afirma verificación filológica final.
 - Siguiente tarea editorial: continuar auditando 83–90 con fuente, fragmentos, variantes, estructura y paráfrasis; después 91–108. Paralelamente, revisar assets y la integración Android/PDF.
 
+
 ## 19 de noviembre de 2026 — capítulos 83–90
 - Añadí notas de cotejo documental a las ocho paráfrasis 83–90 y creé `docs/auditoria_83-90_fuentes.md`.
 - Confirmé la variante de extensión en 1 Enoc 89:1b–9: el resumen del artículo de Drawnel reporta que 4Q206 frags. 8 I y 9 tienen una versión aramea más corta que la etiópica.
 - Registré la cautela de Dugan (2023) sobre la división propuesta en 89:55–58 y la falta de evidencia Qumrán para la “Apocalypse of the Birds” 89:59–90:42 dentro de los fragmentos revisados; no se toma como ausencia concluyente.
 - No se cotejaron fotografías ni aparatos críticos completos. Las notas identifican interpretaciones como tales y no presentan el borrador como traducción crítica.
-- Se generó una ilustración específica para capítulo 76; se subió al repo como preview 160×160, no como arte final ni recurso integrado. Registro: `assets/generated/README.md`.
+- Se generó una ilustración específica para capítulo 76; se subió al repo como preview comprimido de 160×160, no como arte final ni recurso integrado. Registro: `assets/generated/README.md`.
 - Siguiente: continuar cotejo 91–95 y luego 96–108; en paralelo, mejorar resolución/estilo e integrar ilustraciones y revisar lector/build.
+
 
 ## 19 de noviembre de 2026 — capítulos 91–95
 - Añadí notas críticas por capítulo 91–95 y un documento de auditoría `docs/auditoria_91-95_fuentes.md`.
@@ -43,17 +36,20 @@
 - 94:1–2 tiene un fragmento asignado; 94:3–11 y 95 no se consideran corroborados por 4Q212 en esta revisión.
 - **Siguiente:** auditoría de 96–100, y luego 101–108; todavía faltan cotejos directos de manuscritos, traducción final, app/PDF/APK e ilustraciones finales.
 
+
 ## 19 de noviembre de 2026 — capítulos 96–100
 - Añadí notas de testigos/lagunas a las paráfrasis 96–100 y creé `docs/auditoria_96-100_fuentes.md`.
 - Identifiqué el testimonio griego Chester Beatty-Michigan XII como parcial: 97:6–104:13 (con lagunas) y 106:1–107:3; no cubre 96 ni 97:1–5. El catálogo 4care se consultó, no se leyeron imágenes del papyrus.
 - Registré que no se asigna un testimonio Qumrán arameo directo a 96–100 en la lista consultada; no se afirma corroboración manuscrita de esos capítulos.
 - Próxima tarea: 101–105 y luego 106–108; verificar el contenido de 105 y 108 (tradición Ge'ez), el apéndice de nacimiento de Noé y la continuidad de los testigos griegos/latinos.
 
+
 ## 19 de noviembre de 2026 — capítulos 101–105
 - Añadí notas de testigos y límites de cotejo a 101–105 y creé `docs/auditoria_101-105_fuentes.md`.
 - Registré el rango parcial del papyrus griego Chester Beatty-Michigan XII (97:6–104:13 y 106:1–107:3) y el fragmento arameo 4Q204 asignado a 104:13–105:2; no se afirma que se hayan leído directamente los manuscritos.
 - En capítulo 105 anoté que su ausencia del papyrus griego no prueba interpolación tardía, pues hay un testimonio arameo fragmentario; la frase “su hijo” queda sin interpretación doctrinal definitiva.
 - Próxima tarea: audit 106–108, birth-of-Noah appendix and eschatological admonition, then source/copyright review and app integration.
+
 
 ## 19 de noviembre de 2026 — capítulos 106–108
 - Añadí notas de testigos y límites a 106–108 y creé `docs/auditoria_106-108_fuentes.md`.
@@ -62,12 +58,14 @@
 - **Hito de borradores:** 108 archivos de capítulos están presentes; las paráfrasis 66–108 ahora llevan notas críticas de fuente y límites de evidencia (esto no equivale a traducción versicular final ni cotejo directo de manuscritos).
 - Próxima tarea: auditar 1–108 de forma integral, normalizar índice, revisar capítulos 1–65, apéndices, bibliografía, derechos, integrar contenido al Android reader, completar arte de capítulos, PDF y build APK.
 
+
 ## 19 de noviembre de 2026 — auditoría combinada 66–108 y corrección CI
 - Actualicé `docs/auditoria_capitulos_66-108.md` con seis informes nuevos (76–82, 83–90, 91–95, 96–100, 101–105 y 106–108), límites de testigos y referencias.
 - Los 108 archivos de capítulo están presentes. 66–108 tienen notas de cotejo documental, pero son paráfrasis provisional y las notas no equivalen a cotejo directo de manuscritos.
-- La imagen generada para 76 se conserva en el repositorio como preview 160×160; no está integrada en el lector y no es final de imprenta.
+- La imagen generada para 76 se conserva en el repositorio como preview 160×160; no está integrada al lector y no es final de imprenta.
 - CI falló en `LaterEnocContent66_80.kt` por un paréntesis faltante después de capítulo 66; corregido en commit `78a256b5d5433821be2063e3001142ecf1532047`. La verificación de esa corrección aún está pendiente.
 - Próximo foco: confirmar build, revisar catálogo Android 66–108 (notas de capítulo y unidades completas), auditar fuentes 1–65 y cerrar contenido de preliminares, glosario, apéndices y PDF.
+
 
 ## 19 de noviembre de 2026 — expansión versicular 76–78
 - Expandí 76 (14 unidades), 77 (8) y 78 (17) a paráfrasis originales por referencia de versículo, usando Charles 1917 como texto de trabajo y conservando notas de restauraciones, variantes y numerales inciertos.
@@ -75,8 +73,223 @@
 - La build anterior con fix de paréntesis capítulo 66 (`78a256b`) pasó; la compilación de los nuevos cambios de 76–78 está pendiente de CI.
 - Próximo capítulo en secuencia: 79. No se afirma traducción directa ni cotejo crítico final.
 
+
 ## 19 de noviembre de 2026 — expansión versicular capítulo 79
 - Expandí capítulo 79 a seis paráfrasis por referencia y lo integré al catálogo Android offline.
 - Registré la restauración editorial de 79:4 y el cálculo de 177 días/25 semanas + 2 días como datos transmitidos con cautela, no como reconstrucción segura.
 - El test de catálogo ahora verifica 76–79 (14, 8, 17 y 6 unidades).
-- CI del conjunto 76–79 está pendiente; la corrección de paréntesis capítulo 66 y el test previo 76–78 habían pasado.
+- CI del conjunto 76–79 está pendiente; la corrección de paréntesis del catálogo ya pasó en run 44543772744.
+- Siguiente: capítulo 80.
+
+
+## 19 de noviembre de 2026 — expansión versicular capítulo 80
+- Expandí capítulo 80 a ocho paráfrasis por referencia e integré el contenido en el lector offline.
+- Conservé como suplementos editoriales (no lecturas seguras) las frases que Charles marca entre corchetes en 80:5 y 80:7; anoté que no se asigna fragmento arameo directo a 80 en el mapeo consultado.
+- El test de catálogo ahora verifica 76–80 (14, 8, 17, 6 y 8 unidades).
+- CI de los cambios 76–80 sigue pendiente; el fix de sintaxis anterior está verificado exitosamente.
+- Siguiente: capítulo 81, tablas celestiales y misión.
+
+
+## 19 de noviembre de 2026 — expansión versicular capítulos 81–82
+- Expandí 81 a 10 paráfrasis y 82 a 20 paráfrasis por referencia, y los integré en el catálogo Android offline.
+- En 81:5 la paráfrasis no fija “tres” o “siete” seres porque la fuente secundaria informa una variante; en 82:9–13 anoté el testimonio fragmentario 4Q209 frg. 28 y las variantes de nombres/numerales.
+- El test de catálogo ahora verifica capítulos 76–82 (14, 8, 17, 6, 8, 10 y 20 unidades).
+- CI del conjunto sigue pendiente; la compilación con la corrección de paréntesis del capítulo 66 sí pasó previamente.
+- Siguiente capítulo: 83, Dream Visions.
+
+
+## 19 de noviembre de 2026 — expansión versicular capítulos 83–85
+- Expandí capítulos 83, 84 y 85 a paráfrasis por versículo (11, 6 y 10 unidades) e integré el texto en el lector offline.
+- En 83 anoté la ausencia de testimonio Qumrán directo en el catálogo consultado; 84:3 deja fuera un suplemento editorial de Charles; 85 se mantiene alegoría sin fijar identificaciones históricas.
+- El test de catálogo ahora verifica 76–85 (14, 8, 17, 6, 8, 10, 20, 11, 6 y 10 unidades).
+- Próxima tarea: capítulo 86, la caída de estrellas y los gigantes.
+
+
+## 19 de noviembre de 2026 — expansión versicular capítulos 86–88
+- Expandí capítulos 86, 87 y 88 a paráfrasis por versículo (6, 4 y 3 unidades) e integré al catálogo offline.
+- La alegoría se conserva sin fijar identificaciones históricas; 88:3 tiene asignación fragmentaria 4Q206 en una fuente secundaria, no cotejada directamente.
+- El test de catálogo ahora verifica 76–88 con conteos por capítulo.
+- Próxima tarea: capítulo 89, el diluvio y la historia alegórica, que requiere dividirse en unidades para no resumir demasiado.
+
+
+## 19 de noviembre de 2026 — capítulo 89 dividido por unidades
+- Reorganicé el borrador extenso de capítulo 89 en 13 rangos narrativos, del diluvio hasta el registro de los pastores, y lo integré al lector offline.
+- La diferencia aramea/Ge'ez de 89:1b–9 queda anotada: 4Q206 frags. 8 I y 9 se reportan como versión aramea más corta; el resumen por rangos no sustituye el cotejo versicular.
+- Añadí test para verificar la secuencia exacta de rangos del capítulo 89.
+- Próximo: capítulo 90 y cierre del bloque 83–90.
+
+
+## 19 de noviembre de 2026 — capítulo 90 y cierre de Dream Visions
+- Dividí capítulo 90 (42 versículos) en seis rangos narrativos y lo integré al lector offline.
+- Los capítulos 83–88 están en paráfrasis por versículo; 89 y 90 son resúmenes por unidades/rangos por su extensión. Las referencias no equivalen a una traducción versicular completa.
+- Añadí test para la secuencia de rangos de capítulo 90 y actualicé el informe 83–90 con los rangos 89 y 90.
+- Próximo bloque: 91–95, especialmente 91/93 (orden de las semanas) y completar las paráfrasis por versículo donde aún sean resúmenes.
+
+
+## Revisión documental 106–108 y arte — 20 de noviembre de 2026
+- Revisé Charles 1917, fichas de manuscritos y estudios sobre el Nacimiento de Noé y la Admonición escatológica; amplié las paráfrasis 106–108 por rangos y añadí límites de evidencia.
+- Corregí la referencia del capítulo 108: una reproducción basada en Charles 1912 consultada antes no lo incluía; la fuente de trabajo se cambió a la edición SPCK 1917 y la transcripción pública de Project Gutenberg #77935/Open Scroll.
+- Precisé las asignaciones parciales: 4Q204 (104:13–106:2 y 106:13–107:2, según bibliografía), Greek Chester Beatty–Michigan XII (106:1–107:3) y Latin Royal Ms. 5 E XIII (106:1–18). No se leyeron fotos/aparatos críticos.
+- Separé un fragmento reportado 106:19–107:1 de procedencia no arqueológica comprobada; no lo cuento como Qumrán seguro.
+- Generé una ilustración original del nacimiento de Noé, la incorporé como preview SVG con PNG embebido de 160×240 y la integré en el lector Android para capítulo 106. El SVG conceptual original se conserva. No es master de impresión.
+- CI previo a estos cambios: run 299 exitoso para commit efc00173564331d1bc3bcfe0822307639368698a; artifact debug APK 9,218,655 bytes. Este checkpoint no verifica los cambios de hoy; queda pendiente la nueva ejecución.
+- Próximo: auditar los capítulos 1–108 y la integración de ilustraciones; cotejo crítico completo, revisión visual del lector, PDF y APK final aún pendientes.
+
+
+## Verificación de compilación tras el arte de capítulo 106 — 20 de noviembre de 2026
+- [x] CI run 312 para commit ebdd9e2de0f7ed723bea6f2bbdf3a2d253f0e8a3 completó correctamente: pruebas unitarias del catálogo, assembleDebug y subida del artifact.
+- [x] Artifact debug APK verificado: 9,229,448 bytes; enlace de ejecución https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/44743101905; expiración 20-12-2026 13:18 UTC.
+- [x] Se comprobó en el árbol GitHub: 108 archivos de capítulo consecutivos; 43 SVG de capítulo 66–108; el preview generado de capítulo 106 existe en source y app assets; MainActivity referencia el asset especial en ambas ramas de carga.
+- [ ] No se probó el WebView/ilustración ni audio en dispositivo físico. Este artifact es debug/intermedio, no release final. El PDF completo y la revisión crítica 1–108 siguen pendientes.
+
+
+## Integración de paráfrasis 106–108 al catálogo Android — 20 de noviembre de 2026
+- [x] El catálogo offline ya no muestra una sola paráfrasis genérica para 106–108: 106 usa cuatro rangos, 107 sus tres versículos, 108 cuatro rangos.
+- [x] Se incorporaron notas de testigos y límites de evidencia; 106 apunta al preview generado; 108 se rotula como admonición final Ge'ez-only según fuentes consultadas.
+- [x] Añadí test de regresión para rangos y notas. CI nueva pendiente.
+
+
+## Build tras integración al catálogo 106–108 — 20 de noviembre de 2026
+- [x] CI run 317, commit ff195efe91850f5c3625c79805dc71b43f166e5f: tests del catálogo, assembleDebug y upload artifact, todos exitosos. APK debug 9,229,830 bytes; run https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/44743708994.
+- [x] CI run 320, commit bf53c357b74a38f5a5572982706f070c36abd221 (incluye actualización documental posterior): éxito y artifact debug APK 9,229,829 bytes; run https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/44743746076; expiración 20-12-2026 13:24 UTC.
+- [ ] No se probó runtime en dispositivo. Los APK son debug temporales, no release final.
+
+
+## 22 de noviembre de 2026 — revisión del capítulo 92 e ilustración generada
+- Revisé el texto del capítulo 92 en Charles 1917 (CCEL) y Open Scroll: la unidad tiene cinco versículos; 92:1 incluye una frase entre corchetes que Charles marca como interpolación editorial. Reescribí el borrador en cinco unidades para no ocultar esa nota ni presentar una traducción literal.
+- Registré que el orden de Charles organiza XCII antes de XCI 1–10, 18–19; XCIII 1–10; XCI 12–17; y XCIV–CIV. No fijé el orden crítico como definitivo.
+- La asignación fragmentaria 4Q212 a 92:1–2 está documentada en Stuckenbruck; no se inspeccionaron fotografías del fragmento.
+- Generé arte específico para capítulo 92 (Enoc en sendero de sombra hacia amanecer con rollo abierto). Master 1024×1536 JPG en archivo de trabajo; preview 128×192 integrado como SVG con raster embebido, tanto en assets editoriales como en Android. El SVG conceptual anterior se conserva.
+- Actualicé la selección de asset de MainActivity para cargar el preview generado al abrir/cambiar a capítulo 92. Build/CI y render en dispositivo siguen pendientes.
+- Próximo: seguir con QA de capítulos 93–108 y el lector, y preparar comprobaciones de CI, PDF y APK final. No se declara terminada la edición.
+
+## 22 de noviembre de 2026 — aclaración editorial de 1 Enoc 93
+- Separé la paráfrasis de 93:1–10 (siete semanas) del poema 93:11–14 en el borrador y en el catálogo offline Android.
+- Charles 1917 imprime 93:11–14 entre corchetes, pero Stuckenbruck asigna fragmentos de 4Q212 a esa unidad; por tanto, los corchetes son un juicio editorial y no prueba de interpolación tardía. Se documenta la cautela.
+- La ilustración de 93 sigue siendo SVG conceptual de siete arcos/columnas; no se reemplazó con una imagen generada genérica. Build y prueba de render siguen pendientes.
+
+## 23 de noviembre de 2026 — expansión del capítulo 94 y arte generado
+- Amplié `docs/chapters/94_capitulo_94_parafrasis.md` a paráfrasis provisional por los 11 versículos, separando 94:1–5 (exhortación) de 94:6–11 (ayes). No se presenta como traducción literal.
+- Revisé Charles 1917, capítulo XCIV, a través de la transcripción Project Gutenberg #77935 (Fish the Right) y Charles 1912 (Margins). La frase final de 94:5 se marca difícil; el suplemento entre corchetes de 94:7 se conserva como nota editorial y no se incorpora a la paráfrasis base.
+- Consulté un extracto digital de Stuckenbruck 2007: el mapeo de 4Q212 incluye 94:1–2, no todo el capítulo; la ausencia de asignación no se trata como prueba de inexistencia. No se inspeccionaron fotos ni aparato crítico completo.
+- Integré once unidades al catálogo Android offline `LaterEnocContent81_95.kt`; la fuente y el estado provisional quedan visibles.
+- Generé arte específico para 94: Enoc en un cruce de caminos, senda clara versus edificio oscuro/riqueza. Reemplacé ambos SVG de capítulo 94 por un wrapper con imagen JPEG embebida 128×192; archivé el concepto vectorial anterior en `assets/illustrations/chapter_94_vector_concept.svg`. El master 1024×1536 existe en el espacio de trabajo, no en el repo; no es lámina de imprenta y debe descargarse/archivarse por separado.
+- Commits: paráfrasis `5edb5ad`; catálogo `a4d0cbe`; audit `0b5e1e2`; archivo concepto `487458e`; SVG editorial `a5277aa`; SVG Android `d9256bc`.
+- **CI y render:** la build posterior a estos commits todavía debe verificarse; no se probó en dispositivo. El PDF, APK release y cotejo crítico final siguen pendientes.
+
+
+## 26 de noviembre de 2026 — expansión editorial del capítulo 99
+- Convertí docs/chapters/99_capitulo_99_parafrasis.md de un resumen único a 16 paráfrasis originales, una por versículo según Charles 1917. El texto se rotula provisional y no se presenta como traducción literal.
+- Incorporé las 16 unidades al catálogo Android offline LaterEnocContent96_108.kt y añadí una prueba de regresión para referencias, estado provisional y cautelas textuales.
+- Consulté Charles 1917, cap. XCIX, y el comentario de Loren T. Stuckenbruck, 1 Enoch 91–108 (2007), pp. 357–371 y 415–416. Se documentaron: la estructura 99:1–2 / 3–5 / 6–9 / 10 / 11–16; variantes de persona en 99:1; ley/alianza eterna en 99:2 y 99:14; la ausencia de 99:11–12 en el manuscrito griego Chester Beatty–Michigan; y la tensión «medidas falsas» / «fundamento de pecado y engaño» en 99:12.
+- Corregí la auditoría: la lista anterior de lagunas griegas en 99:4, 5b–6, 8–9 y 16 no se había cotejado directamente y queda marcada como pendiente; no se afirma inspección del papiro, de manuscritos Ge'ez ni del aparato completo de Bonner.
+- Se generó arte específico de capítulo 99: Enoc con el rollo de testimonio, balanza falsa, ídolo, familia vulnerable y casa construida mediante trabajo ajeno. La integración SVG y el archivo raster de preview están en proceso; el concepto vectorial previo se conserva. El master de impresión no está archivado en GitHub y el preview no debe usarse como lámina final.
+- La nueva prueba del catálogo quedó añadida; la compilación de CI posterior a estos cambios aún debe verificarse. No se ha probado el render en un dispositivo físico.
+- Próximo capítulo en la secuencia: 100. Siguen pendientes QA de las ilustraciones, cotejo crítico 1–108, front matter y apéndices, PDF imprimible y APK release firmado.
+
+## 29 de noviembre de 2026 — ilustración 105 y pruebas editoriales
+
+- Se generó una lámina original específica para 1 Enoc 105: un maestro anciano entrega un rollo a tres jóvenes oyentes en un patio antiguo. La preview JPEG 128×192 está embebida en los SVG editorial y Android; el concepto vectorial anterior se conserva. El master 1024×1536 no está archivado en GitHub y no debe usarse como arte final de imprenta sin preparación y QA.
+- La auditoría 66–108 registra ahora 13 previews raster generadas integradas y 30 capítulos cuyo recurso principal continúa siendo vectorial. Los 43 borradores 66–108 siguen presentes, pero son paráfrasis provisionales; no equivalen a traducción crítica ni cotejo directo del Ge'ez.
+- CI Android: run 46267046998, commit `3501dfbf80c70d187a6dd6924859d384689819b0`, tests del catálogo, `assembleDebug` y upload-artifact exitosos. APK debug de 9.317.040 bytes, artifact `15312687074`. No es release firmado ni prueba física.
+- PDF de prueba: run 46267046959, 231 páginas y 108 capítulos; artifact `15311723834` (362.397 bytes). Se corrigió el texto de estado del PDF: los dos apéndices preliminares sí están incluidos como borradores separados; el aparato crítico completo y la colación directa siguen pendientes. La maquetación todavía no integra las ilustraciones individuales de los capítulos.
+- Intentos de generación raster para el capítulo 103 produjeron escenas genéricas ajenas al contenido y fueron descartados; el SVG capítulo-específico existente se mantiene sin reemplazo.
+- Próximas tareas: archivar masters de alta resolución; revisar visualmente los 43 SVG; generar/revisar ilustraciones raster específicas donde aporten valor; integrar las láminas en el PDF; completar notas y glosario; cotejar los 108 capítulos con ediciones y testigos; prueba en dispositivo y APK release firmado.
+
+
+## 1 de diciembre de 2026 — ilustración generada del capítulo 103
+- Se generó una lámina original específica: trabajadores bajo yugo presentan una petición rechazada; al fondo, un banquete de una casa acomodada y un nicho con piedras memoriales y lámparas. El contenido visual corresponde al contraste de 103:3–8 y al lamento de 103:9–15.
+- Preview JPEG 96×144 embebida en los SVG editorial y Android; el concepto vectorial previo se conserva. SHA-256 de preview: `92696b7b4d3eeb6c92c9899ddef789995a928508c233a76f5eb00fd969ff49a8`.
+- Master JPEG 1024×1536 generado localmente, SHA-256 `4a427216d58378cd536e97d2e5b51ae9a9ff96367bafcf90bb640976d0ac6c66`; todavía no archivado en GitHub. No usar la preview como arte final de imprenta.
+- Actualizados el borrador 103, la auditoría 101–105 y el inventario de imágenes. No se modificó el contenido textual ni se afirma nueva verificación filológica.
+- Pendientes: CI, render en dispositivo, QA de impresión, integrar láminas en el PDF y cotejo crítico de los 108 capítulos.
+
+
+## Verificación CI — 1 de diciembre de 2026
+
+- [x] Android: run [46656733931](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656733931), commit `133ef3dc3f5c811d58c1a3479dafc3610cb9947c`. Pasaron `:app:testDebugUnitTest` y `:app:assembleDebug`; ambos reportaron `BUILD SUCCESSFUL`. Artifact APK debug ID `15492705948`, 9.320.151 bytes; digest del ZIP `sha256:eb0ca89f38156ff44fe31760a46d2d67b21a6f3ed9f63adf0985eb2b1bcf5e36`. No es release firmado ni prueba en teléfono físico.
+- [x] PDF de prueba: run [46656696087](https://github.com/mimtrix2236-png/El-libro-de-enoc/actions/runs/46656696087), commit `b626c88948edced8ae1e6a972b74058fa12f5f9a`. El script verificó 108 capítulos y 231 páginas; artifact ID `15492765721`, 362.567 bytes. Es una prueba editorial; no incluye todavía las láminas individuales de capítulo y no es el PDF imprimible final.
+- [ ] Pendientes sin cambio: archivar el master de 103 en GitHub, QA de impresión, integrar ilustraciones individuales en PDF, revisar visualmente el resto de las láminas, cotejo crítico completo, prueba física y APK release firmado.
+
+
+## 15 de diciembre de 2026 — revisión del capítulo 66
+- Amplié el borrador 66 desde un resumen general a tres paráfrasis originales alineadas con los tres versículos de Charles 1917.
+- Consulté el texto de Charles 1917 en Sacred Texts y la reproducción pública de su nota crítica: 66:1 conserva entre corchetes la adición editorial “abide and”; 66:2 presenta una lectura transmitida corrupta (“hands”) que Charles corrige a “waters”; 66:3 mantiene el cambio de marco narrativo “I went away from the presence of Enoch”.
+- No resolví la identidad del hablante ni atribuí fragmentos Qumrán a estos versículos sin evidencia directa. La hipótesis de Charles de que 65–69:25 conserva material del Libro de Noé se registra como propuesta composicional, no como prueba de autoría ni de un manuscrito independiente.
+- Fuente consultada: R. H. Charles, *The Book of Enoch* (1917), cap. LXVI, https://original.sacred-texts.com/bib/boe/boe069.htm; edición/transcripción pública. No se inspeccionaron fotografías Ge'ez ni manuscritos; no es cotejo filológico final.
+- Se conserva el concepto de ilustración capítulo-específico `assets/illustrations/chapter_66.svg`; no se generó una nueva lámina raster en esta actualización.
+- Siguiente control editorial: continuar el repaso de 67–75 y comprobar correspondencia entre borradores, assets editoriales y copias Android; la auditoría integral y el QA visual de 66–108 siguen pendientes.
+
+
+## 16 de diciembre de 2026 — control editorial y sincronización de assets 70–72
+- Añadí `docs/audits/control_editorial_70-72_2026-12-16.md` (commit `17ce48b956f4d89bf2274088760b7eec4d89270f`).
+- Revisé los borradores 70–72 sin convertirlos en traducciones: se mantienen abiertas la ambigüedad pronominal de 70:1–2, la laguna y emendación de Charles en 71:13–16, y la condición de cosmología antigua del esquema de seis puertas de 72.
+- Comparé los SVG editoriales con sus copias Android: capítulos 70, 71 y 72 tienen SHA de blob idénticos por pareja. Esto confirma igualdad de archivos en GitHub, no render visual ni prueba en dispositivo.
+- No generé arte nuevo ni inspeccioné manuscritos; tampoco ejecuté build Android ni generé PDF/APK en esta revisión.
+- Próximo bloque secuencial: capítulos 73–75; luego QA de las 43 ilustraciones 66–108, sincronización con el catálogo offline, cotejo crítico y pruebas de publicación.
+
+
+## 17 de diciembre de 2026 — control documental de capítulos 73–75
+- Creé `docs/audits/control_editorial_73-75_2026-12-17.md` con una revisión focal de los borradores existentes y fuentes académicas consultadas.
+- Precisée la cautela textual: 4Q208 conserva material del calendario sincronístico; las relaciones con 1 Enoc 73:4–8 y 74:3–9 son descritas en la bibliografía como comparación, resumen o relación propuesta, no como identidad textual directa demostrada.
+- Añadí el estudio de Olivier Dardare (2025) sobre 1 Enoc 74 y 4Q209 7 como hipótesis académica reciente que requiere evaluación completa, no como reconstrucción adoptada.
+- Se mantienen los capítulos 73–75 como paráfrasis provisionales. No se inspeccionaron fotografías de manuscritos ni el aparato crítico completo; no se declara cotejo filológico final.
+- No se generaron ilustraciones nuevas ni se ejecutaron compilaciones Android o PDF en este cambio.
+- Próxima tarea: revisar 73–75 frente a edición crítica y Ge'ez; continuar luego con el siguiente bloque editorial incompleto y QA real de assets 66–108.
+
+
+## 18 de diciembre de 2026 — precisión léxica del capítulo 67
+- Amplié las notas del borrador 67 para separar diferencias entre traducciones inglesas y variantes de manuscrito todavía no demostradas.
+- Dejé neutrales tres zonas: el objeto de madera de 67:2 (Charles “wooden (building)” frente a la formulación de Laurence sobre árboles), la identificación de metales en 67:4–5 (Charles “soft metal/tin” frente a versiones que explicitan zinc) y el vocabulario cuerpo/espíritu de 67:8–13 (“lust/revelry” y “death/lust” según la traducción).
+- Fuentes comparadas en esta revisión: transcripción de Charles 1917 y traducción de Laurence 1883 con versificación comparada; también se consultó una reproducción con notas que registra alternativas de traducción. No se inspeccionó Ge'ez, manuscritos ni el aparato crítico de Knibb; no es cotejo filológico final.
+- No se alteró la paráfrasis narrativa ni se generó arte nuevo. El SVG capítulo-específico 67 permanece como concepto vectorial, no como master raster de imprenta.
+- Siguiente tarea: aplicar el mismo control a 68–69 y luego verificar correspondencia de contenido y recursos 66–108 en el lector Android.
+
+
+## 19 de diciembre de 2026 — control de fuentes 68–69
+- Consulté las transcripciones de Charles 1917 para 1 Enoc 68 y 69 en Quodlibet Canon; la página identifica la base como Project Gutenberg eBook 77935, cotejado por su proveedor con escaneos de Internet Archive, y publica la clave de corchetes/restauraciones.
+- Ajusté `docs/chapters/69_capitulo_69_parafrasis.md`: ahora queda explícito que Charles marca entre corchetes el bloque completo 69:2–3, tanto la lista de veintiún nombres como la mención de rangos jerárquicos. No se presenta como lectura Ge'ez indiscutida.
+- Creé `docs/audits/control_editorial_68-69_2026-12-19.md` con notas por capítulo, alcance de las fuentes y límites de la comprobación.
+- Comprobé en GitHub que los SVG 68 y 69 son idénticos entre `assets/illustrations/` y `app/src/main/assets/illustrations/` (SHA de blob coincidentes en cada pareja). Esto no es QA de render ni de impresión.
+- Consulté la ficha académica de Dimant sobre la ausencia de las Parábolas en los fragmentos de Qumrán y el resumen de VanderKam; no se leyó el aparato crítico completo ni se cotejaron manuscritos Ge'ez.
+- No se generaron nuevas ilustraciones raster, PDF ni APK; no se ejecutó una build en este avance. Los capítulos 68–69 siguen siendo paráfrasis provisionales.
+- Próximo paso: avanzar secuencialmente con 73–75 y realizar después el QA visual y de integración 66–108.
+
+## 20 de diciembre de 2026 — nota de consistencia numérica en capítulo 72
+- Añadí a `docs/chapters/72_capitulo_72_parafrasis.md` una nota sobre la discordancia interna de Charles 1917 en 72:10: “by a ninth part” aparece junto a las cifras explícitas de diez partes para el día y ocho para la noche, cuya diferencia es de dos partes.
+- La paráfrasis conserva 10/8 y ahora deja visible la anomalía; no la corrige en silencio ni la presenta como variante manuscrita Ge'ez.
+- Cotejé la transcripción de Charles en CCEL y BibleLectio para el pasaje 72:8–14. No se consultó Ge'ez ni aparato crítico, por lo que el origen de la discordancia queda abierto.
+- No se generó ilustración ni se ejecutó build Android/PDF. Próxima tarea: continuar QA de los capítulos 73–75 y el control integral de recursos 66–108.
+
+
+## 21 de diciembre de 2026 — precisión textual y aritmética de capítulos 73–75
+- Actualicé `docs/chapters/74_capitulo_74_parafrasis.md`: se explicita la tensión entre los 30 días atribuidos al excedente solar/lunar en 74:10–11 y los 50 días de retraso en cinco años de 74:14. No se armoniza ni se atribuye automáticamente a variante Ge'ez.
+- Comprobé las sumas explícitas de 74:13–16: series solares 1.092/1.820/2.912 y lunares 1.062/1.770/2.832; la diferencia de ocho años es 80 días. Charlesworth registra variantes A/B/C (A: 30; B/C: 50 en el punto señalado), corrupción en B/C en 74:14–15 y propone que 74:10–16 podría ser una inserción fragmentaria posterior. Se conserva como juicio editorial secundario, no como certeza.
+- Fuentes consultadas: Charles 1917; notas de Charlesworth, *OTP* vol. 1; Duke y Goff 2014 para contexto de 4Q208–4Q209. No se inspeccionaron manuscritos ni aparato completo; los capítulos siguen provisionales.
+- Creé `docs/audits/control_editorial_73-75_2026-12-21.md`, que registra límites de evidencia para 73 (fracciones/relación con fragmentos), 74 (variantes y cálculo) y 75 (cuatro días/cláusula entre corchetes).
+- No se generaron ilustraciones nuevas ni se ejecutaron builds, render PDF o pruebas en dispositivo. Los conceptos SVG 73–75 aún requieren QA visual y verificación de integración.
+- Próximo paso: continuar con el bloque 76–82 y ejecutar inventario de borradores/assets editoriales y Android; cotejo crítico, PDF final y APK release siguen pendientes.
+
+## 22 de diciembre de 2026 — precisión textual del capítulo 76
+- Volví a consultar la transcripción de R. H. Charles (1917), cap. LXXVI, §§1–14, en Wikisource. Añadí al borrador 76 una nota que distingue la explicación direccional de 76:2 (este/“face”, sur/“right”, norte/“left”) de la secuencia dañada de 76:3, donde Charles imprime el signo † y una aclaración entre corchetes. También quedó explícito que “[four]” en 76:12 es inserción editorial de la traducción.
+- No se regularizó el orden de las puertas ni se presentó la anomalía como variante Ge'ez demostrada. Se consultó la transcripción pública; no se inspeccionaron manuscritos ni aparato crítico completo.
+- Fuente: R. H. Charles, *The Book of Enoch* (1917), cap. LXXVI, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_76 (consulta 22-12-2026).
+- Commit del borrador: a5d185f1f64d4ef852034c8eaac6c1886f5a4290.
+- Próximo paso secuencial: continuar control textual de 77–82 y luego auditar los 43 recursos gráficos 66–108 en ambas ubicaciones. No se generó arte nuevo ni se ejecutaron build Android/PDF en esta actualización.
+
+## 22 de diciembre de 2026 — precisión textual del capítulo 77
+- Consulté la transcripción de Charles 1917, cap. LXXVII, §§1–8, en Wikisource. Añadí al borrador 77 una nota que identifica con precisión las marcas editoriales: †west† en 77:5, la restauración entre signos angulares “two of them to” en 77:7 y la alternativa entre corchetes “and some say: into the desert”.
+- La paráfrasis no presenta esas intervenciones como variantes manuscritas verificadas ni traduce los mares antiguos a fronteras modernas. No se inspeccionaron manuscritos ni aparato crítico completo.
+- Fuente: R. H. Charles, *The Book of Enoch* (1917), cap. LXXVII, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_77 (consulta 22-12-2026).
+- Commit del borrador: 712bda6f80c3a5f4a8f3d558332277732c073c4e.
+- Próximo paso: continuar con 78–82 y luego comprobar visualmente los assets específicos de cada capítulo y su copia Android. No se generó arte nuevo ni se ejecutaron build Android/PDF en esta actualización.
+
+
+## 23 de diciembre de 2026 — capítulo 80: control de fuentes y arte específico
+- Reabrí el borrador 80 y la auditoría 76–82. El borrador separa los suplementos de Charles en 80:5 y 80:7; amplié la nota de fuente con una segunda transcripción pública consultada (Open Scroll). Las diferencias de segmentación digital deben resolverse contra una edición impresa, no armonizarse automáticamente.
+- Añadí una descripción iconográfica explícita vinculada a 80:1–8: Uriel, luminares fuera de sus trayectorias y cosechas demoradas. Es una composición simbólica, no reconstrucción histórica ni predicción astronómica.
+- Se generó una ilustración original para el capítulo 80 en 1024×1536 PNG y una reducción de lectura de 256×384. **No se transfirió el binario al repositorio GitHub en esta ejecución**; por ello no se considera asset versionado ni integrado. El SVG conceptual previo sigue siendo el asset del repo.
+- Commit del borrador 80: bdd0031805448a126d6fd66315172b60abb29cd1.
+- Fuentes consultadas: Charles 1917, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_80 y Open Scroll, https://openscrollproject.org/app/ancient/1EN-80. No se inspeccionaron manuscritos Ge'ez/arameos ni aparato crítico completo.
+- Se consultó el estado CI del HEAD anterior 4d1e7ea4bd69bc0f3b4399273bebf9a235677fec: no devolvió estados/checks. No se comprobó una ejecución CI del commit nuevo.
+- Próxima tarea: continuar control textual secuencial 81–82, archivar masters raster en GitHub, auditar assets 66–108 y comprobar integración/compilación Android.
