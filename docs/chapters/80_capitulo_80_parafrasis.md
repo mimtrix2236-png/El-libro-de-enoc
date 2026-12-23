@@ -20,8 +20,12 @@
 
 **Idea central:** la visión usa el desajuste de los ciclos celestes y agrícolas como imagen apocalíptica de corrupción y juicio; no es una predicción científica.
 
-**Ilustración SVG propia:** `assets/illustrations/chapter_80.svg` — cielo alterado, astros fuera de sus rutas y cosecha demorada.
+**Ilustración específica del capítulo:** Uriel señala un cielo cuyos luminares y estrellas parecen apartarse de sus trayectorias, sobre campos resecos y árboles sin fruto. La composición representa conjuntamente 80:1–8 (orden celeste, alteración y cosechas demoradas); es simbólica, no una reconstrucción histórica ni una afirmación astronómica.
 
-**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXX, dominio público: https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_80. Se consultó la transcripción; no se cotejaron directamente manuscritos.
+**Ilustración SVG propia (concepto vectorial existente):** `assets/illustrations/chapter_80.svg` — cielo alterado, astros fuera de sus rutas y cosecha demorada.
+
+**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXX, dominio público: https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_80. Se consultó la transcripción; no se cotejaron directamente manuscritos. Como control de la presentación de la sección y de las marcas editoriales, se consultó también la transcripción de Open Scroll: https://openscrollproject.org/app/ancient/1EN-80. Las diferencias de numeración o segmentación entre transcripciones digitales deben resolverse contra una edición impresa, no armonizarse automáticamente.
 
 **Nota textual:** Charles imprime entre corchetes toda la escena de 80:5 (“And in those days the sun shall be seen...”) y marca con signos `+` la frase “on the extremity of the great chariot”; en 80:7 `[And they shall be altered from all their ways]` aparece como interpolación. No se incorporan como lectura segura. En los perfiles de 4Q208–211 consultados no se asigna testimonio arameo directo a 80. Véase `docs/auditoria_76-82_fuentes.md`.
+
+**Arte generado en esta ejecución:** se produjo una imagen original de referencia para este capítulo (1024×1536 PNG; generación 23-12-2026, ID interno de generación c7143260-1662-49cf-b7f6-6240071a1779). Se creó además una reducción de lectura de 256×384. **Limitación de archivo:** esta ejecución no pudo transferir el binario al repositorio GitHub; por tanto, ninguno de esos dos archivos se declara todavía como asset versionado ni integrado. El SVG conceptual existente sigue siendo el recurso del repositorio hasta que se archive el raster y se pruebe en Android.
