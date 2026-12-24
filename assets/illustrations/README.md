@@ -95,3 +95,11 @@ Ilustraciones SVG vectoriales originales de primera pasada, tinta sepia y tonos 
 - `chapter_108.svg`: SVG vectorial específico de la admonición final: nube profunda, llama, montañas luminosas, libros celestes, justos en luz y pecadores en oscuridad.
 - El concepto vectorial previo se conserva como `chapter_108_vector_concept.svg` en assets editoriales y Android.
 - Los intentos de generación raster se descartaron porque devolvieron escenas genéricas de familia y ángeles, no la visión descrita en el capítulo. El vector actual es una lámina editorial provisional, pendiente de QA de imprenta.
+
+
+## Control técnico de los capítulos 66–108 (24 de diciembre de 2026)
+
+- El inventario del árbol Git confirma 43/43 SVG base en `assets/illustrations/` y 43/43 copias en `app/src/main/assets/illustrations/`; los 43 pares tienen SHA idéntico y los 43 archivos base tienen hashes distintos. Esto comprueba presencia y sincronización binaria, no calidad iconográfica ni renderizado.
+- El detalle y las limitaciones están en `docs/audits/inventario_ilustraciones_66-108_2026-12-24.md`.
+- Capítulo 80: se generó una nueva lámina raster específica (1024×1536) el 23-12-2026, pero el binario no se transfirió al repositorio; el SVG existente continúa como asset conocido. No declarar la nueva imagen archivada ni integrada.
+- Próximo QA: renderizar y revisar cada una de las 43 escenas, comprobar correspondencia capítulo/imagen, contraste y márgenes, archivar masters de imprenta y probar la selección offline en Android.
