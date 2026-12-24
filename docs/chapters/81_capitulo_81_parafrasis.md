@@ -24,8 +24,14 @@
 
 **Idea central:** Enoc recibe un registro del destino humano y es enviado a transmitirlo a su familia antes de su partida.
 
-**Ilustración SVG propia:** `assets/illustrations/chapter_81.svg` — Enoc lee tablas celestiales frente a su hogar.
+**Ubicación literaria:** George W. E. Nickelsburg y James C. VanderKam describen 81 junto con 82:1–4c como una sección de estatus singular y posible puente narrativo/redaccional: enlaza la recepción de revelaciones con la instrucción de Matusalén y la transmisión a generaciones futuras. Es una interpretación de la composición del libro, no una certeza sobre el proceso histórico de edición.
 
-**Fuentes de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXXI, transcripción: https://openscrollproject.org/app/ancient/1EN-81; Theosis Library, 1 Enoch 81 / Rylands Ethiopic MS 23 y Dillmann 1851 digital: https://theosislibrary.com/library/verified-enoch-ethiopic-luminaries. Fuentes digitales consultadas; no cotejo directo de la fotografía ni aparato.
+**Ilustración SVG propia:** assets/illustrations/chapter_81.svg — Enoc lee tablas celestiales frente a su hogar.
 
-**Nota textual:** 81:5 presenta una variante numérica en las transcripciones consultadas: Charles 1917 imprime “seven holy ones”; la digitalización de Dillmann 1851 citada por Theosis Library/una traducción moderna ofrece “three”. El informe de Theosis Library mapea el capítulo a Rylands Ethiopic MS 23, pero aquí no se inspeccionó la fotografía ni el aparato de Dillmann/Charles; por tanto, no se adjudica la cifra a un manuscrito específico. La paráfrasis evita fijarla. Véase `docs/auditoria_76-82_fuentes.md`.
+**Fuentes de trabajo:** R. H. Charles, The Book of Enoch (1917), cap. LXXXI, transcripción: https://openscrollproject.org/app/ancient/1EN-81; Theosis Library, 1 Enoch 81 / Rylands Ethiopic MS 23 y Dillmann 1851 digital: https://theosislibrary.com/library/verified-enoch-ethiopic-luminaries. Se consultaron transcripciones e informes digitales; no se cotejó directamente la fotografía ni el aparato.
+
+**Referencias académicas:** George W. E. Nickelsburg y James C. VanderKam, 1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82, sección “81 Enoch Views the Heavenly Tablets and Returns to Earth” (pp. 530–545; ficha y resumen): https://www.jstor.org/stable/j.ctvb9363g.29. Para el motivo de las tablas celestiales y la transmisión de conocimiento, véase Leslie A. Baynes, The Heavenly Book Motif in Judeo-Christian Apocalypses, 200 B.C.E.–200 C.E. (Brill, 2012), resumido y referenciado en https://intertextual.bible/guide/tablet-of-destinies-to-book-of-life.
+
+**Nota textual de 81:5:** Charles 1917 imprime “seven holy ones”. La lectura “three holy ones” aparece en la edición impresa de la Iglesia Ortodoxa Etíope descrita por The Scriptorium / Beta maṣāḥǝft. Esta constatación distingue dos ediciones impresas; no permite atribuir por sí sola cada cifra a un manuscrito antiguo concreto. No se inspeccionó aquí el códice ni el aparato crítico. La paráfrasis evita fijar el numeral y usa “los seres celestiales”. Fuente para la lectura Ge'ez impresa y su comparación con Charles: https://threemagipress.com/third-lamp/education/geez.
+
+**Límite de testigos:** en el inventario consultado de fragmentos arameos de Qumrán no se asignó un testimonio directo a todo el capítulo 81. La ausencia en esa lista no demuestra que nunca haya existido otro testimonio; simplemente impide afirmar aquí una corroboración aramea directa.
