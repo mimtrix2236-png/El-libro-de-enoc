@@ -312,3 +312,12 @@
 - Fuente consultada directamente el 24-12-2026: Charles 1917, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82. No se cotejó el manuscrito Ge'ez ni el aparato crítico completo.
 - Commits: capítulo 82 `880e412630f0d943bf61968cb59b5daa85c6077e`; auditoría 76–82 `707e0d88abc9ccd3e1f4d1d761865e9e026f3bf2`.
 - No se generó una ilustración nueva para 82 ni se ejecutó PDF o APK en esta actualización.
+
+
+## 24 de diciembre de 2026 — inventario técnico de ilustraciones 66–108
+- Inspeccioné el árbol Git recursivo de main y comparé SHA por pares: 43/43 SVG base existen en assets/illustrations y 43/43 en app/src/main/assets/illustrations; los 43 pares tienen SHA idéntico y los 43 archivos base poseen hashes distintos.
+- Creé docs/audits/inventario_ilustraciones_66-108_2026-12-24.md y actualicé assets/illustrations/README.md con el resultado. La sincronización binaria no demuestra por sí sola que cada imagen sea iconográficamente adecuada; falta renderizado y QA visual de las 43 escenas.
+- El raster generado para capítulo 80 (1024×1536) sigue fuera de GitHub; no se declara archivado ni integrado. El SVG existente permanece como recurso offline conocido.
+- Commits de este inventario: auditoría `6ef79dd8d2d003ff56b3058712cfcc34a6bddf4f`; README `da2293e43ffb3d4db8b23d56689e14d68520578a`.
+- La ejecución Android Build del commit de registro previo `fb13a6db691d56fdc0913ec73a0899a8649560d7` quedó en cola al consultar Actions; no se dispone aún de resultado de compilación. Tampoco se generó ni verificó PDF/APK en esta ejecución.
+- Próxima tarea: QA visual por grupos de capítulos, empezando 66–75, y comprobación del selector de assets en el lector; mantener pendientes la integración de masters raster, PDF de imprenta y APK release verificado.
