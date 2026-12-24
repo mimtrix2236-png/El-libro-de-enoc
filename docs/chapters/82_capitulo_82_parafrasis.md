@@ -1,6 +1,6 @@
 # Capítulo 82 — El calendario y la transmisión de la sabiduría (paráfrasis provisional revisada)
 
-> **Estado editorial:** paráfrasis original siguiendo la numeración de Charles 1917. No es traducción directa ni cotejo diplomático. Los nombres se transliteran provisionalmente; el impreso de Charles salta del versículo 13 al 15 (no se inventa un versículo 14).
+> **Estado editorial:** paráfrasis original siguiendo la numeración visible en Charles 1917. No es traducción directa ni cotejo diplomático. Se conserva la secuencia 82:1–20 tal como aparece en la transcripción consultada; no se presupone una laguna en 82:14.
 
 **82:1.** Enoc declara que escribe y relata a Matusalén lo recibido, y le entrega libros para que los conserve y transmita a las generaciones futuras.
 
@@ -22,36 +22,38 @@
 
 **82:10.** Se enumeran los dirigentes que vigilan a las estrellas y sus entradas en los tiempos, órdenes, estaciones, meses, períodos de gobierno y posiciones asignadas.
 
-**82:11.** Primero aparecen cuatro líderes que dividen el año; después los doce dirigentes mensuales, los jefes de los 360 días ordinarios y los encargados de los cuatro días especiales.
+**82:11.** Primero aparecen cuatro líderes que dividen el año; después los doce dirigentes mensuales, los jefes de los 360 días ordinarios y los encargados de los cuatro días intercalarios.
 
-**82:12.** Se nombran los cuatro líderes de las estaciones: Milkiel, Helemmelek, Melejal y Narel. Las formas de sus nombres varían entre ediciones.
+**82:12.** Los jefes de millares correspondientes a esos días especiales se intercalan entre los dirigentes y sus estaciones; sus líderes establecen la división.
 
-**82:13.** Se nombran subordinados —Adnarel, Iyasusael y Elomeel— y se describe una jerarquía adicional, sin que su relación exacta quede del todo clara.
+**82:13.** Se nombran los cuatro dirigentes que dividen las estaciones: Mîlkî’êl, Hel’emmêlêk, Mêl’êjal y Nârêl. Las grafías varían entre ediciones y sistemas de transliteración.
 
-**82:15.** Al comienzo del año, Milkiel se levanta primero y gobierna; también es llamado Tam'aini y “Sol”. Su período dura 91 días.
+**82:14.** Se nombran quienes los dirigen o siguen: Adnâr’êl, Îjâsûsa’êl y ’Elômê’êl; Charles describe además otro jefe en la relación jerárquica, cuya sintaxis no es del todo transparente.
+
+**82:15.** Al comienzo del año se levanta primero Melkejâl y gobierna; Charles añade una forma dañada o incierta —Tam’âinî— y la expresión “sun”, que no se normalizan como nombre seguro. Su período dura 91 días.
 
 **82:16.** Durante ese período se describen calor, calma, brotes y hojas, cosecha de trigo y flores; algunos árboles de invierno aún están marchitos.
 
-**82:17.** Se nombran dirigentes subordinados —Berkael, Zelebsel y Hilujaseph— y se anuncia el final de su período.
+**82:17.** Se nombran dirigentes subordinados —Berka’êl, Zêlebs’êl y Hîlujâseph— y se anuncia el final de su período.
 
-**82:18.** El siguiente líder es Helemmelek, llamado “Sol brillante”; su período también dura 91 días.
+**82:18.** El siguiente líder es Hel’emmêlêk, llamado “sol brillante”; su período también dura 91 días.
 
 **82:19.** En su tiempo se describe calor seco, frutos maduros, reproducción de ovejas y recolección de cosechas y productos del campo, incluido el vino.
 
-**82:20.** Se nombran otros jefes de miles —Gida'ijal, Ke'el, He'el y Asfa'el— y se anuncia que su período termina.
+**82:20.** Se nombran otros jefes de millares —Gîdâ’ijal, Kê’êl, Hê’êl y Asfâ’êl— y se anuncia que su período termina.
 
 **Idea central:** Enoc encarga la transmisión de la sabiduría astronómica y calendárica, describe un año de 364 días y una jerarquía celeste, y conecta las estaciones con sus dirigentes.
 
-**Ilustración SVG propia:** `assets/illustrations/chapter_82.svg` — rueda calendárica de cuatro trimestres y escriba que entrega el rollo a Matusalén.
+**Ilustración SVG propia:** assets/illustrations/chapter_82.svg — rueda calendárica de cuatro trimestres y escriba que entrega el rollo a Matusalén.
 
-**Fuentes de trabajo:**
-- R. H. Charles, *The Book of Enoch* (1917), cap. LXXXII, transcripción: https://openscrollproject.org/app/ancient/1EN-82 y https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82.
-- “Reassessing Jude’s Use of Enochic Traditions” (Tyndale Bulletin 68.2, 2017), tabla de fragmentos: 4Q209 frg.28 corresponde a 1 Enoc 82:9–13: https://tyndalebulletin.org/article/29438-reassessing-jude-s-use-of-enochic-traditions-with-notes-on-their-later-reception-history.pdf.
-- Machiela 2023, *A Handbook of the Aramaic Scrolls from the Qumran Caves*, perfil de 4Q209; no se inspeccionó el manuscrito directamente.
+**Fuente primaria de trabajo:** R. H. Charles, The Book of Enoch (1917), cap. LXXXII, transcripción consultada el 24-12-2026: https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82. Se consultó el texto digital; no se cotejaron fotografías ni aparato crítico completo.
 
-## Nota textual
-- Charles 1917 salta de 82:13 a 82:15. La paráfrasis conserva el salto y no inventa un versículo 14.
-- 4Q209 frg.28 preserva material de 82:9–13; no confirma el capítulo completo. 4Q204 1vi.9 se relaciona temáticamente con la transmisión de libros (cf. 82:1–3), pero no es testimonio directo de esos versículos.
+**Fuentes de contexto:** “Reassessing Jude’s Use of Enochic Traditions” (Tyndale Bulletin 68.2, 2017), tabla de fragmentos: 4Q209 frg.28 se asigna a 1 Enoc 82:9–13: https://tyndalebulletin.org/article/29438-reassessing-jude-s-use-of-enochic-traditions-with-notes-on-their-later-reception-history.pdf. Machiela 2023, A Handbook of the Aramaic Scrolls from the Qumran Caves, perfil de 4Q209; no se inspeccionó el manuscrito directamente.
+
+## Nota textual y de numeración
+- La transcripción de Charles consultada muestra 82:1–20, incluyendo 82:12 (intercalación de jefes de millares), 82:13 (nombres de los cuatro dirigentes estacionales) y 82:14 (nombres de quienes los dirigen/siguen). La versión anterior de este borrador había desplazado esos contenidos y afirmado erróneamente que Charles saltaba de 82:13 a 82:15. Se corrige aquí: **no se afirma una laguna de 82:14**.
+- Charles marca con † la forma “Tam’âinî” y “sun” en 82:15; se conserva la incertidumbre sin proponer una etimología.
+- 4Q209 frg.28 se asigna a material de 82:9–13; no confirma 82:14–20 ni el capítulo completo. 4Q204 1vi.9 se relaciona temáticamente con la transmisión de libros (cf. 82:1–3), pero no es testimonio directo de esos versículos.
 - El calendario de 364 días y los cuatro días especiales se registran como modelo del texto, sin armonizar con calendarios posteriores.
 
-**Pendiente:** cotejar 82:1–20 en el aparato crítico y Ge'ez; verificar nombres de líderes, numerales y el salto 13→15; examinar 4Q209 frg.28 y 4Q204 1vi.9 en facsímil/DJD 36.
+**Pendiente:** cotejar 82:1–20 en el aparato crítico y Ge'ez; verificar nombres de líderes, numerales y la sintaxis de 82:14–15; examinar 4Q209 frg.28 y 4Q204 1vi.9 en facsímil/DJD 36.
