@@ -293,3 +293,13 @@
 - Fuentes consultadas: Charles 1917, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_80 y Open Scroll, https://openscrollproject.org/app/ancient/1EN-80. No se inspeccionaron manuscritos Ge'ez/arameos ni aparato crítico completo.
 - Se consultó el estado CI del HEAD anterior 4d1e7ea4bd69bc0f3b4399273bebf9a235677fec: no devolvió estados/checks. No se comprobó una ejecución CI del commit nuevo.
 - Próxima tarea: continuar control textual secuencial 81–82, archivar masters raster en GitHub, auditar assets 66–108 y comprobar integración/compilación Android.
+
+
+## 24 de diciembre de 2026 — control editorial de capítulos 80–81
+- Reabrí y amplié la paráfrasis provisional del capítulo 80 con la lectura de estructura literaria propuesta por James C. VanderKam: 80 tiene función escatológica inusual dentro del Libro de los Luminares; 81:1–82:3 sirve de marco narrativo de transmisión y 82:4–20 vuelve a la astronomía. Se registra como interpretación, no como certeza redaccional.
+- Actualicé el capítulo 81:5 para distinguir la cifra “seven” en Charles 1917 de “three” en la edición impresa de la Iglesia Ortodoxa Etíope descrita por The Scriptorium/Beta maṣāḥǝft. La paráfrasis conserva “los seres celestiales” y no adjudica ninguna cifra a un manuscrito no inspeccionado.
+- Añadí un addendum 80–81 a docs/auditoria_76-82_fuentes.md con las fuentes y los límites del cotejo. Se consultaron la vista previa de VanderKam, el resumen de Nickelsburg–VanderKam, The Scriptorium y la guía bibliográfica de Baynes.
+- Fuentes web consultadas el 24-12-2026: VanderKam, https://brill.com/previewpdf/book/edcoll/9789047410287/BP000020.xml; Nickelsburg–VanderKam, https://www.jstor.org/stable/j.ctvb9363g.29; The Scriptorium, https://threemagipress.com/third-lamp/education/geez; Baynes, https://intertextual.bible/guide/tablet-of-destinies-to-book-of-life.
+- No se cotejaron directamente manuscritos ni aparatos críticos completos. La ilustración raster original del capítulo 80 (1024×1536) se generó, pero no se logró transferir al repositorio; no se considera archivada, versionada ni integrada. El SVG existente sigue siendo el asset conocido.
+- No se ejecutaron compilaciones Android, pruebas en dispositivo ni exportación PDF en esta actualización.
+- Siguiente tarea: continuar el control textual del capítulo 82 y luego inventariar/validar assets 66–108 en el directorio editorial y en Android. El borrador sigue siendo provisional; quedan pendientes arte raster archivado, integración offline, PDF y APK verificables.
