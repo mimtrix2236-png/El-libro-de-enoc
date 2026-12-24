@@ -61,3 +61,20 @@ No se leyeron directamente las fotografías de los fragmentos, ni los aparatos c
 
 ## Correcciones incorporadas
 Las notas de cotejo anteriores se agregaron al final de cada archivo de paráfrasis 76–82. No se cambió el contenido a una traducción literal ni se añadió texto reconstruido. La edición permanece provisional.
+
+
+## Addendum de revisión: capítulos 80–81 (24 de diciembre de 2026)
+
+### 80 — función literaria
+- Se consultó la vista previa del estudio de James C. VanderKam, “1 Enoch 80 within the Book of the Luminaries”. El autor caracteriza 80 como una sección inusual: 72–79 parecen cerrar la exposición astronómica; 80 introduce una perspectiva escatológica; 81:1–82:3 transmite el marco narrativo a la familia de Enoc y 82:4–20 retoma el material astronómico.
+- Se añadió esta distinción al borrador 80 como interpretación de estructura literaria. No se convierte en una afirmación segura de interpolación, fecha o historia de redacción.
+- El arte raster generado para 80 (1024×1536) todavía no está archivado en GitHub; el SVG previo sigue siendo el recurso versionado conocido. No se afirma integración Android.
+
+### 81 — tablas celestiales y cifra de 81:5
+- Se consultó el resumen de la sección de 81 en Nickelsburg–VanderKam, 1 Enoch 2, pp. 530–545, que describe la unidad 81 + 82:1–4c como puente narrativo/redaccional; se registró como propuesta interpretativa.
+- Se comprobó la divergencia entre “seven holy ones” en Charles 1917 y “three holy ones” en la edición impresa de la Iglesia Ortodoxa Etíope descrita por The Scriptorium/Beta maṣāḥǝft. Esta comparación es entre ediciones impresas/transcripciones; no se inspeccionó directamente un manuscrito ni el aparato completo. La paráfrasis mantiene el referente neutral “los seres celestiales”.
+- No se localizó en el inventario consultado un testimonio arameo directo asignado a todo el capítulo 81. No convertir esta limitación del inventario en prueba de ausencia absoluta.
+
+**Referencias añadidas:** VanderKam, vista previa del capítulo: https://brill.com/previewpdf/book/edcoll/9789047410287/BP000020.xml; Nickelsburg–VanderKam, sección 81: https://www.jstor.org/stable/j.ctvb9363g.29; The Scriptorium, nota Ge'ez sobre 81:5: https://threemagipress.com/third-lamp/education/geez; Baynes, motivo de las tablas celestiales: https://intertextual.bible/guide/tablet-of-destinies-to-book-of-life.
+
+**Límite de la revisión:** se consultaron vistas previas, resúmenes y transcripciones accesibles. No se cotejaron directamente fotografías Ge'ez/arameas, manuscritos completos ni aparatos críticos completos; los borradores continúan siendo paráfrasis provisionales.
