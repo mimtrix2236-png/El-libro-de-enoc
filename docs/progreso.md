@@ -303,3 +303,12 @@
 - No se cotejaron directamente manuscritos ni aparatos críticos completos. La ilustración raster original del capítulo 80 (1024×1536) se generó, pero no se logró transferir al repositorio; no se considera archivada, versionada ni integrada. El SVG existente sigue siendo el asset conocido.
 - No se ejecutaron compilaciones Android, pruebas en dispositivo ni exportación PDF en esta actualización.
 - Siguiente tarea: continuar el control textual del capítulo 82 y luego inventariar/validar assets 66–108 en el directorio editorial y en Android. El borrador sigue siendo provisional; quedan pendientes arte raster archivado, integración offline, PDF y APK verificables.
+
+
+## 24 de diciembre de 2026 — corrección de numeración y jerarquía en capítulo 82
+- Al cotejar la transcripción de Charles 1917, cap. LXXXII, detecté un error en el borrador: el contenido de 82:12 había sido desplazado a 82:13 y se había afirmado erróneamente que el capítulo saltaba de 82:13 a 82:15.
+- Corregí la secuencia: 82:11 jerarquía general; 82:12 jefes de millares intercalados; 82:13 cuatro dirigentes estacionales; 82:14 sus dirigentes/subordinados y una cláusula jerárquica de sintaxis incierta; 82:15 comienza la descripción del primer período estacional. Se dejó constancia de que no se afirma laguna de 82:14 en Charles.
+- También se añadió cautela a 82:15: Charles marca como corrupta/incierta la forma “Tam’âinî” y la expresión “sun”; no se propuso una reconstrucción.
+- Fuente consultada directamente el 24-12-2026: Charles 1917, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82. No se cotejó el manuscrito Ge'ez ni el aparato crítico completo.
+- Commits: capítulo 82 `880e412630f0d943bf61968cb59b5daa85c6077e`; auditoría 76–82 `707e0d88abc9ccd3e1f4d1d761865e9e026f3bf2`.
+- No se generó una ilustración nueva para 82 ni se ejecutó PDF o APK en esta actualización.
