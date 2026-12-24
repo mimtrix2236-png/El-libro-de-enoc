@@ -78,3 +78,10 @@ Las notas de cotejo anteriores se agregaron al final de cada archivo de paráfra
 **Referencias añadidas:** VanderKam, vista previa del capítulo: https://brill.com/previewpdf/book/edcoll/9789047410287/BP000020.xml; Nickelsburg–VanderKam, sección 81: https://www.jstor.org/stable/j.ctvb9363g.29; The Scriptorium, nota Ge'ez sobre 81:5: https://threemagipress.com/third-lamp/education/geez; Baynes, motivo de las tablas celestiales: https://intertextual.bible/guide/tablet-of-destinies-to-book-of-life.
 
 **Límite de la revisión:** se consultaron vistas previas, resúmenes y transcripciones accesibles. No se cotejaron directamente fotografías Ge'ez/arameas, manuscritos completos ni aparatos críticos completos; los borradores continúan siendo paráfrasis provisionales.
+
+
+### 82 — corrección de secuencia (24-12-2026)
+- La lectura directa de la transcripción de Charles 1917 en Wikisource muestra 82:11 (jerarquía general), 82:12 (jefes de millares intercalados), 82:13 (cuatro dirigentes estacionales) y 82:14 (Adnâr’êl, Îjâsûsa’êl, ’Elômê’êl y una cláusula jerárquica adicional). El borrador anterior había desplazado los contenidos de 82:13–14 y decía erróneamente que la numeración saltaba de 13 a 15.
+- Se corrigió el borrador 82: se restituyó 82:12 y se reasignaron los nombres a 82:13–14. No hay base en la transcripción consultada para afirmar que Charles omita 82:14.
+- En 82:15 Charles imprime signos de corrupción alrededor de “Tam’âinî” y “sun”; se registra como forma incierta, sin reconstrucción.
+- Fuente consultada directamente en esta revisión: Charles 1917, cap. LXXXII, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82 (consulta 24-12-2026). La transcripción no sustituye el cotejo del impreso, Ge'ez ni aparato crítico.
