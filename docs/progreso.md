@@ -321,3 +321,12 @@
 - Commits de este inventario: auditoría `6ef79dd8d2d003ff56b3058712cfcc34a6bddf4f`; README `da2293e43ffb3d4db8b23d56689e14d68520578a`.
 - La ejecución Android Build del commit de registro previo `fb13a6db691d56fdc0913ec73a0899a8649560d7` quedó en cola al consultar Actions; no se dispone aún de resultado de compilación. Tampoco se generó ni verificó PDF/APK en esta ejecución.
 - Próxima tarea: QA visual por grupos de capítulos, empezando 66–75, y comprobación del selector de assets en el lector; mantener pendientes la integración de masters raster, PDF de imprenta y APK release verificado.
+
+
+## 25 de diciembre de 2026 — revisión literaria focalizada de capítulos 83–84
+- Reabrí los borradores 83 y 84 y el informe 83–90. Añadí a 83 la distinción entre el sueño de colapso cósmico (83:3–5) y la interpretación de Mahalalel (83:6–9), así como el marco retrospectivo anterior al matrimonio de Enoc.
+- Añadí a 84 la función de la oración como súplica por un remanente y la observación de Nickelsburg sobre una posible relación literaria con 1 Enoc 9. Se marcó expresamente como propuesta interpretativa, no variante textual.
+- La consulta académica sobre 83–84 describe la primera visión como visión del diluvio y señala que no está preservada en las versiones arameas de Qumrán conocidas en ese estudio. No se extrapoló esa observación a manuscritos no examinados.
+- Fuentes consultadas: Nickelsburg, *1 Enoch 1* (registro JSTOR, sección 83–84); Andrew B. Perrin, “Dream Visions (1 Enoch 83–84)” (2019); resumen académico del Libro de los Sueños; R. H. Charles 1917, capítulos 83–84. Se consultaron resúmenes/transcripciones, no libros completos, fotografías ni aparatos críticos completos.
+- Commits: capítulo 83 `e048b18b6b1599c6dc0a70608560f28c4b8c292c`; capítulo 84 `badb008efd9b823d3770efb3e8af35c3c5e65716`; informe 83–90 pendiente de confirmación en este registro.
+- Próxima tarea secuencial: control focalizado de 85–86 y correspondencia iconográfica de sus ilustraciones; luego QA visual de assets y verificación de CI. No se generó PDF ni APK release en esta actualización.
