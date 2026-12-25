@@ -46,3 +46,12 @@ Se agregaron notas de cotejo y límites de evidencia a cada paráfrasis 83–90.
 - Capítulo 89 se organizó en 13 unidades narrativas, 89:1–9 hasta 89:72–77; el primer rango mantiene la cautela por la versión aramea más corta en 4Q206.
 - Capítulo 90 se organizó en seis unidades narrativas (90:1–5, 6–12, 13–19, 20–27, 28–36, 37–42).
 - Estos rangos son síntesis para lectura; no son paráfrasis de cada versículo ni traducción. El test de catálogo verifica la secuencia de rangos.
+
+
+## Addendum 25-12-2026 — precisión literaria de 83–84
+- Se añadió a 83 la distinción entre el sueño de colapso cósmico (83:3–5) y su interpretación por Mahalalel como anuncio del diluvio (83:6–9). Se registró el marco retrospectivo anterior al matrimonio y durante el aprendizaje de la escritura.
+- Se añadió a 84 la lectura de la oración como petición de preservación de un remanente justo, y la observación de Nickelsburg sobre una posible relación literaria con la oración angélica de 1 Enoc 9. Se presenta como propuesta interpretativa, no como variante manuscrita.
+- La fuente académica consultada describe 83–84 como la primera visión del Libro de los Sueños y señala que la visión del diluvio no está preservada en las versiones arameas de Qumrán conocidas en ese estudio. La conclusión se limita a ese estado de evidencia; no se formula una afirmación universal sobre todo fragmento no identificado.
+- Se consultaron el resumen de Nickelsburg en el registro JSTOR de *1 Enoch 1*, la ficha de Andrew B. Perrin (2019) para “Dream Visions (1 Enoch 83–84)”, el resumen de un estudio académico del Libro de los Sueños y la transcripción de Charles 1917. No se leyeron los libros completos ni fotografías/aparatos críticos de manuscritos.
+- Fuentes web consultadas el 25-12-2026: https://www.jstor.org/stable/j.ctvb9373x.49 ; https://pure.athabascau.ca/en/publications/dream-visions-1-enoch-8384/ ; https://journals.sagepub.com/eprint/EBMYXSHN3NEJKM4CPCES/full ; https://rojc.uk/book-of-enoch.htm .
+- Los borradores 83 y 84 siguen siendo paráfrasis provisionales basadas en Charles 1917; no son traducción crítica ni cotejo directo.
