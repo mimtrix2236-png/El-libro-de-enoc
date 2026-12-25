@@ -21,3 +21,12 @@
 **Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXXIV, dominio público; se consultó la transcripción. No se cotejaron directamente manuscritos.
 
 **Nota textual:** No se identificó fragmento Qumrán directo para 84 en el catálogo consultado. 84:3 incluye un suplemento entre corchetes en Charles que no se incorpora. Ver docs/auditoria_83-90_fuentes.md.
+
+
+## Nota de lectura y límites de evidencia — 25 de diciembre de 2026
+- La oración (84:1–6) responde a la interpretación de Mahalalel y pide que no desaparezca toda la humanidad, sino que permanezca una descendencia justa. No debe leerse como si Enoc aprobara sin matices la destrucción de toda persona: la propia súplica solicita preservación.
+- Nickelsburg observa que la oración de 84 probablemente depende literariamente de la oración angélica de 1 Enoc 9. Se registra como relación literaria propuesta, no como prueba de dependencia textual demostrada ni como variante manuscrita.
+- El estudio consultado sobre el Libro de los Sueños señala que 83–84, la visión del diluvio, no se conserva en las versiones arameas de Qumrán allí examinadas. No se afirma corroboración aramea directa para este capítulo; la base de trabajo sigue siendo la tradición etiópica representada por Charles.
+- El suplemento entre corchetes de Charles en 84:3 continúa excluido de la paráfrasis y no se presenta como lectura de un manuscrito particular. No se han inspeccionado manuscritos Ge'ez ni aparatos críticos completos.
+
+**Referencias añadidas:** George W. E. Nickelsburg, *1 Enoch 1* (Hermeneia, 2001), discusión de 83–84 y de la posible relación entre 84 y 1 Enoc 9; R. H. Charles, *The Book of Enoch* (1917), cap. LXXXIV, transcripción de trabajo.
