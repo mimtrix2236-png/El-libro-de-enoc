@@ -20,4 +20,14 @@
 
 **Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXXVI, dominio público; transcripción consultada, no cotejo directo.
 
-**Nota textual:** Fuente de trabajo: Charles 1917, cap. LXXXVI. La secuencia se conserva como alegoría; no se fijan identidades históricas ni se cotejaron fragmentos verso por verso. Ver docs/auditoria_83-90_fuentes.md.
+**Nota textual ampliada (consulta del 26-12-2026):** La selección de St Mary's University advierte tres dificultades en 86:1–3: un fragmento arameo presenta una formulación algo distinta («entre ellos») respecto de la lectura etiópica reproducida; el verbo traducido por Charles en 86:2 como cambio de corrales/pastos y el añadido sobre las crías tienen apoyo desigual entre manuscritos etiópicos; y la traducción precisa de 86:3 se considera incierta. Por ello, la paráfrasis conserva el movimiento general de la escena, pero no debe usarse para reconstruir literalmente el arameo ni para fijar el sentido exacto de cada verbo.
+
+**Control de testigos:** Dugan (2023) describe cuatro manuscritos de Qumrán (4Q204–207) con partes de la Visión de los Animales paralelas a la versión Ge'ez, con diferencias de extensión y solapamientos. Theosis Library ofrece una alineación de Ge'ez de Dillmann, Charles 1917 y fotografías del códice Rylands Ethiopic MS 23; su propia explicación distingue el texto crítico digital de Dillmann de la escritura concreta del códice. En esta revisión se consultaron las descripciones y notas publicadas, pero no se inspeccionaron directamente las imágenes de 4Q ni los folios de 86 del códice.
+
+**Referencias consultadas:**
+- R. H. Charles, *The Book of Enoch* (1917), cap. LXXXVI.
+- *Selections from 1 Enoch*, St Mary's University, sección 86:1–4 y notas textuales, pp. 120–121: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf
+- Elena L. Dugan, *The Apocalypse of the Birds* (Edinburgh University Press, 2023), cap. 3, resumen y referencias sobre 4Q204–207: https://doi.org/10.3366/edinburgh/9781399508650.003.0004
+- Theosis Library, “1 Enoch 83–90: The Book of Dream Visions (Ethiopic)”: https://theosislibrary.com/library/verified-enoch-ethiopic-dream-visions (consultada el 26-12-2026).
+
+**Límite:** No se asignan versos concretos a fragmentos Qumrán sin cotejo de edición/fotografía, ni se afirma verificación filológica propia. La paráfrasis sigue siendo provisional. Ver `docs/auditoria_83-90_fuentes.md`.
