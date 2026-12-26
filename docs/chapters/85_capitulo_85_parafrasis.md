@@ -26,6 +26,15 @@
 
 **Ilustración SVG propia:** `assets/illustrations/chapter_85.svg` — arte conceptual específico del capítulo.
 
-**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXXV, dominio público; se consultó la transcripción. No se cotejaron directamente manuscritos.
+**Fuente de trabajo:** R. H. Charles, *The Book of Enoch* (1917), cap. LXXXV, dominio público; se consultó la transcripción. No se cotejaron directamente manuscritos en esta revisión.
 
-**Nota textual:** Qumrán 4Q204–207 preserva fragmentos de la Vision of the Beasts, pero no se asignó en esta revisión un fragmento exacto a cada verso de 85. No se cotejó directamente. Ver docs/auditoria_83-90_fuentes.md.
+**Nota textual ampliada (consulta del 26-12-2026):** La edición de Charles marca 85:4 como texto corrupto. La nota crítica reproducida por St Mary's University (selecciones de 1 Enoc 83–90, p. 119) observa que el orden «hirió/embistió y persiguió» resulta extraño y plantea, como posibilidades editoriales, invertir los verbos o entender pasivamente el segundo («fue perseguido»). La paráfrasis «embiste y persigue» sigue la superficie de Charles, pero no resuelve la dificultad ni la convierte en lectura segura. No se asigna una identidad histórica a los animales en el texto principal.
+
+**Control de testigo:** Theosis Library presenta para 83–90 una alineación de la edición Ge'ez de Dillmann con Charles 1917 y fotografías del códice Rylands Ethiopic MS 23 (siglo XVIII), y advierte que el texto Ge'ez digital no es transcripción diplomática de ese códice. La página declara verificación visual de las líneas iniciales de las columnas; en esta revisión se consultó su descripción, no se inspeccionaron los folios de 85 directamente. El códice no sustituye los testigos antiguos fragmentarios.
+
+**Referencias consultadas:**
+- R. H. Charles, *The Book of Enoch* (1917), cap. LXXXV, transcripción pública.
+- *Selections from 1 Enoch*, St Mary's University, sección 85:3–4 y nota sobre el orden verbal, p. 119: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf
+- Theosis Library, “1 Enoch 83–90: The Book of Dream Visions (Ethiopic)”, descripción de testigos, método y licencia de imágenes: https://theosislibrary.com/library/verified-enoch-ethiopic-dream-visions (consultada el 26-12-2026).
+
+**Límite:** No se cotejaron fotografías de 4Q204–207 ni el aparato crítico completo de una edición académica. La paráfrasis sigue siendo provisional. Ver `docs/auditoria_83-90_fuentes.md`.
