@@ -1,6 +1,6 @@
 # Cotejo documental focalizado: 1 Enoc 83–90
 
-**Fecha:** 19 de noviembre de 2026  
+**Fecha:** 19 de noviembre de 2026; addenda 25 y 26 de diciembre de 2026  
 **Editor:** Mauro Iván Maidana  
 **Estado:** revisión bibliográfica, texto digital y resúmenes de publicaciones; no es cotejo diplomático ni edición crítica final.
 
@@ -10,12 +10,17 @@ Se revisaron las paráfrasis 83–90, el texto de Charles 1917 y resúmenes/fich
 ## 83–84: Visiones de los sueños (primera visión)
 - Los borradores describen el sueño de catástrofe (83) y la oración por preservación (84).
 - El catálogo de manuscritos de Machiela (2023) no identifica en su lista de fragmentos de Enoch un testimonio directo de 83–84. Por eso, en esta fase no se afirma que Qumrán coteje esos capítulos; el borrador depende de la tradición etiópica/Charles.
+- La visión de 83:3–5 presenta el colapso cósmico; Mahalalel interpreta la visión en 83:6–9 como anuncio de destrucción y exhorta a pedir que quede un remanente. La oración de 84 se conserva como súplica, sin armonizarla con otras oraciones.
+- Nickelsburg observa una posible relación literaria entre la oración y la oración angélica de 1 Enoc 9; es una propuesta interpretativa, no variante manuscrita.
 - **Pendiente:** cotejo de estructura, numeración y marco narrativo con una edición crítica.
 
 ## 85–88: Visión de los animales y caída de estrellas
 - Se conserva la secuencia general de la alegoría (antepasados animales, estrella(s) caída(s), híbridos, caos y confinamiento) en paráfrasis.
 - Dugan, *The Apocalypse of the Birds* (2023), capítulo 3, describe cuatro manuscritos de Qumrán (4Q204–207) con partes de la “Vision of the Beasts” paralelas a la versión Ge'ez; hay diferencias de extensión y solapamientos, y los fragmentos están paleográficamente fechados entre Hasmoneo temprano y Herodiano temprano.
 - La identificación de animales, colores, estrellas, gigantes y arcángeles es interpretación. Los nombres de los seres del capítulo 87 no aparecen necesariamente explícitos en la escena; no se fijan en la paráfrasis.
+- **85:4:** la nota crítica reproducida en *Selections from 1 Enoch* (St Mary's University, p. 119) considera extraño el orden de los verbos “hirió/embistió” y “persiguió”; sugiere como posibilidades invertirlos o leer pasivamente el segundo. El borrador conserva la lectura superficial de Charles, pero registra la dificultad sin resolverla.
+- **86:1–3:** las notas de la misma selección indican una diferencia de formulación entre el fragmento arameo y el etiópico en 86:1; apoyo manuscrito desigual para el verbo de 86:2; y traducción incierta en 86:3. La paráfrasis conserva la escena general y no pretende reconstruir literalmente el arameo.
+- Theosis Library presenta una alineación de Dillmann 1851, Charles 1917 y fotografías de Rylands Ethiopic MS 23 (siglo XVIII); advierte que el texto Ge'ez digital de Dillmann no es transcripción diplomática del códice. Su descripción metodológica informa verificación visual de las líneas iniciales de las columnas. En esta revisión se consultó esa descripción, no se inspeccionaron directamente los folios 85–86 ni las imágenes Qumrán.
 - **Pendiente:** asignación exacta de fragmentos/versos y cotejo con Drawnel 2019, Milik 1976, Tiller 1993, Nickelsburg 2001.
 
 ## 89: Diluvio y alegoría histórica
@@ -35,23 +40,6 @@ Se revisaron las paráfrasis 83–90, el texto de Charles 1917 y resúmenes/fich
 2. Elena L. Dugan, *The Apocalypse of the Birds: 1 Enoch and the Jewish Revolt against Rome* (Edinburgh University Press, 2023), cap. 2 “The Nature of the Beast: Literary Evidence for Animal Apocalypse(s) of Enoch”, pp. 39–67; cap. 3 “Material Evidence…”, pp. 68–82. https://doi.org/10.3366/edinburgh/9781399508650.003.0003 y https://doi.org/10.3366/edinburgh/9781399508650.003.0004 (consultados por resumen en línea; no se leyó el libro completo).
 3. Henryk Drawnel, “The Literary Structure of the Flood Account in the Animal Apocalypse”, DOI https://doi.org/10.31743/biban.15612 (resumen y referencias consultados; artículo informa 4Q206 frags. 8 I y 9 y la versión aramea más corta de 89:1b–9).
 4. R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulos 83–90, texto de dominio público; la reproducción digital puede contener errores de OCR y signos editoriales.
-5. Patrick A. Tiller, *A Commentary on the Animal Apocalypse of I Enoch* (1993); George W. E. Nickelsburg, *1 Enoch 1* (2001); Daniel C. Olson, *A New Reading of the Animal Apocalypse of 1 Enoch* (2013). Se identifican como bibliografía prioritaria, no consultada íntegramente en esta revisión.
-
-## Cambios incorporados
-Se agregaron notas de cotejo y límites de evidencia a cada paráfrasis 83–90. No se creó texto literal, no se reconstruyeron lagunas y no se afirmaron cotejos directos.
-
-
-## Addendum 19-11-2026 — rangos de 89 y 90
-
-- Capítulo 89 se organizó en 13 unidades narrativas, 89:1–9 hasta 89:72–77; el primer rango mantiene la cautela por la versión aramea más corta en 4Q206.
-- Capítulo 90 se organizó en seis unidades narrativas (90:1–5, 6–12, 13–19, 20–27, 28–36, 37–42).
-- Estos rangos son síntesis para lectura; no son paráfrasis de cada versículo ni traducción. El test de catálogo verifica la secuencia de rangos.
-
-
-## Addendum 25-12-2026 — precisión literaria de 83–84
-- Se añadió a 83 la distinción entre el sueño de colapso cósmico (83:3–5) y su interpretación por Mahalalel como anuncio del diluvio (83:6–9). Se registró el marco retrospectivo anterior al matrimonio y durante el aprendizaje de la escritura.
-- Se añadió a 84 la lectura de la oración como petición de preservación de un remanente justo, y la observación de Nickelsburg sobre una posible relación literaria con la oración angélica de 1 Enoc 9. Se presenta como propuesta interpretativa, no como variante manuscrita.
-- La fuente académica consultada describe 83–84 como la primera visión del Libro de los Sueños y señala que la visión del diluvio no está preservada en las versiones arameas de Qumrán conocidas en ese estudio. La conclusión se limita a ese estado de evidencia; no se formula una afirmación universal sobre todo fragmento no identificado.
-- Se consultaron el resumen de Nickelsburg en el registro JSTOR de *1 Enoch 1*, la ficha de Andrew B. Perrin (2019) para “Dream Visions (1 Enoch 83–84)”, el resumen de un estudio académico del Libro de los Sueños y la transcripción de Charles 1917. No se leyeron los libros completos ni fotografías/aparatos críticos de manuscritos.
-- Fuentes web consultadas el 25-12-2026: https://www.jstor.org/stable/j.ctvb9373x.49 ; https://pure.athabascau.ca/en/publications/dream-visions-1-enoch-8384/ ; https://journals.sagepub.com/eprint/EBMYXSHN3NEJKM4CPCES/full ; https://rojc.uk/book-of-enoch.htm .
-- Los borradores 83 y 84 siguen siendo paráfrasis provisionales basadas en Charles 1917; no son traducción crítica ni cotejo directo.
+5. Patrick A. Tiller, *A Commentary on the Animal Apocalypse of I Enoch* (1993); George W. E. Nickelsburg, *1 Enoch 1* (2001); Daniel C. Olson, *A New Reading of the Animal Apocalypse of 1 Enoch* (2013). Se identifican como bibliografía prioritaria, no consultada íntegramente en esta actualización.
+6. *Selections from 1 Enoch*, St Mary's University, “1 Enoch 84:5—86:4” y “86:5—88:3”, pp. 119–121: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf (consultado el 26-12-2026; se consultaron notas críticas y traducción, no los manuscritos).
+7. Theosis Library, “1 Enoch 83–90: The Book of Dream Visions (Ethiopic)”: https://theosislibrary.com/library/verified-enoch-ethiopic-dream-visions (consultada el 26-12-2026; se revisó su descripción de testigos, método y derechos, no imágenes de 85–86 directamente).
