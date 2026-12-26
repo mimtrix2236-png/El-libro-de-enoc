@@ -340,3 +340,12 @@
 - Fuentes consultadas el 26-12-2026: *Selections from 1 Enoch*, St Mary's University, pp. 119–121 (https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf); Theosis Library, “1 Enoch 83–90: The Book of Dream Visions (Ethiopic)” (https://theosislibrary.com/library/verified-enoch-ethiopic-dream-visions); Charles 1917, capítulos 85–86 (https://openscrollproject.org/app/ancient/1EN-85 y https://fishtheright.com/writings/enoch/86/).
 - Commits: capítulo 85 `fb7043e7d2efa6c15f05293a79d30994e00ebb87`; capítulo 86 `aab13312a0ee20382aac8dd37252fea18ecd9cc2`; auditoría 83–90 `1207d260477e5103fe0bf151cbf254a99b3be716`.
 - Próximo foco: revisión textual y de estructura de 87–88; luego QA de los resúmenes extensos 89–90 y correspondencia real entre ilustraciones por capítulo y contenido. No se generó PDF ni APK release en esta actualización.
+
+
+## 26 de diciembre de 2026 — control textual focalizado de capítulos 87–88
+- Amplié las notas de 87:1–4: se conserva la descripción de los seres como figuras «con apariencia de hombres blancos», la secuencia de cuatro más tres y el hecho de que los tres últimos elevan a Enoc. No se añaden nombres ni identidades angelológicas no expresadas en el pasaje.
+- Amplié las notas de 88:1–3: confinamiento de la primera estrella, entrega de la espada a los híbridos y encadenamiento de las estrellas restantes. La asignación de 4Q206 frg. 4 col. I a parte de 88:3 sigue identificada como información secundaria no cotejada contra la edición ni la fotografía del fragmento.
+- Actualicé `docs/auditoria_83-90_fuentes.md` para registrar los controles de 87–88 y sus límites.
+- Fuente consultada el 26-12-2026: *Selections from 1 Enoch*, St Mary's University, “1 Enoch 86:5—88:3”, pp. 120–121: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf; Dugan (2023), resumen del capítulo 3 sobre 4Q204–207: https://doi.org/10.3366/edinburgh/9781399508650.003.0004.
+- Commits: capítulo 87 `a943546e1bd94a43db11331da8d74933cb8c89c1`; capítulo 88 `19b086bad12cbc0239eeef29d1b3c3b52cf0cd9a`; auditoría 83–90 `00013fa4d24e2138505e503a2832ef4755810bb8`.
+- Próximo foco: comprobar la cobertura narrativa y la documentación de los resúmenes 89–90, y continuar QA de las ilustraciones específicas. No se generó PDF ni APK release en esta actualización.
