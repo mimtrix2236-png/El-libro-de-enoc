@@ -349,3 +349,11 @@
 - Fuente consultada el 26-12-2026: *Selections from 1 Enoch*, St Mary's University, “1 Enoch 86:5—88:3”, pp. 120–121: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf; Dugan (2023), resumen del capítulo 3 sobre 4Q204–207: https://doi.org/10.3366/edinburgh/9781399508650.003.0004.
 - Commits: capítulo 87 `a943546e1bd94a43db11331da8d74933cb8c89c1`; capítulo 88 `19b086bad12cbc0239eeef29d1b3c3b52cf0cd9a`; auditoría 83–90 `00013fa4d24e2138505e503a2832ef4755810bb8`.
 - Próximo foco: comprobar la cobertura narrativa y la documentación de los resúmenes 89–90, y continuar QA de las ilustraciones específicas. No se generó PDF ni APK release en esta actualización.
+
+
+## 27 de diciembre de 2026 — precisión textual de 90:1
+- Añadí al borrador 90 una nota sobre la cifra de pastores: Selections from 1 Enoch imprime «treinta y cinco» en 90:1 y registra «treinta y siete» como lectura del testigo base; la nota remite a Tiller. Charles también imprime «treinta y cinco» en 89:1 con la variante «treinta y siete».
+- La paráfrasis no usa esta cifra como cronología firme. Se consultaron la transcripción y las notas de St Mary's University y la transcripción pública de Charles; no se inspeccionaron manuscritos ni se leyó íntegramente el comentario de Tiller.
+- Fuente: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf (secciones 89:1 y 90:1); https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_90.
+- CI: el último build consultado para el commit previo 217d931cce18e18bdc473dac2341930aca5ae937 terminó correctamente (run 728, Android build). El nuevo commit editorial requiere su propia ejecución; no se presume su resultado.
+- Próxima prioridad: revisión crítica de 91–95 y auditoría de los recursos visuales; los 108 borradores existen, pero su existencia no equivale a una edición crítica final. PDF imprimible, masters gráficos, integración completa y APK de publicación siguen pendientes de verificación.
