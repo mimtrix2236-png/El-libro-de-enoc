@@ -357,3 +357,12 @@
 - Fuente: https://palimpsest.stmarytx.edu/thanneken/forbiddenbooks/1Enoch-Selections.pdf (secciones 89:1 y 90:1); https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_90.
 - CI: el último build consultado para el commit previo 217d931cce18e18bdc473dac2341930aca5ae937 terminó correctamente (run 728, Android build). El nuevo commit editorial requiere su propia ejecución; no se presume su resultado.
 - Próxima prioridad: revisión crítica de 91–95 y auditoría de los recursos visuales; los 108 borradores existen, pero su existencia no equivale a una edición crítica final. PDF imprimible, masters gráficos, integración completa y APK de publicación siguen pendientes de verificación.
+
+
+## 28 de diciembre de 2026 — auditoría focalizada de capítulos 91–97
+- Releí los borradores 91–97 desde la rama `main` y preparé `docs/audits/auditoria_91-97_2026-12-28.md`.
+- El control registra por separado: la reordenación de 91:11–17 respecto de la exhortación; la frase suplementaria entre corchetes de 92:1; el poema 93:11–14 marcado editorialmente por Charles sin inferir que sea interpolación demostrada; la cobertura fragmentaria de 4Q212 en 94:1–2; el estado dañado de 95:2; el suplemento editorial de 96:2; y el inicio fragmentario del papyrus griego Chester Beatty–Michigan XII en medio de 97:6, junto con dificultades de 97:9d–e y 97:10.
+- Fuentes públicas consultadas en esta ejecución: Charles 1917, capítulo 92 (Open Scroll Project); extracto de OTP alojado por Hebrew University; *The Epistle of Enoch*, selección de St Mary's University; transcripción pública de Charles 94–97; ficha bibliográfica/índice de Stuckenbruck, *1 Enoch 91–108*. Los enlaces y el alcance de consulta constan en el informe.
+- Límite explícito: no se inspeccionaron fotografías de manuscritos ni aparatos críticos completos; esta auditoría no certifica colación filológica ni convierte las paráfrasis en traducciones exactas.
+- Commit del informe: a6031403441dd945980ce256ba789b2bbbabfad9.
+- Próxima tarea: continuar el control textual 98–100; luego QA visual individual de los assets 91–108 y comprobar qué masters de alta resolución existen realmente. PDF final, integración completa del arte y APK release firmado/verificado siguen pendientes.
