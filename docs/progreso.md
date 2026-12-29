@@ -377,3 +377,13 @@
 - Límite explícito: no se inspeccionaron fotografías de manuscritos ni aparatos críticos completos; no se copiaron traducciones modernas ni reconstrucciones protegidas. Los tres capítulos siguen siendo paráfrasis provisionales.
 - Commit de la auditoría: `f69d6ad8bd75ade2a62d2f3dd3141de19376717a`.
 - Próximo foco: control de 101–108, luego QA visual individual de las ilustraciones 66–108. Los 108 borradores existen según el registro previo, pero falta la auditoría integral de consistencia y cobertura. PDF de imprenta, integración completa de masters, pruebas en dispositivo y APK release verificado siguen pendientes.
+
+
+## 29 de diciembre de 2026 — QA estructural de ilustraciones 66–70
+- Inspeccioné los SVG editoriales y los borradores 66–70, y comparé cada asset con su equivalente en `app/src/main/assets/illustrations/`.
+- Los cinco SVG tienen lienzo vertical 512×720, marco y paleta sepia/pergamino; sus etiquetas accesibles y motivos son distintos por capítulo. Los SHA de Git coinciden entre el directorio editorial y Android para 66, 67, 68, 69 y 70.
+- Correspondencia semántica preliminar: 66 aguas bajo custodia; 67 Noé y valle de fuego; 68 Miguel/Rafael ante el juicio; 69 juramento cósmico; 70 elevación de Enoc. Para 68 queda una diferencia de alcance: el borrador también incluye la entrega del libro a Noé, mientras que el motivo principal visible en el SVG representa el diálogo sobre el juicio.
+- El informe `docs/audits/qa_ilustraciones_66-70_2026-12-29.md` aclara que fue inspección de código/etiquetas y comparación de blobs, no renderizado visual ni prueba en dispositivo. No se certifica calidad de imprenta.
+- Commits de esta ejecución: auditoría textual 98–100 `f69d6ad8bd75ade2a62d2f3dd3141de19376717a`; QA gráfico 66–70 `74f5e7d208ce00396814c015372d5142aae6cd02`.
+- El workflow de GitHub consultado para el commit del registro no devolvió ejecuciones asociadas en el evento push; no se afirma que CI haya corrido ni que compile.
+- Próxima tarea: continuar QA estructural/semántico con ilustraciones 71–75, luego renderizar el grupo 66–75 y revisar el selector/runtime Android. PDF, masters de imprenta y APK release siguen pendientes.
