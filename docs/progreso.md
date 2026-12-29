@@ -366,3 +366,14 @@
 - Límite explícito: no se inspeccionaron fotografías de manuscritos ni aparatos críticos completos; esta auditoría no certifica colación filológica ni convierte las paráfrasis en traducciones exactas.
 - Commit del informe: a6031403441dd945980ce256ba789b2bbbabfad9.
 - Próxima tarea: continuar el control textual 98–100; luego QA visual individual de los assets 91–108 y comprobar qué masters de alta resolución existen realmente. PDF final, integración completa del arte y APK release firmado/verificado siguen pendientes.
+
+
+## 29 de diciembre de 2026 — auditoría focalizada de capítulos 98–100
+- Releí los borradores 98–100 y creé `docs/audits/auditoria_98-100_2026-12-29.md`.
+- En 98 registré las diferencias Ge'ez/griego de 98:1–3 y las lagunas griegas de 98:3b–4a y 98:11b–12a, además de la omisión de 98:15, según el resumen textual de Stuckenbruck. Se mantiene la cautela sobre la frase difícil de 98:4–5.
+- En 99 reforcé la advertencia de que la cobertura del Chester Beatty–Michigan XII es fragmentaria y que «ley»/«alianza» y «medida»/«fundamento» no deben armonizarse ni atribuirse a testigos sin aparato específico.
+- En 100 documenté que el rango general 97:6–104:13 no significa conservación continua: Stuckenbruck registra pérdidas importantes en 100:1 y 100:10, y omisiones de 100:11 y 100:13. El borrador debe entenderse como dependiente principalmente del texto etiópico en esos lugares.
+- Fuentes consultadas el 29-12-2026: Online Critical Pseudepigrapha (ficha de 1 Enoch y condiciones de reutilización); Nickelsburg, *1 Enoch 1* (ficha y sección de manuscritos); introducción de Nickelsburg/VanderKam; vista previa de Stuckenbruck, *1 Enoch 91–108*; Charles 1917, capítulos 98–100. Se registraron enlaces y límites de consulta en la auditoría.
+- Límite explícito: no se inspeccionaron fotografías de manuscritos ni aparatos críticos completos; no se copiaron traducciones modernas ni reconstrucciones protegidas. Los tres capítulos siguen siendo paráfrasis provisionales.
+- Commit de la auditoría: `f69d6ad8bd75ade2a62d2f3dd3141de19376717a`.
+- Próximo foco: control de 101–108, luego QA visual individual de las ilustraciones 66–108. Los 108 borradores existen según el registro previo, pero falta la auditoría integral de consistencia y cobertura. PDF de imprenta, integración completa de masters, pruebas en dispositivo y APK release verificado siguen pendientes.
