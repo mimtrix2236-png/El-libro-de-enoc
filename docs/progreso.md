@@ -387,3 +387,13 @@
 - Commits de esta ejecución: auditoría textual 98–100 `f69d6ad8bd75ade2a62d2f3dd3141de19376717a`; QA gráfico 66–70 `74f5e7d208ce00396814c015372d5142aae6cd02`.
 - El workflow de GitHub consultado para el commit del registro no devolvió ejecuciones asociadas en el evento push; no se afirma que CI haya corrido ni que compile.
 - Próxima tarea: continuar QA estructural/semántico con ilustraciones 71–75, luego renderizar el grupo 66–75 y revisar el selector/runtime Android. PDF, masters de imprenta y APK release siguen pendientes.
+
+
+## 30 de diciembre de 2026 — auditoría focalizada de capítulos 101–108
+- Releí los borradores 101–108 y creé `docs/audits/auditoria_101-108_2026-12-30.md`.
+- El control registra el alcance no continuo del papiro griego Chester Beatty–Michigan XII en 97:6–104:13; la cautela de no armonizar las formas etiópica y griega en 102; el cambio de voz y las marcas editoriales de 103; la asignación fragmentaria de 4Q204 a 104:13–105:2; las diferencias de división editorial en 105; el orden impreso de Charles en 106 (106:17 aparece después de 106:14); el carácter fragmentario de los testimonios de 106–107; y la condición separada de 108 como admonición escatológica transmitida en la tradición Ge'ez según el mapa consultado.
+- Fuentes consultadas el 30-12-2026: Charles/Oesterley 1917, Project Gutenberg eBook 77935; vista previa de Stuckenbruck, *1 Enoch 91–108*; Online Critical Pseudepigrapha; CJHNTdigital; y una tesis académica de Edinburgh Research Archive sobre 108. Enlaces, alcance y derechos se detallan en la auditoría.
+- Límite explícito: no se inspeccionaron fotografías de manuscritos ni aparatos críticos completos. No se afirma colación diplomática ni verificación filológica definitiva; los capítulos siguen siendo paráfrasis provisionales.
+- Commit de auditoría: `cf84b0a819d04e29329296626763225ce88cb14e`.
+- El último workflow push consultado, para el commit previo `88a00149a25406377ea83ceab27e07be6c7fa5dc`, terminó con éxito (Android build, run 736). Esto no acredita la compilación del nuevo commit de auditoría.
+- Próxima prioridad: auditoría transversal de capítulos 66–108; luego QA renderizado 71–75 y comprobación de masters raster. PDF final, integración completa y APK release firmado/verificado siguen pendientes.
