@@ -64,3 +64,22 @@ La base de lectura es R. H. Charles, *The Book of Enoch* (SPCK, 1917), capítulo
 1. R. H. Charles, *The Book of Enoch* (SPCK, 1917), cap. CVIII, transcripción: https://fishtheright.com/writings/enoch/108/ (consulta: 28-11-2026).
 2. Open Scroll, 1 Enoc 108, Charles 1917: https://openscrollproject.org/app/ancient/1EN-108 (consulta: 28-11-2026).
 3. Loren T. Stuckenbruck, *1 Enoch 91–108*, CEJL (Berlin/New York: De Gruyter, 2007), introducción pp. 1–18 y capítulo 6, especialmente pp. 690–738: https://api.pageplace.de/preview/DT0400.9783110204131_A19081741/preview-9783110204131_A19081741.pdf (vista previa consultada: 28-11-2026).
+
+
+## Precisión del mapa de testigos — revisión bibliográfica del 31-12-2026
+
+El cuadro de la introducción de Stuckenbruck distingue los testimonios de 91–107 de la admonición final 108. Para evitar generalizaciones, se registra el alcance publicado:
+
+| Testimonio | Asignación resumida en la vista previa | Límite |
+|---|---|---|
+| Arameo 4Q212 (4QEng) | Partes de 91–94 | Fragmentario; no es un testigo de 108. |
+| Arameo 4Q204 (4QEnc) | 104:13–105:2; 106:1–2; 106:13–107:2 | Fragmentario; no cubre 108. |
+| Griego Chester Beatty–Michigan | 97:6–104:13 y 106:1–107:3 | Rango con lagunas; no cubre 108. |
+| Latín Royal Ms. 5 E XIII | Nacimiento de Noé, 106:1–18 | No cubre 108. |
+| Copto Antinoë | 93:3–8 | No cubre 108. |
+
+Formulación editorial: **en el mapa de testigos resumido por Stuckenbruck no se identifica un testimonio paralelo arameo, griego, copto o latino para 108:1–15; el capítulo se conoce aquí por la tradición etiópica.** Esto no demuestra que nunca haya existido otra versión ni resuelve por sí solo la historia de composición.
+
+**Fuente comprobada:** Loren T. Stuckenbruck, *1 Enoch 91–108* (De Gruyter, 2007), vista previa de la introducción sobre testimonios fragmentarios: https://api.pageplace.de/preview/DT0400.9783110204131_A19081741/preview-9783110204131_A19081741.pdf. Se consultó la vista previa, no el comentario completo ni imágenes de manuscritos.
+
+**Cautela cronológica:** la propuesta de que 108 se añadió en una etapa posterior es una hipótesis histórico-literaria atribuida al comentarista; no debe imprimirse como fecha segura ni como consenso unánime.
