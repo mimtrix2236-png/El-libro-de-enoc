@@ -397,3 +397,12 @@
 - Commit de auditoría: `cf84b0a819d04e29329296626763225ce88cb14e`.
 - El último workflow push consultado, para el commit previo `88a00149a25406377ea83ceab27e07be6c7fa5dc`, terminó con éxito (Android build, run 736). Esto no acredita la compilación del nuevo commit de auditoría.
 - Próxima prioridad: auditoría transversal de capítulos 66–108; luego QA renderizado 71–75 y comprobación de masters raster. PDF final, integración completa y APK release firmado/verificado siguen pendientes.
+
+
+## 31 de diciembre de 2026 — matriz de testigos 91–108 y ajustes de estructura
+- Consulté la vista previa de la introducción de Loren T. Stuckenbruck, *1 Enoch 91–108* (De Gruyter, 2007), y el extracto editorial de Gurtner (2022).
+- Creé `docs/audits/matriz_testigos_91-108_2026-12-31.md` con el orden analítico de las cinco unidades y los rangos fragmentarios de 4Q212, 4Q204, Chester Beatty–Michigan, Antinoë y Royal Ms. 5 E XIII.
+- Añadí al capítulo 91 una distinción visible entre Exhortación (91:1–10, 18–19) y Apocalipsis de las Semanas (91:11–17), sin imponer una reordenación del texto.
+- Añadí al capítulo 108 una tabla de testigos y una formulación cautelosa: en el mapa bibliográfico consultado no se asigna testimonio paralelo arameo, griego, copto o latino a 108:1–15; ello no prueba que nunca haya existido otra versión.
+- Fuentes consultadas: Stuckenbruck (2007), vista previa de introducción; De Gruyter (ficha editorial); Gurtner (2022), extracto editorial. No se inspeccionaron fotos de manuscritos ni se leyó el comentario completo.
+- Pendiente: QA de las ilustraciones 71–75, revisión transversal 66–108, verificación integral de los capítulos 1–65, masters gráficos, preliminares/apéndices, integración final offline, PDF de imprenta y APK release verificados.
