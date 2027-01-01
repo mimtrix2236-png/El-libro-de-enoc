@@ -406,3 +406,13 @@
 - Añadí al capítulo 108 una tabla de testigos y una formulación cautelosa: en el mapa bibliográfico consultado no se asigna testimonio paralelo arameo, griego, copto o latino a 108:1–15; ello no prueba que nunca haya existido otra versión.
 - Fuentes consultadas: Stuckenbruck (2007), vista previa de introducción; De Gruyter (ficha editorial); Gurtner (2022), extracto editorial. No se inspeccionaron fotos de manuscritos ni se leyó el comentario completo.
 - Pendiente: QA de las ilustraciones 71–75, revisión transversal 66–108, verificación integral de los capítulos 1–65, masters gráficos, preliminares/apéndices, integración final offline, PDF de imprenta y APK release verificados.
+
+
+## 1 de enero de 2027 — QA estructural/semántico de ilustraciones 71–75
+- Inspeccioné los borradores 71–75 y los SVG editoriales/Android. Los cinco tienen lienzo 512×720, etiquetas accesibles distintas y motivos específicos: palacio celestial (71), seis puertas solares (72), fases lunares (73), rueda de ciclos lunares (74) y cuatro estrellas/días especiales (75).
+- Comparé los SHA de los cinco SVG editoriales con sus equivalentes Android: todos coinciden exactamente. Conteo estructural simple de elementos vectoriales: 44, 39, 42, 49 y 36, respectivamente. Esto no equivale a inspección de píxeles ni a prueba de renderizado.
+- Registré cautelas para que las imágenes no conviertan las reconstrucciones de Charles de 71:13–16 ni las cuentas difíciles de 73–75 en afirmaciones textuales seguras. En 75, las cuatro estrellas se describen como símbolo compositivo, no como identificación explícita de cuatro ángeles.
+- Creé `docs/audits/qa_ilustraciones_71-75_2027-01-01.md`. No se ejecutó un renderizador SVG ni se probaron estos recursos en dispositivo; no se aprueba calidad de imprenta.
+- Fuente académica consultada en esta ejecución: vista previa de la introducción de Stuckenbruck, *1 Enoch 91–108* (2007), útil para el bloque 91–108, y bibliografía de Drawnel (2018) sobre los manuscritos astronómicos 4Q208–4Q211. No se extrapolaron esos testigos a capítulos no cubiertos.
+- Commit QA: `6498d9d3a5379fda4a2bdee7132311e2534492ce`.
+- Próxima tarea: renderizar y revisar visualmente el grupo 66–75; corregir cualquier recorte/contraste observado, después continuar 76–80. En paralelo, mantener prioridad en la revisión integral de borradores 66–108 y la integración Android. PDF de imprenta y APK release siguen pendientes de generación y verificación.
