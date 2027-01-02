@@ -85,3 +85,24 @@ Las notas de cotejo anteriores se agregaron al final de cada archivo de paráfra
 - Se corrigió el borrador 82: se restituyó 82:12 y se reasignaron los nombres a 82:13–14. No hay base en la transcripción consultada para afirmar que Charles omita 82:14.
 - En 82:15 Charles imprime signos de corrupción alrededor de “Tam’âinî” y “sun”; se registra como forma incierta, sin reconstrucción.
 - Fuente consultada directamente en esta revisión: Charles 1917, cap. LXXXII, https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82 (consulta 24-12-2026). La transcripción no sustituye el cotejo del impreso, Ge'ez ni aparato crítico.
+
+
+## Addendum de control de fuentes y consistencia (2 de enero de 2027)
+
+### Corrección de la afirmación previa sobre 82:14
+- La lectura de la transcripción de Charles 1917 ya registrada en el borrador 82 muestra una secuencia continua 82:11–20. Por tanto, cualquier nota anterior de este informe que diga que Charles salta de 82:13 a 82:15 queda **reemplazada** por la corrección del borrador: 82:12 trata la intercalación de jefes de millares; 82:13 enumera dirigentes estacionales; 82:14 contiene los nombres siguientes y una cláusula jerárquica. No se afirma una laguna en 82:14.
+- La corrección se limita a lo que imprime la transcripción consultada; todavía no constituye colación del Ge'ez ni del aparato crítico.
+
+### Estado de los testigos y derechos de reutilización
+- El registro digital de Online Critical Pseudepigrapha identifica transcripciones públicas de testigos griegos y latinos y advierte expresamente que las reconstrucciones arameas entre corchetes y ciertas correcciones editoriales tienen restricciones distintas. Para cualquier apéndice o transcripción futura se usarán solo materiales cuya licencia y permiso estén claros; no se copiarán reconstrucciones restringidas.
+- Una publicación de 2024 de Alexander McCarron sobre 4QEnᵃ (4Q201) advierte sobre el riesgo metodológico de reconstruir retrospectivamente bordes y lagunas arameas a partir de versiones griega y etiópica. Se registra como advertencia metodológica general; su objeto es la teofanía de 1:1–9, no una colación de 76–82.
+- La referencia bibliográfica de CJHNTdigital lista una nueva edición de Erho y Stuckenbruck como en preparación con expectativa 2027. Esto no equivale a una edición ya publicada ni se usa como fuente textual de esta paráfrasis.
+
+### Alcance de la revisión
+Esta actualización se basa en las transcripciones y fichas descritas, más bibliografía académica pública. No se inspeccionaron facsímiles de 4Q209/4Q210 ni manuscritos Ge'ez. Se mantienen como provisionales las paráfrasis 76–82 y las asignaciones fragmentarias indicadas.
+
+**Fuentes consultadas el 2 de enero de 2027:**
+1. Online Critical Pseudepigrapha, *1 Enoch*, información de documento y copyright: https://pseudepigrapha.org/reader.html?doc=1En.xml.
+2. Alexander McCarron, “Fragments of Texts and Fragmentary Textual Traditions…”, *Dead Sea Discoveries* (publicación en línea 19-03-2024), DOI 10.1163/15685179-bja10043, CC BY 4.0: https://www.researchgate.net/publication/379155835_Fragments_of_Texts_and_Fragmentary_Textual_Traditions_Rethinking_the_Role_of_Codex_Panopolitanus_and_Ethiopic_Enoch_in_the_Reconstruction_and_Restoration_of_the_Aramaic_Enochic_Theophany_in_4QEna_4Q20.
+3. CJHNTdigital, “1. Enoch (1. En.)”, bibliografía de ediciones y nota sobre edición Erho–Stuckenbruck en preparación: https://cjhnt.saw-leipzig.de/texts/urn%3Acts%3Acjhnt%3Ainfo.1hen%3B1.
+4. R. H. Charles, *The Book of Enoch* (1917), cap. LXXXII, transcripción: https://en.wikisource.org/wiki/The_Book_of_Enoch_(Charles)/Chapter_82.
