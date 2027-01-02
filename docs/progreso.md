@@ -416,3 +416,12 @@
 - Fuente académica consultada en esta ejecución: vista previa de la introducción de Stuckenbruck, *1 Enoch 91–108* (2007), útil para el bloque 91–108, y bibliografía de Drawnel (2018) sobre los manuscritos astronómicos 4Q208–4Q211. No se extrapolaron esos testigos a capítulos no cubiertos.
 - Commit QA: `6498d9d3a5379fda4a2bdee7132311e2534492ce`.
 - Próxima tarea: renderizar y revisar visualmente el grupo 66–75; corregir cualquier recorte/contraste observado, después continuar 76–80. En paralelo, mantener prioridad en la revisión integral de borradores 66–108 y la integración Android. PDF de imprenta y APK release siguen pendientes de generación y verificación.
+
+
+## 2 de enero de 2027 — control de fuentes y corrección de secuencia 82:11–20
+- Reabrí los borradores 76–82 y la auditoría documental. Confirmé que el borrador 82 ya conserva la secuencia 82:11–20 de la transcripción Charles 1917, incluida 82:14; la afirmación anterior en la auditoría que describía un salto 13→15 quedó explícitamente reemplazada por una nota correctiva.
+- Añadí un addendum a `docs/auditoria_76-82_fuentes.md` con límites de reutilización de Online Critical Pseudepigrapha: sus transcripciones griegas/latinas y sus reconstrucciones arameas no comparten automáticamente el mismo permiso; no reutilizar reconstrucciones entre corchetes sin permiso.
+- Registré la advertencia metodológica de McCarron (publicación en línea 19-03-2024, CC BY 4.0) sobre reconstrucciones retrospectivas de fragmentos arameos a partir de versiones posteriores. Su estudio trata 4QEnᵃ y 1:1–9; se cita como cautela metodológica, no como evidencia directa para 76–82.
+- Registré que CJHNTdigital todavía describe la nueva edición Erho–Stuckenbruck como “in preparation” con expectativa 2027; no se la cita como edición ya publicada.
+- No se inspeccionaron facsímiles de Qumrán ni manuscritos Ge'ez. Los capítulos 76–82 siguen siendo paráfrasis provisionales y no traducciones críticas.
+- **Siguiente foco:** QA visual real de los assets de 76–80 (el informe previo 71–75 no sustituye esa revisión); después continuar 81–85 y verificar en Android. Los SVG y previews existentes no se presentan como masters de imprenta.
